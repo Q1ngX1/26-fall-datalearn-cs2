@@ -1,0 +1,19 @@
+# Python caches and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local environment variables
+.env
+.env.local
+
+# Downloaded datasets
+/data/raw/
+
+# OS metadata
+.DS_Store
+Thumbs.db

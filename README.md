@@ -5,3 +5,10 @@ A DataLearn group project exploring player contributions and teamwork in profess
 ## Data
 
 [Counter-Strike Pro Matches on Kaggle](https://www.kaggle.com/datasets/ektarr/counter-strike-pro-matches/data)
+
+## Project structure
+
+- [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb) is the group's main notebook for the analysis and final figures.
+- [`notebooks/exploration/`](notebooks/exploration/) is for individual notebooks and draft visualizations.
+- [`src/data.py`](src/data.py) is reserved for shared data loading and cleaning functions.
+- `data/raw/` is where you put the original files downloaded from Kaggle. Git ignores this directory.
