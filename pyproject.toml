@@ -1,0 +1,19 @@
+
+[project]
+name = "datalearn-cs2"
+version = "0.1.0"
+description = "DataLearn Fall 2026 Counter-Strike 2 data analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "kagglehub[pandas-datasets]",
+    "pandas",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+]
+
+[tool.uv]
+package = false

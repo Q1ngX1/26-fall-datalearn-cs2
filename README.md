@@ -6,6 +6,10 @@ A DataLearn group project exploring player contributions and teamwork in profess
 
 [Counter-Strike Pro Matches on Kaggle](https://www.kaggle.com/datasets/ektarr/counter-strike-pro-matches/data)
 
+## Setup
+
+Install [uv](https://docs.astral.sh/uv/), then run `uv sync --group dev` to create the project environment and install its dependencies. Select the resulting `.venv` Python interpreter as the kernel when running the notebooks.
+
 ## Project structure
 
 - [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb) is the group's main notebook for the analysis and final figures.
