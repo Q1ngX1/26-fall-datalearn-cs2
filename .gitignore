@@ -1,8 +1,6 @@
 # Python caches and local virtual environments
 __pycache__/
 *.py[cod]
-.venv/
-venv/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
