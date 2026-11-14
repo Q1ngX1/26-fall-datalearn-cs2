@@ -1,0 +1,301 @@
+team_name,row_type,matches_played,player_ids,player_names,native_language_comms,region
+FURIA Esports,total,165,,,,Americas
+FURIA Esports,lineup,146,1 | 564 | 625 | 628 | 26759,FalleN | YEKINDAR | yuurih | KSCERATO | molodoy,No,Americas
+FURIA Esports,lineup,19,1 | 204 | 625 | 628 | 983,FalleN | chelo | yuurih | KSCERATO | skullz,Yes,Americas
+Aurora Gaming,total,158,,,,Europe
+Aurora Gaming,lineup,82,156 | 157 | 197 | 4903 | 6237,XANTARES | MAJ3R | woxic | Wicadia | jottA,Yes,Europe
+Aurora Gaming,lineup,41,156 | 157 | 197 | 4896 | 4903,XANTARES | MAJ3R | woxic | Soulfly | Wicadia,Yes,Europe
+Aurora Gaming,lineup,32,156 | 197 | 2200 | 2611 | 4903,XANTARES | woxic | Jimpphat | kyxsan | Wicadia,No,Europe
+Aurora Gaming,lineup,3,157 | 197 | 2776 | 4903 | 6237,MAJ3R | woxic | xfl0ud | Wicadia | jottA,Yes,Europe
+MOUZ,total,147,,,,Europe
+MOUZ,lineup,94,315 | 2126 | 2200 | 3060 | 3121,Brollan | torzsi | Jimpphat | Spinx | xertioN,No,Europe
+MOUZ,lineup,33,2126 | 3060 | 3121 | 6284 | 26888,torzsi | Spinx | xertioN | PR | xelex,No,Europe
+MOUZ,lineup,14,2126 | 2179 | 3060 | 3121 | 26888,torzsi | jL | Spinx | xertioN | xelex,No,Europe
+MOUZ,lineup,4,315 | 2126 | 3060 | 3121 | 26888,Brollan | torzsi | Spinx | xertioN | xelex,No,Europe
+MOUZ,lineup,2,315 | 2126 | 2200 | 3121 | 26888,Brollan | torzsi | Jimpphat | xertioN | xelex,No,Europe
+The Mongolz,total,143,,,,Asia
+The Mongolz,lineup,74,3020 | 3192 | 3526 | 4765 | 5827,bLitz | Techno | senzu | mzinho | 910,Yes,Asia
+The Mongolz,lineup,41,3020 | 3192 | 4765 | 5827 | 8280,bLitz | Techno | mzinho | 910 | cobrazera,Yes,Asia
+The Mongolz,lineup,12,3020 | 3192 | 3524 | 4765 | 5827,bLitz | Techno | controlez | mzinho | 910,Yes,Asia
+The Mongolz,lineup,9,1912 | 3020 | 3192 | 5827 | 8280,nin9 | bLitz | Techno | 910 | cobrazera,Yes,Asia
+The Mongolz,lineup,5,3020 | 3192 | 5827 | 28266 | 29604,bLitz | Techno | 910 | tikuak | DarkMeister,Yes,Asia
+The Mongolz,lineup,2,3020 | 5827 | 8280 | 28266 | 29604,bLitz | 910 | cobrazera | tikuak | DarkMeister,Yes,Asia
+Team Vitality,total,142,,,,Europe
+Team Vitality,lineup,129,19 | 146 | 550 | 1443 | 1549,apEX | ropz | ZywOo | mezii | flameZ,No,Europe
+Team Vitality,lineup,7,146 | 550 | 1443 | 1549 | 2179,ropz | ZywOo | mezii | flameZ | jL,No,Europe
+Team Vitality,lineup,6,19 | 146 | 550 | 1549 | 2179,apEX | ropz | ZywOo | flameZ | jL,No,Europe
+Team Falcons,total,139,,,,Europe
+Team Falcons,lineup,50,26 | 945 | 2041 | 2611 | 26434,NiKo | TeSeS | m0NESY | kyxsan | Kyousuke,No,Europe
+Team Falcons,lineup,41,26 | 28 | 945 | 2041 | 26434,NiKo | karrigan | TeSeS | m0NESY | Kyousuke,No,Europe
+Team Falcons,lineup,25,26 | 41 | 945 | 1002 | 2611,NiKo | Magisk | TeSeS | degster | kyxsan,No,Europe
+Team Falcons,lineup,19,26 | 41 | 945 | 2041 | 2611,NiKo | Magisk | TeSeS | m0NESY | kyxsan,No,Europe
+Team Falcons,lineup,4,26 | 945 | 2041 | 2611 | 28237,NiKo | TeSeS | m0NESY | kyxsan | Nucleonz,No,Europe
+G2 Esports,total,137,,,,Europe
+G2 Esports,lineup,52,416 | 881 | 1661 | 3459 | 4048,huNter- | malbsMd | SunPayus | HeavyGod | MATYS,No,Europe
+G2 Esports,lineup,25,416 | 1548 | 3396 | 3459 | 4048,huNter- | Nertz | r1nkle | HeavyGod | MATYS,No,Europe
+G2 Esports,lineup,22,6 | 416 | 881 | 2041 | 3459,Snax | huNter- | malbsMd | m0NESY | HeavyGod,No,Europe
+G2 Esports,lineup,19,416 | 1548 | 1661 | 3459 | 4048,huNter- | Nertz | SunPayus | HeavyGod | MATYS,No,Europe
+G2 Esports,lineup,9,6 | 416 | 881 | 948 | 3459,Snax | huNter- | malbsMd | hades | HeavyGod,No,Europe
+G2 Esports,lineup,5,6 | 8 | 881 | 948 | 3459,Snax | TaZ | malbsMd | hades | HeavyGod,No,Europe
+G2 Esports,lineup,4,1548 | 1661 | 3459 | 3534 | 4048,Nertz | SunPayus | HeavyGod | tAk | MATYS,No,Europe
+G2 Esports,lineup,1,881 | 981 | 1661 | 3459 | 4048,malbsMd | sAw | SunPayus | HeavyGod | MATYS,No,Europe
+Natus Vincere,total,129,,,,Europe
+Natus Vincere,lineup,100,169 | 1401 | 1834 | 2934 | 7201,Aleksib | B1T | iM | w0nderful | makazze,No,Europe
+Natus Vincere,lineup,29,169 | 1401 | 1834 | 2179 | 2934,Aleksib | B1T | iM | jL | w0nderful,No,Europe
+FaZe Clan,total,123,,,,Europe
+FaZe Clan,lineup,39,28 | 35 | 692 | 704 | 6715,karrigan | Twistzz | broky | frozen | Jcobbb,No,Europe
+FaZe Clan,lineup,35,27 | 28 | 32 | 692 | 704,rain | karrigan | EliGE | broky | frozen,No,Europe
+FaZe Clan,lineup,16,35 | 704 | 4010 | 6715 | 7404,Twistzz | frozen | Neityu | Jcobbb | JBOEN,No,Europe
+FaZe Clan,lineup,10,27 | 28 | 32 | 44 | 704,rain | karrigan | EliGE | s1mple | frozen,No,Europe
+FaZe Clan,lineup,7,27 | 28 | 35 | 692 | 704,rain | karrigan | Twistzz | broky | frozen,No,Europe
+FaZe Clan,lineup,7,35 | 692 | 704 | 4010 | 6715,Twistzz | broky | frozen | Neityu | Jcobbb,No,Europe
+FaZe Clan,lineup,6,27 | 28 | 692 | 704 | 6715,rain | karrigan | broky | frozen | Jcobbb,No,Europe
+FaZe Clan,lineup,3,28 | 32 | 44 | 704 | 983,karrigan | EliGE | s1mple | frozen | skullz,No,Europe
+Team Spirit,total,123,,,,CIS
+Team Spirit,lineup,63,965 | 1003 | 3395 | 3397 | 4710,sh1ro | magixx | tN1R | zont1x | Donk,Yes,CIS
+Team Spirit,lineup,35,295 | 965 | 1003 | 3397 | 4710,chopper | sh1ro | magixx | zont1x | Donk,Yes,CIS
+Team Spirit,lineup,16,295 | 965 | 3395 | 4710 | 16113,chopper | sh1ro | tN1R | Donk | zweih,Yes,CIS
+Team Spirit,lineup,9,295 | 965 | 3397 | 4710 | 16113,chopper | sh1ro | zont1x | Donk | zweih,Yes,CIS
+Team 3DMAX,total,122,,,,Europe
+Team 3DMAX,lineup,87,18 | 499 | 656 | 3072 | 4011,bodyy | Maka | Lucky | Ex3rcice | Graviti,Yes,Europe
+Team 3DMAX,lineup,22,499 | 656 | 1486 | 3072 | 4011,Maka | Lucky | Misutaaa | Ex3rcice | Graviti,Yes,Europe
+Team 3DMAX,lineup,7,499 | 656 | 1486 | 3696 | 4011,Maka | Lucky | Misutaaa | Kursy | Graviti,Yes,Europe
+Team 3DMAX,lineup,5,499 | 656 | 2894 | 3072 | 4011,Maka | Lucky | Djoko | Ex3rcice | Graviti,Yes,Europe
+Team 3DMAX,lineup,1,18 | 656 | 3072 | 4011 | 26221,bodyy | Lucky | Ex3rcice | Graviti | Nivera,Yes,Europe
+Astralis,total,119,,,,Europe
+Astralis,lineup,50,736 | 1316 | 1757 | 3248 | 3533,HooXi | phzy | Jabbi | Staehr | Ryu,No,Europe
+Astralis,lineup,27,11 | 41 | 736 | 1757 | 3248,device | Magisk | HooXi | Jabbi | Staehr,Yes,Europe
+Astralis,lineup,21,11 | 439 | 484 | 1757 | 3248,device | cadiaN | stavn | Jabbi | Staehr,Yes,Europe
+Astralis,lineup,20,11 | 484 | 736 | 1757 | 3248,device | stavn | HooXi | Jabbi | Staehr,Yes,Europe
+Astralis,lineup,1,41 | 225 | 736 | 1757 | 3248,Magisk | ruggah | HooXi | Jabbi | Staehr,Yes,Europe
+Legacy,total,112,,,,Americas
+Legacy,lineup,49,997 | 1165 | 3447 | 3746 | 6735,latto | dumau | n1ssim | lux | saadzin,Yes,Americas
+Legacy,lineup,35,626 | 997 | 1165 | 3447 | 6735,arT | latto | dumau | n1ssim | saadzin,Yes,Americas
+Legacy,lineup,22,626 | 997 | 1165 | 1850 | 3447,arT | latto | dumau | try | n1ssim,No,Americas
+Legacy,lineup,4,997 | 1165 | 1526 | 1850 | 3447,latto | dumau | BobZ | try | n1ssim,No,Americas
+Legacy,lineup,2,626 | 997 | 1165 | 1850 | 6424,arT | latto | dumau | try | Ksloks,No,Americas
+paiN Gaming,total,103,,,,Americas
+paiN Gaming,lineup,45,690 | 1871 | 1913 | 4393 | 5620,biguzera | nqz | dav1d | dgt | Snowzin,No,Americas
+paiN Gaming,lineup,19,690 | 887 | 1518 | 2707 | 5620,biguzera | vsm | piriaz1n | saffee | Snowzin,Yes,Americas
+paiN Gaming,lineup,18,690 | 1871 | 1913 | 2710 | 5620,biguzera | nqz | dav1d | kauez | Snowzin,No,Americas
+paiN Gaming,lineup,14,690 | 887 | 1518 | 1871 | 5620,biguzera | vsm | piriaz1n | nqz | Snowzin,Yes,Americas
+paiN Gaming,lineup,3,690 | 1871 | 1913 | 5620 | 7645,biguzera | nqz | dav1d | Snowzin | deemO,No,Americas
+paiN Gaming,lineup,2,1871 | 1913 | 2710 | 5620 | 7645,nqz | dav1d | kauez | Snowzin | deemO,No,Americas
+paiN Gaming,lineup,2,690 | 1871 | 1913 | 2673 | 5620,biguzera | nqz | dav1d | rikz | Snowzin,No,Americas
+Team Liquid,total,96,,,,Americas
+Team Liquid,lineup,28,35 | 78 | 1548 | 2726 | 5774,Twistzz | NAF | Nertz | siuhy | ultimate,No,Europe
+Team Liquid,lineup,24,32 | 78 | 1548 | 2726 | 5774,EliGE | NAF | Nertz | siuhy | ultimate,No,Europe
+Team Liquid,lineup,15,32 | 78 | 881 | 2726 | 5774,EliGE | NAF | malbsMd | siuhy | ultimate,No,Americas
+Team Liquid,lineup,15,35 | 78 | 103 | 1548 | 5774,Twistzz | NAF | jks | Nertz | ultimate,No,Americas
+Team Liquid,lineup,10,32 | 78 | 532 | 881 | 25616,EliGE | NAF | JT | malbsMd | Jorko,No,Americas
+Team Liquid,lineup,3,32 | 1548 | 1958 | 2726 | 5774,EliGE | Nertz | Krimbo | siuhy | ultimate,No,Europe
+Team Liquid,lineup,1,32 | 78 | 2726 | 2820 | 5774,EliGE | NAF | siuhy | flashie | ultimate,No,Europe
+GamerLegion,total,93,,,,Europe
+GamerLegion,lineup,28,143 | 1199 | 3246 | 4421 | 6284,REZ | ztr | Tauson | sl3nd | PR,No,Europe
+GamerLegion,lineup,22,6 | 143 | 3246 | 3314 | 6284,Snax | REZ | Tauson | Hypex | PR,No,Europe
+GamerLegion,lineup,21,143 | 1199 | 3246 | 3314 | 6284,REZ | ztr | Tauson | Hypex | PR,No,Europe
+GamerLegion,lineup,13,143 | 1199 | 3246 | 3696 | 6284,REZ | ztr | Tauson | Kursy | PR,No,Europe
+GamerLegion,lineup,4,143 | 641 | 1199 | 3246 | 6284,REZ | acoR | ztr | Tauson | PR,No,Europe
+GamerLegion,lineup,3,6 | 143 | 3246 | 3314 | 4065,Snax | REZ | Tauson | Hypex | FL4MUS,No,Europe
+GamerLegion,lineup,2,143 | 3236 | 3246 | 3314 | 4065,REZ | Grashog | Tauson | Hypex | FL4MUS,No,Europe
+B8 Esports,total,89,,,,CIS
+B8 Esports,lineup,47,3490 | 5502 | 7286 | 25509 | 28229,alex666 | npl | kensizor | esenthial | s1zzi,Yes,CIS
+B8 Esports,lineup,38,2799 | 3490 | 5502 | 7286 | 25509,headtr1ck | alex666 | npl | kensizor | esenthial,Yes,CIS
+B8 Esports,lineup,2,2799 | 3202 | 3490 | 5502 | 25509,headtr1ck | kRaSnaL | alex666 | npl | esenthial,Unknown,CIS
+B8 Esports,lineup,2,3490 | 5502 | 7286 | 25509 | 28192,alex666 | npl | kensizor | esenthial | segukawa,Yes,CIS
+PARIVISION,total,82,,,,CIS
+PARIVISION,lineup,42,266 | 2988 | 6900 | 7528 | 16113,Jame | BELCHONOKK | xiELO | nota | zweih,Yes,CIS
+PARIVISION,lineup,15,266 | 2988 | 4923 | 6900 | 7528,Jame | BELCHONOKK | AW | xiELO | nota,Yes,CIS
+PARIVISION,lineup,12,39 | 266 | 572 | 6900 | 16113,HObbit | Jame | FL1T | xiELO | zweih,Yes,CIS
+PARIVISION,lineup,7,39 | 266 | 6900 | 16113 | 27474,HObbit | Jame | xiELO | zweih | slax,Yes,CIS
+PARIVISION,lineup,6,266 | 572 | 6900 | 16113 | 27474,Jame | FL1T | xiELO | zweih | slax,Yes,CIS
+MIBR,total,76,,,,Americas
+MIBR,lineup,21,216 | 998 | 2707 | 4498 | 4574,exit | Lucaozy | saffee | brnz4n | insani,Yes,Americas
+MIBR,lineup,17,1451 | 4498 | 4574 | 5028 | 7519,LNZ | brnz4n | insani | venomzera | kl1m,No,Americas
+MIBR,lineup,9,1451 | 1871 | 4574 | 5028 | 5875,LNZ | nqz | insani | venomzera | tomaszin,No,Americas
+MIBR,lineup,8,1451 | 1871 | 4498 | 4574 | 5028,LNZ | nqz | brnz4n | insani | venomzera,No,Americas
+MIBR,lineup,7,216 | 998 | 1507 | 2707 | 4574,exit | Lucaozy | drop | saffee | insani,Yes,Americas
+MIBR,lineup,6,216 | 264 | 4498 | 4574 | 7519,exit | qikert | brnz4n | insani | kl1m,No,Americas
+MIBR,lineup,5,216 | 2707 | 4498 | 4574 | 7338,exit | saffee | brnz4n | insani | nicks,Yes,Americas
+MIBR,lineup,3,216 | 264 | 4498 | 4574 | 5258,exit | qikert | brnz4n | insani | brn$,No,Americas
+TYLOO,total,76,,,,Asia
+TYLOO,lineup,38,269 | 1151 | 3062 | 4400 | 6146,AttackeR | JamYoung | Jee | Mercury | Moseyuh,Yes,Asia
+TYLOO,lineup,33,1151 | 3062 | 4400 | 6146 | 28569,JamYoung | Jee | Mercury | Moseyuh | zero,Yes,Asia
+TYLOO,lineup,3,269 | 275 | 1151 | 4400 | 6146,AttackeR | zhokiNg | JamYoung | Mercury | Moseyuh,Yes,Asia
+TYLOO,lineup,2,275 | 1151 | 4400 | 6146 | 28569,zhokiNg | JamYoung | Mercury | Moseyuh | zero,Yes,Asia
+Heroic,total,74,,,,Europe
+Heroic,lineup,23,2776 | 3368 | 4042 | 5364 | 6470,xfl0ud | nilo | susp | Yxngstxr | Chr1zN,No,Europe
+Heroic,lineup,19,1451 | 1661 | 2776 | 3395 | 5364,LNZ | SunPayus | xfl0ud | tN1R | Yxngstxr,No,Europe
+Heroic,lineup,14,1451 | 2776 | 3368 | 5364 | 26127,LNZ | xfl0ud | nilo | Yxngstxr | alkarenn,No,Europe
+Heroic,lineup,7,1451 | 3368 | 3395 | 5364 | 7784,LNZ | nilo | tN1R | Yxngstxr | gr1ks,No,Europe
+Heroic,lineup,5,948 | 1451 | 2776 | 3368 | 5364,hades | LNZ | xfl0ud | nilo | Yxngstxr,No,Europe
+Heroic,lineup,3,315 | 3368 | 4042 | 4530 | 6470,Brollan | nilo | susp | MartinezSa | Chr1zN,No,Europe
+Heroic,lineup,2,1451 | 3368 | 3395 | 5364 | 26127,LNZ | nilo | tN1R | Yxngstxr | alkarenn,No,Europe
+Heroic,lineup,1,982 | 1451 | 1661 | 2776 | 5364,Maden | LNZ | SunPayus | xfl0ud | Yxngstxr,No,Europe
+BetBoom Team,total,63,,,,CIS
+BetBoom Team,lineup,28,457 | 1092 | 2936 | 3289 | 5420,Boombl4 | zorte | s1ren | d1Ledez | Magnojez,Yes,CIS
+BetBoom Team,lineup,13,457 | 1092 | 3289 | 4065 | 5420,Boombl4 | zorte | d1Ledez | FL4MUS | Magnojez,Yes,CIS
+BetBoom Team,lineup,7,457 | 553 | 1092 | 2936 | 5420,Boombl4 | Ax1Le | zorte | s1ren | Magnojez,Yes,CIS
+BetBoom Team,lineup,5,457 | 1092 | 2936 | 4065 | 5420,Boombl4 | zorte | s1ren | FL4MUS | Magnojez,Yes,CIS
+BetBoom Team,lineup,5,457 | 553 | 2936 | 5057 | 5420,Boombl4 | Ax1Le | s1ren | ArtFr0st | Magnojez,Yes,CIS
+BetBoom Team,lineup,4,457 | 2936 | 3289 | 5057 | 5420,Boombl4 | s1ren | d1Ledez | ArtFr0st | Magnojez,Yes,CIS
+BetBoom Team,lineup,1,553 | 966 | 2163 | 2936 | 5420,Ax1Le | nafany | KaiR0N | s1ren | Magnojez,Yes,CIS
+FUT Esports,total,60,,,,Europe
+FUT Esports,lineup,44,4329 | 6252 | 6360 | 8019 | 8469,lauNX | Dem0N | Krabeni | cmtry | dziugss,No,Europe
+FUT Esports,lineup,10,2776 | 6252 | 6360 | 8019 | 8469,xfl0ud | Dem0N | Krabeni | cmtry | dziugss,No,Europe
+FUT Esports,lineup,4,1661 | 2776 | 6252 | 6360 | 8469,SunPayus | xfl0ud | Dem0N | Krabeni | dziugss,No,Europe
+FUT Esports,lineup,2,2128 | 6252 | 6360 | 8019 | 8469,coolio | Dem0N | Krabeni | cmtry | dziugss,No,Europe
+Virtus.pro,total,56,,,,CIS
+Virtus.pro,lineup,36,163 | 572 | 2785 | 4065 | 5156,electronic | FL1T | fame | FL4MUS | ICY,Yes,CIS
+Virtus.pro,lineup,9,572 | 612 | 2785 | 5156 | 27048,FL1T | Perfecto | fame | ICY | tO0RO,Yes,CIS
+Virtus.pro,lineup,7,163 | 572 | 612 | 2785 | 5156,electronic | FL1T | Perfecto | fame | ICY,Yes,CIS
+Virtus.pro,lineup,3,572 | 612 | 2785 | 20792 | 27048,FL1T | Perfecto | fame | b1st | tO0RO,Yes,CIS
+Virtus.pro,lineup,1,163 | 178 | 572 | 2785 | 5156,electronic | mir | FL1T | fame | ICY,Yes,CIS
+M80,total,55,,,,Americas
+M80,lineup,27,845 | 1687 | 2113 | 2810 | 6030,Swisher | slaxz- | lake | s1n | JBa,No,Americas
+M80,lineup,15,845 | 1687 | 1817 | 2113 | 2810,Swisher | slaxz- | reck | lake | s1n,No,Americas
+M80,lineup,13,845 | 1687 | 1802 | 2113 | 2810,Swisher | slaxz- | HexT | lake | s1n,No,Americas
+Lynn Vision Gaming,total,52,,,,Asia
+Lynn Vision Gaming,lineup,52,1270 | 1271 | 2159 | 7709 | 7958,z4kr | Westmelon | Starry | EmiliaQAQ | C4LLM3SU3,Yes,Asia
+9z Team,total,49,,,,Americas
+9z Team,lineup,46,880 | 2846 | 3357 | 4393 | 5345,meyern | max | luchov | dgt | HUASOPEEK,Yes,Americas
+9z Team,lineup,3,752 | 2846 | 5345 | 6090 | 7687,Luken | max | HUASOPEEK | urban0 | levi,No,Americas
+Ninjas in Pyjamas,total,49,,,,Europe
+Ninjas in Pyjamas,lineup,22,150 | 709 | 3110 | 3396 | 8252,Snappi | sjuush | ewjerkz | r1nkle | xKacpersky,No,Europe
+Ninjas in Pyjamas,lineup,10,150 | 709 | 3396 | 8252 | 20794,Snappi | sjuush | r1nkle | xKacpersky | cairne,No,Europe
+Ninjas in Pyjamas,lineup,7,150 | 484 | 709 | 5728 | 8252,Snappi | stavn | sjuush | n0te | xKacpersky,No,Europe
+Ninjas in Pyjamas,lineup,6,150 | 709 | 3110 | 3396 | 3517,Snappi | sjuush | ewjerkz | r1nkle | arrozdoce,No,Europe
+Ninjas in Pyjamas,lineup,2,150 | 484 | 709 | 8252 | 20794,Snappi | stavn | sjuush | xKacpersky | cairne,No,Europe
+Ninjas in Pyjamas,lineup,2,484 | 709 | 1958 | 4275 | 8252,stavn | sjuush | Krimbo | Adamb | xKacpersky,No,Europe
+NRG Esports,total,45,,,,Americas
+NRG Esports,lineup,19,31 | 472 | 530 | 746 | 3032,nitr0 | Grim | Sonic | oSee | br0,No,Americas
+NRG Esports,lineup,11,31 | 746 | 1802 | 3032 | 3274,nitr0 | oSee | HexT | br0 | jeorgesnorts,No,Americas
+NRG Esports,lineup,5,82 | 530 | 2732 | 3032 | 3274,daps | Sonic | XotiC | br0 | jeorgesnorts,No,Americas
+NRG Esports,lineup,4,31 | 530 | 746 | 3032 | 3274,nitr0 | Sonic | oSee | br0 | jeorgesnorts,No,Americas
+NRG Esports,lineup,3,31 | 472 | 530 | 540 | 3274,nitr0 | Grim | Sonic | Hallzerk | jeorgesnorts,No,Americas
+NRG Esports,lineup,3,31 | 530 | 2732 | 3032 | 3274,nitr0 | Sonic | XotiC | br0 | jeorgesnorts,No,Americas
+BIG,total,41,,,,Europe
+BIG,lineup,21,164 | 1685 | 1958 | 2995 | 4833,tabseN | JDC | Krimbo | kyuubii | hyped,Yes,Europe
+BIG,lineup,20,164 | 483 | 495 | 1685 | 7784,tabseN | faveN | blameF | JDC | gr1ks,No,Europe
+FlyQuest,total,41,,,,Asia
+FlyQuest,lineup,14,103 | 272 | 1039 | 1050 | 2989,jks | INS | nettik | Vexite | regali,No,Asia
+FlyQuest,lineup,10,209 | 260 | 272 | 1050 | 2989,dexter | Liazz | INS | Vexite | regali,No,Asia
+FlyQuest,lineup,10,260 | 272 | 1039 | 1050 | 2989,Liazz | INS | nettik | Vexite | regali,No,Asia
+FlyQuest,lineup,7,103 | 272 | 1039 | 1050 | 3112,jks | INS | nettik | Vexite | story,No,Asia
+SAW,total,29,,,,Europe
+SAW,lineup,12,927 | 3112 | 3513 | 6617 | 7395,MUTiRiS | story | Ag1L | krazy | aragornN,Yes,Europe
+SAW,lineup,9,927 | 3112 | 3513 | 5490 | 6721,MUTiRiS | story | Ag1L | AZUWU | cej0t,No,Europe
+SAW,lineup,8,927 | 928 | 1586 | 3112 | 3513,MUTiRiS | rmn | Shr | story | Ag1L,Yes,Europe
+Passion UA,total,26,,,,Americas
+Passion UA,lineup,18,472 | 532 | 540 | 5298 | 6335,Grim | JT | Hallzerk | Kvem | nicx,No,Americas
+Passion UA,lineup,4,532 | 1850 | 3526 | 5298 | 6335,JT | try | senzu | Kvem | nicx,No,Americas
+Passion UA,lineup,2,532 | 1017 | 1850 | 5298 | 6335,JT | FaNg | try | Kvem | nicx,No,Americas
+Passion UA,lineup,1,532 | 540 | 607 | 1850 | 6335,JT | Hallzerk | sdy | try | nicx,No,Americas
+Passion UA,lineup,1,532 | 607 | 1850 | 5298 | 6335,JT | sdy | try | Kvem | nicx,No,Americas
+Complexity,total,25,,,,Americas
+Complexity,lineup,21,472 | 532 | 540 | 1719 | 6335,Grim | JT | Hallzerk | cxzi | nicx,No,Americas
+Complexity,lineup,4,472 | 532 | 1166 | 1719 | 6335,Grim | JT | Junior | cxzi | nicx,Yes,Americas
+Nemiga Gaming,total,25,,,,CIS
+Nemiga Gaming,lineup,17,3344 | 3538 | 5284 | 6142 | 16113,Xant3r | 1eeR | riskyb0b | khaN | zweih,Yes,CIS
+Nemiga Gaming,lineup,8,2163 | 3344 | 6142 | 7440 | 26179,KaiR0N | Xant3r | khaN | robo | syph0,Yes,CIS
+Gentle Mates,total,24,,,,Europe
+Gentle Mates,lineup,24,772 | 773 | 1394 | 1662 | 4530,mopoz | alex | dav1g | sausol | MartinezSa,Yes,Europe
+Wildcard Gaming,total,23,,,,Americas
+Wildcard Gaming,lineup,14,34 | 530 | 1316 | 4042 | 6030,stanislaw | Sonic | phzy | susp | JBa,No,Americas
+Wildcard Gaming,lineup,5,949 | 1644 | 1802 | 1817 | 6336,mhL | nEMANHA | HexT | reck | Peeping,No,Americas
+Wildcard Gaming,lineup,2,530 | 2362 | 4042 | 6030 | 6336,Sonic | fr3nd | susp | JBa | Peeping,No,Americas
+Wildcard Gaming,lineup,2,949 | 1644 | 1719 | 1802 | 1817,mhL | nEMANHA | cxzi | HexT | reck,No,Americas
+Monte,total,21,,,,Europe
+Monte,lineup,21,1098 | 2049 | 2063 | 3596 | 5490,Rainwaker | afro | Bymas | Gizmy | AZUWU,No,Europe
+Imperial Esports,total,20,,,,Americas
+Imperial Esports,lineup,15,204 | 627 | 983 | 1850 | 7944,chelo | VINI | skullz | try | noway,No,Americas
+Imperial Esports,lineup,5,627 | 1850 | 3749 | 4019 | 7944,VINI | try | Decenty | chay | noway,No,Americas
+magic,total,18,,,,CIS
+magic,lineup,16,4922 | 4923 | 5276 | 25998 | 26432,sFade8 | AW | MaSvAl | mo0n | tENZY,Yes,CIS
+magic,lineup,2,4922 | 4924 | 5276 | 25998 | 26432,sFade8 | eksiver | MaSvAl | mo0n | tENZY,Yes,CIS
+Fnatic,total,16,,,,CIS
+Fnatic,lineup,16,65 | 495 | 1891 | 7082 | 8305,KRIMZ | blameF | fear | Jambo | jackasmo,No,CIS
+BCGame,total,15,,,,Asia
+BCGame,lineup,9,44 | 163 | 927 | 6617 | 7395,s1mple | electronic | MUTiRiS | krazy | aragornN,No,Europe
+BCGame,lineup,4,44 | 163 | 2536 | 3526 | 6617,s1mple | electronic | ScrunK | senzu | krazy,No,Europe
+BCGame,lineup,2,273 | 570 | 1942 | 2638 | 4351,nexa | nawwk | CacaNito | CYPHER | pr1metapz,No,Europe
+Fluxo,total,14,,,,Americas
+Fluxo,lineup,11,626 | 998 | 2225 | 3445 | 3749,arT | Lucaozy | zevy | Kye | Decenty,Yes,Americas
+Fluxo,lineup,3,626 | 1518 | 2225 | 3445 | 5024,arT | piriaz1n | zevy | Kye | mlhzin,Yes,Americas
+HOTU,total,14,,,,CIS
+HOTU,lineup,7,493 | 2091 | 2790 | 5135 | 25889,n0rb3r7 | dukefissura | kade0 | mizu | frontales,Yes,CIS
+HOTU,lineup,4,2091 | 2790 | 5135 | 5137 | 27523,dukefissura | kade0 | mizu | lampada | youka,Yes,CIS
+HOTU,lineup,3,493 | 2091 | 5135 | 7929 | 25889,n0rb3r7 | dukefissura | mizu | kAlash | frontales,Yes,CIS
+Inner Circle,total,14,,,,CIS
+Inner Circle,lineup,7,2109 | 2799 | 8304 | 25560 | 26198,cptkurtka023 | headtr1ck | zeRRoFIX | Dawy | onic,Yes,CIS
+Inner Circle,lineup,7,6307 | 7774 | 20794 | 25560 | 26198,nifee | Flierax | cairne | Dawy | onic,Yes,CIS
+The Huns Esports,total,12,,,,Asia
+The Huns Esports,lineup,6,1912 | 2276 | 2302 | 3413 | 8280,nin9 | sk0R | Bart4k | xerolte | cobrazera,Yes,Asia
+The Huns Esports,lineup,4,1912 | 2276 | 2302 | 3413 | 3524,nin9 | sk0R | Bart4k | xerolte | controlez,Yes,Asia
+The Huns Esports,lineup,2,1912 | 2298 | 2302 | 7663 | 8280,nin9 | yAmi | Bart4k | veccil | cobrazera,Yes,Asia
+OG,total,11,,,,Europe
+OG,lineup,7,994 | 2152 | 4518 | 4600 | 6470,F1KU | nicoodoz | spooke | Buzz | Chr1zN,No,Europe
+OG,lineup,4,2152 | 3517 | 4275 | 4518 | 6470,nicoodoz | arrozdoce | Adamb | spooke | Chr1zN,No,Europe
+Alliance,total,10,,,,Europe
+Alliance,lineup,10,49 | 1200 | 3904 | 7327 | 7442,twist | eraa | bobeksde | upE | avid,Yes,Europe
+DENDELE CS,total,10,,,,Americas
+DENDELE CS,lineup,10,3768 | 4261 | 4875 | 5973 | 6786,Gafolo | koala | maxxkor | rdnzao | doc,Unknown,Americas
+EYEBALLERS,total,10,,,,Europe
+EYEBALLERS,lineup,6,62 | 3904 | 4080 | 4565 | 7495,JW | bobeksde | maxster | Ro1f | dex,Yes,Europe
+EYEBALLERS,lineup,4,62 | 65 | 4080 | 4565 | 7495,JW | KRIMZ | maxster | Ro1f | dex,Yes,Europe
+Rare Atom,total,9,,,,Asia
+Rare Atom,lineup,4,159 | 268 | 504 | 1730 | 3844,somebody | Summer | Kaze | ChildKing | AhaNg,Yes,Asia
+Rare Atom,lineup,3,268 | 1153 | 1730 | 3844 | 6860,Summer | Marek | ChildKing | AhaNg | Tiger,Yes,Asia
+Rare Atom,lineup,2,268 | 504 | 1730 | 3844 | 26487,Summer | Kaze | ChildKing | AhaNg | Trash,Yes,Asia
+Sinners Esports,total,9,,,,Europe
+Sinners Esports,lineup,9,1673 | 1675 | 4825 | 8073 | 8126,SHOCK | beastik | MoDo | stressarN | kisserek,No,Europe
+Gaimin Gladiators,total,7,,,,Americas
+Gaimin Gladiators,lineup,4,142 | 147 | 205 | 752 | 4481,felps | HEN1 | NEKIZ | Luken | JOTA,No,Americas
+Gaimin Gladiators,lineup,3,2 | 147 | 205 | 752 | 4481,fer | HEN1 | NEKIZ | Luken | JOTA,No,Americas
+RED Canids,total,7,,,,Americas
+RED Canids,lineup,4,1507 | 2710 | 4019 | 4516 | 5028,drop | kauez | chay | history | venomzera,Yes,Americas
+RED Canids,lineup,3,1507 | 1913 | 2710 | 4019 | 28603,drop | dav1d | kauez | chay | reNTU,No,Americas
+1w Team,total,5,,,,CIS
+1w Team,lineup,5,553 | 966 | 2785 | 2988 | 5057,Ax1Le | nafany | fame | BELCHONOKK | ArtFr0st,Yes,CIS
+Betclic,total,5,,,,Europe
+Betclic,lineup,5,528 | 2786 | 3314 | 6715 | 25794,Demho | Prism | Hypex | Jcobbb | hfah,Yes,Europe
+ENCE,total,5,,,,Europe
+ENCE,lineup,5,607 | 1004 | 4010 | 4840 | 5630,sdy | rigoN | Neityu | myltsi | podi,No,Europe
+FOKUS,total,5,,,,Europe
+FOKUS,lineup,5,1199 | 2805 | 3637 | 8065 | 25616,ztr | volt | Banjo | Matheos | Jorko,No,Europe
+Imperial Female,total,5,,,,Europe
+Imperial Female,lineup,3,660 | 680 | 831 | 2954 | 5664,ANa | zAAz | tory | twenty3 | Kat,No,Europe
+Imperial Female,lineup,2,249 | 660 | 680 | 2954 | 5664,bubble | ANa | zAAz | twenty3 | Kat,No,Europe
+K27,total,5,,,,CIS
+K27,lineup,3,2785 | 3334 | 7785 | 16114 | 25689,fame | X5G7V | XeeDo | kashl1d | qw1nk1,Yes,CIS
+K27,lineup,2,1343 | 3334 | 7785 | 16114 | 25689,clax | X5G7V | XeeDo | kashl1d | qw1nk1,Yes,CIS
+ODDIK,total,5,,,,Americas
+ODDIK,lineup,5,630 | 1455 | 2271 | 4440 | 6424,pancc | WOOD7 | naitte | matios | Ksloks,Yes,Americas
+5star eSports,total,4,,,,Asia
+5star eSports,lineup,4,1322 | 2274 | 2305 | 5555 | 25709,neuz | rate | clouden | ariucle | hoolig4n,Yes,Asia
+Chinggis Warriors,total,4,,,,Asia
+Chinggis Warriors,lineup,4,2299 | 3157 | 3524 | 5555 | 7662,cool4st | ROUX | controlez | ariucle | efire,Yes,Asia
+Luminosity Gaming,total,4,,,,Europe
+Luminosity Gaming,lineup,4,1098 | 2049 | 2063 | 3746 | 5490,Rainwaker | afro | Bymas | lux | AZUWU,No,Europe
+Fisher College,total,3,,,,Europe
+Fisher College,lineup,3,608 | 3069 | 3226 | 3421 | 6417,neaLaN | AlekS | CrePoW | th0rsteinnf | corn,No,Europe
+Housebets,total,3,,,,Asia
+Housebets,lineup,3,1033 | 1053 | 1949 | 1977 | 2739,apocdud | BRACE | pz | damyo | yourwombat,Yes,Asia
+JiJieHao,total,3,,,,Europe
+JiJieHao,lineup,3,958 | 1473 | 1942 | 4033 | 6836,sinnopsyy | Bibu | CacaNito | m1N1 | 0SAMAS,Unknown,Europe
+Mindfreak,total,3,,,,Asia
+Mindfreak,lineup,3,271 | 1961 | 7833 | 25837 | 25863,tucks | gump | pain | Texta | Crunchy,Unknown,Asia
+Rooster,total,3,,,,Asia
+Rooster,lineup,3,901 | 1069 | 4164 | 4314 | 4505,chelleos | asap | TjP | Sliimey | Terryyy,Unknown,Asia
+SemperFi,total,3,,,,Asia
+SemperFi,lineup,3,897 | 2736 | 3061 | 3292 | 3337,HaZR | ADDICT | SaVage | keen | shadiy,No,Asia
+ShindeN,total,3,,,,Americas
+ShindeN,lineup,3,1857 | 3501 | 4500 | 4707 | 27335,tom1jed | abizz | ivanzinho | naz | FraGuTy,Yes,Americas
+Team Venom,total,3,,,,Europe
+Team Venom,lineup,3,291 | 716 | 5509 | 6729 | 25794,innocent | Sobol | Flayy | Qlocuu | hfah,Yes,Europe
+Team Voca,total,3,,,,Americas
+Team Voca,lineup,3,1166 | 1696 | 2086 | 2517 | 3274,Junior | nosraC | retchy | snav | jeorgesnorts,Yes,Americas
+100 Thieves,total,2,,,,Europe
+100 Thieves,lineup,2,11 | 27 | 3596 | 6665 | 8274,device | rain | Gizmy | sirah | poiii,No,Europe
+9INE,total,2,,,,Europe
+9INE,lineup,2,436 | 483 | 3241 | 4825 | 6721,raalz | faveN | kraghen | MoDo | cej0t,No,Europe

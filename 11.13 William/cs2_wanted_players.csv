@@ -1,0 +1,607 @@
+player_id,player_name,nationality,matches_played,role_1,role_2,team_name,first_match_date,last_match_date
+625,yuurih (Yuri Santos),Brazil,165,Rifleman,Support,FURIA Esports,2025-01-29,2026-11-06
+628,KSCERATO (Kaike Cerato),Brazil,165,Rifleman,Lurker,FURIA Esports,2025-01-29,2026-11-06
+197,woxic (Özgür Eker),Türkiye,158,AWPer,,Aurora Gaming,2025-01-24,2026-11-04
+156,XANTARES (Ismailcan Dörtkardeş),Türkiye,155,Rifleman,,Aurora Gaming,2025-01-24,2026-11-04
+2126,torzsi (Ádám Torzsás),Hungary,147,AWPer,,MOUZ,2025-02-01,2026-11-07
+1,FalleN (Gabriel Toledo),Brazil,146,IGL,,FURIA Esports,2025-05-10,2026-11-06
+26759,molodoy (Danil Golubenko),Kazakhstan,146,AWPer,,FURIA Esports,2025-05-10,2026-11-06
+564,YEKINDAR (Mareks Gaļinskis),Latvia,146,Rifleman,Entry Fragger,FURIA Esports,2025-05-10,2026-11-06
+3020,bLitz (Byambasuren Garidmagnai),Mongolia,143,IGL,,The Mongolz,2025-02-02,2026-11-07
+5827,910 (Usukhbayar Banzragch),Mongolia,143,AWPer,,The Mongolz,2025-02-02,2026-11-07
+146,ropz (Robin Kool),Estonia,142,Rifleman,Lurker,Team Vitality,2025-01-24,2026-10-31
+1549,flameZ (Shahar Shushan),Israel,142,Rifleman,Entry Fragger,Team Vitality,2025-01-24,2026-10-31
+550,ZywOo (Mathieu Herbaut),France,142,AWPer,,Team Vitality,2025-01-24,2026-10-31
+26,NiKo (Nikola Kovač),Bosnia and Herzegovina,139,Rifleman,,Team Falcons,2025-02-01,2026-11-04
+3459,HeavyGod (Nikita Martynenko),Israel,137,Rifleman,Lurker,G2 Esports,2025-01-23,2026-11-03
+19,apEX (Dan Madesclaire),France,135,IGL,,Team Vitality,2025-01-24,2026-10-11
+1401,B1T (Valeriy Vakhovskiy),Ukraine,129,Rifleman,Lurker,Natus Vincere,2025-01-24,2026-11-07
+1443,mezii (William Merriman),United Kingdom,129,Rifleman,Support,Team Vitality,2025-01-24,2026-10-11
+169,Aleksib (Aleksi Virolainen),Finland,129,IGL,,Natus Vincere,2025-01-24,2026-11-07
+1834,iM (Ivan Mihai),Romania,129,Rifleman,,Natus Vincere,2025-01-24,2026-11-07
+2934,w0nderful (Igor Zhdanov),Ukraine,129,AWPer,,Natus Vincere,2025-01-24,2026-11-07
+3192,Techno (Munkhbold Sodbayar),Mongolia,127,Rifleman,,The Mongolz,2025-02-02,2026-06-15
+4765,mzinho (Ayush Batbold),Mongolia,127,Rifleman,,The Mongolz,2025-02-02,2026-06-15
+157,MAJ3R (Engin Küpeli),Türkiye,126,IGL,,Aurora Gaming,2025-01-24,2026-06-20
+4903,Wicadia ( Ali Haydar Yalçın),Türkiye,126,Rifleman,Lurker,Aurora Gaming,2025-01-24,2026-06-20
+4710,Donk (Danil Kryshkovets),Russia,123,Rifleman,Entry Fragger,Team Spirit,2025-01-23,2026-10-28
+704,frozen (David Čerňanský),Slovakia,123,Rifleman,Lurker,FaZe Clan,2025-02-01,2026-11-03
+965,sh1ro (Dmitry Sokolov),Russia,123,AWPer,,Team Spirit,2025-01-23,2026-10-28
+4011,Graviti (Filip Brankovic),France,122,IGL,,Team 3DMAX,2025-01-29,2026-08-15
+499,Maka (Bryan Canda),France,121,IGL,,Team 3DMAX,2025-01-29,2026-08-15
+1757,Jabbi (Jakob Nygaard),Denmark,119,Rifleman,,Astralis,2025-01-29,2026-09-10
+3248,Staehr (Victor Staehr),Denmark,119,Rifleman,,Astralis,2025-01-29,2026-09-10
+3072,Ex3rcice (Pierre Bulinge),France,115,Rifleman,,Team 3DMAX,2025-01-29,2026-05-21
+656,Lucky (Lucas Chastang),France,115,Rifleman,,Team 3DMAX,2025-01-29,2026-05-21
+2041,m0NESY (Ilya Osipov),Russia,114,AWPer,,Team Falcons,2025-04-21,2026-11-04
+1165,dumau (Eduardo Wolkmer),Brazil,112,Rifleman,,Legacy,2025-04-06,2026-11-03
+997,latto (Bruno Rebelatto),Brazil,112,Rifleman,Lurker,Legacy,2025-04-06,2026-11-03
+3060,Spinx (Lotan Giladi),Israel,108,Rifleman,,MOUZ,2025-02-14,2026-05-24
+690,biguzera (Rodrigo Bittencourt),Brazil,101,IGL,,paiN Gaming,2025-01-24,2026-08-28
+28,karrigan (Finn Andersen),Denmark,100,IGL,,FaZe Clan,2025-02-01,2026-04-06
+7201,makazze (Drin Shaqiri),Kosovo,100,Rifleman,Entry Fragger,Natus Vincere,2025-07-26,2026-11-07
+3447,n1ssim (Vinicius Pereira),Brazil,99,Rifleman,Support,Legacy,2025-04-06,2026-09-13
+2611,kyxsan (Damjan Stoilkovski),North Macedonia,98,IGL,,Team Falcons,2025-02-01,2026-04-19
+736,HooXi (Rasmus Nielsen),Denmark,98,IGL,,Astralis,2025-05-10,2026-09-10
+2200,Jimpphat (Jimi Salo),Finland,96,Rifleman,Lurker,MOUZ,2025-02-01,2026-04-17
+3121,xertioN (Dorian Berman),Israel,96,Rifleman,Entry Fragger,MOUZ,2025-02-01,2026-04-17
+315,Brollan (Ludvig Brolin),Sweden,96,IGL,,MOUZ,2025-02-01,2026-04-17
+416,huNter- (Nemanja Kovač),Serbia,96,IGL,,G2 Esports,2025-07-26,2026-11-03
+945,TeSeS (Rene Madsen),Denmark,95,Rifleman,Lurker,Team Falcons,2025-07-26,2026-11-04
+692,broky (Helvijs Saukants),Latvia,94,AWPer,,FaZe Clan,2025-02-01,2026-05-13
+143,REZ (Fredrik Sterner),Sweden,93,Rifleman,,GamerLegion,2025-01-29,2026-09-09
+3246,Tauson (Sebastian Tauson Lindelof),Denmark,93,Rifleman,Support,GamerLegion,2025-01-29,2026-09-09
+78,NAF (Keith Markovic),Canada,93,Rifleman,Lurker,Team Liquid,2025-01-29,2026-11-04
+26434,Kyousuke (Maksim Lukin),Russia,91,Rifleman,Support,Team Falcons,2025-07-26,2026-11-04
+25509,esenthial (Dmytro Tsvir),Ukraine,89,Rifleman,,B8 Esports,2025-06-03,2026-11-04
+3490,alex666 (Alexey Yarmoshchuk),Ukraine,89,Rifleman,,B8 Esports,2025-06-03,2026-11-04
+5502,npl (Andrii Kukharskyi),Ukraine,89,IGL,,B8 Esports,2025-06-03,2026-11-04
+881,malbsMd (Mario Samayoa),Guatemala,89,Rifleman,Entry Fragger,G2 Esports,2025-01-23,2026-03-10
+18,bodyy (Alexandre Pianaro),France,88,IGL,,Team 3DMAX,2025-02-14,2026-02-16
+6284,PR (Oldřich Nový),Czechia,88,Rifleman,Lurker,GamerLegion,2025-01-29,2026-06-07
+7286,kensizor (Artem Kapran),Ukraine,87,Rifleman,,B8 Esports,2025-06-03,2026-11-04
+5774,ultimate (Roland Tomkowiak),Poland,86,AWPer,,Team Liquid,2025-01-29,2026-06-05
+6237,jottA (Samet Köklü),Türkiye,85,Rifleman,,Aurora Gaming,2025-01-24,2025-12-01
+1871,nqz (Lucas Soarez),Brazil,84,AWPer,,paiN Gaming,2025-01-24,2026-03-09
+6735,saadzin (Guilherme Pacheco),Brazil,84,AWPer,,Legacy,2025-04-06,2026-06-14
+266,Jame (Ali Djami),Russia,82,IGL,,PARIVISION,2025-09-18,2026-11-06
+6900,xiELO (Vladislav Lysov),Russia,82,Rifleman,,PARIVISION,2025-09-18,2026-11-06
+1151,JamYoung (Yang Yi),China,76,Rifleman,,TYLOO,2025-03-01,2026-11-04
+1661,SunPayus (Alvaro Garcia),Spain,76,AWPer,,G2 Esports,2025-07-26,2026-06-19
+4400,Mercury (Jingxiang Wang),China,76,Rifleman,,TYLOO,2025-03-01,2026-11-04
+4574,insani (Felipe Kuratani),Brazil,76,Rifleman,,MIBR,2025-01-29,2026-09-19
+5620,Snowzin (João Vinicius),Brazil,76,Rifleman,Support,paiN Gaming,2025-05-12,2026-08-28
+6146,Moseyuh (Qianhao Chen),China,76,Rifleman,,TYLOO,2025-03-01,2026-11-04
+3526,senzu (Munkhbold Azbayar),Mongolia,74,Rifleman,,The Mongolz,2025-02-02,2025-10-19
+2726,siuhy (Kamil Szkaradek),Poland,71,IGL,,Team Liquid,2025-04-06,2026-06-05
+3062,Jee (Dongkai Ji),China,71,AWPer,,TYLOO,2025-03-01,2026-11-04
+1548,Nertz (Guy Iluz),Israel,70,Rifleman,,Team Liquid,2025-01-29,2026-03-05
+11,device (Nicolai Reedtz),Denmark,68,AWPer,,Astralis,2025-01-29,2025-12-02
+6715,Jcobbb (Jakub Pietruszewski),Poland,68,Rifleman,Entry Fragger,FaZe Clan,2025-09-05,2026-11-03
+16113,zweih (Ivan Gogin),Russia,67,Rifleman,,PARIVISION,2026-01-23,2026-11-06
+1199,ztr (Erik Gustafsson),Sweden,66,IGL,,GamerLegion,2025-01-29,2025-11-26
+1003,magixx (Boris Vorobiev),Russia,63,IGL,,Team Spirit,2026-01-23,2026-10-28
+3395,tN1R (Andrey Tatarinovich),Belarus,63,Rifleman,Lurker,Team Spirit,2026-01-23,2026-10-28
+3397,zont1x (Myroslav Plakhotia),Ukraine,63,Rifleman,Support,Team Spirit,2026-01-23,2026-10-28
+5420,Magnojez (Kirill Rodnov),Russia,63,Rifleman,,BetBoom Team,2025-01-23,2026-11-07
+457,Boombl4 (Kirill Mikhailov),Russia,62,IGL,,BetBoom Team,2025-06-03,2026-11-07
+295,chopper (Leonid Vishnyakov),Russia,60,IGL,,Team Spirit,2025-01-23,2025-12-13
+4498,brnz4n (Breno Poletto),Brazil,60,Rifleman,,MIBR,2025-03-01,2026-08-16
+6252,Dem0N (Dmytro Myroshnychenko),Ukraine,60,Rifleman,,FUT Esports,2025-10-14,2026-10-29
+6360,Krabeni (Aulon Fazlija),Kosovo,60,IGL,,FUT Esports,2025-10-14,2026-10-29
+8469,dziugss (Džiugas Steponavičius),Lithuania,60,Rifleman,Lurker,FUT Esports,2025-10-14,2026-10-29
+626,arT (Andrei Piovezan),Brazil,59,IGL,,Legacy,2026-03-01,2026-11-03
+2988,BELCHONOKK (Andrey Yasinskiy),Russia,57,Rifleman,,PARIVISION,2025-09-18,2026-06-13
+7528,nota (Emil Moskvitin),Russia,57,Rifleman,,PARIVISION,2025-09-18,2026-06-13
+2785,fame (Petr Bolyshev),Russia,56,Rifleman,,Virtus.pro,2025-01-29,2025-11-05
+572,FL1T (Evgeny Lebedev),Russia,56,Rifleman,Lurker,Virtus.pro,2025-01-29,2025-11-05
+8019,cmtry (Nikita Samolotov),Ukraine,56,Rifleman,,FUT Esports,2025-10-14,2026-08-31
+1687,slaxz- (Fritz Dietrich),Germany,55,AWPer,,M80,2025-03-01,2026-10-07
+2113,lake (Mason Sanderson),United States,55,Rifleman,,M80,2025-03-01,2026-10-07
+2810,s1n (Elias Stein),Germany,55,IGL,,M80,2025-03-01,2026-10-07
+845,Swisher (Michael Schmid),United States,55,Rifleman,,M80,2025-03-01,2026-10-07
+3368,nilo (Linus Bergman),Sweden,54,Rifleman,,Heroic,2025-07-15,2026-11-04
+1092,zorte (Alexandr Zagodyrenko),Russia,53,AWPer,,BetBoom Team,2025-06-03,2026-11-07
+26888,xelex (Adrian Vincze),Hungary,53,Rifleman,,MOUZ,2025-02-01,2026-11-07
+32,EliGE (Jonathan Jablonowski),United States,53,Rifleman,,Team Liquid,2025-10-14,2026-11-04
+4048,MATYS (Matúš Šimko),Slovakia,53,Rifleman,,G2 Esports,2025-07-26,2026-03-10
+5156,ICY (Kaisar Faiznurov),Kazakhstan,53,AWPer,,Virtus.pro,2025-01-29,2025-10-16
+1270,z4kr (Sike Zhang),China,52,AWPer,,Lynn Vision Gaming,2025-03-01,2026-08-29
+1271,Westmelon (Niu Zhe),China,52,Rifleman,,Lynn Vision Gaming,2025-03-01,2026-08-29
+2159,Starry (Lizhi Ye),China,52,Rifleman,,Lynn Vision Gaming,2025-03-01,2026-08-29
+7709,EmiliaQAQ (Junjie Tang),China,52,Rifleman,,Lynn Vision Gaming,2025-03-01,2026-08-29
+7958,C4LLM3SU3 (Qihao Su),China,52,Rifleman,Support,Lynn Vision Gaming,2025-03-01,2026-08-29
+8280,cobrazera (Anarbileg Uuganbayar),Mongolia,52,Rifleman,Lurker,The Mongolz,2026-01-31,2026-11-07
+3121,xertioN (Dorian Berman),Israel,51,IGL,,MOUZ,2026-05-09,2026-11-07
+1316,phzy (Love Smidebrant),Sweden,50,AWPer,,Astralis,2026-01-28,2026-09-10
+3533,Ryu (Gytis Glušauskas),Lithuania,50,Rifleman,,Astralis,2026-01-28,2026-09-10
+2846,max (Maximiliano Gonzalez),Uruguay,49,IGL,,9z Team,2025-10-15,2026-11-03
+3746,lux (Lucas Christofoletti Meneghini),Brazil,49,Rifleman,,Legacy,2025-04-06,2026-01-29
+709,sjuush (Rasmus Beck),Denmark,49,Rifleman,Support,Ninjas in Pyjamas,2025-05-10,2026-10-15
+1451,LNZ (Linus Holtäng),Sweden,48,IGL,,Heroic,2025-01-23,2025-11-05
+1548,Nertz (Guy Iluz),Israel,48,Rifleman,,G2 Esports,2026-04-13,2026-11-03
+32,EliGE (Jonathan Jablonowski),United States,48,Rifleman,Support,FaZe Clan,2025-02-01,2025-08-20
+3314,Hypex (Milan Polowiec),Poland,48,AWPer,,GamerLegion,2025-09-28,2026-09-09
+150,Snappi (Marco Pfeiffer),Denmark,47,IGL,,Ninjas in Pyjamas,2025-05-10,2026-08-16
+28229,s1zzi (Danylo Vinnyk),Ukraine,47,AWPer,,B8 Esports,2026-02-14,2026-11-04
+3357,luchov (Luciano Herrera),Argentina,46,Rifleman,,9z Team,2026-03-19,2026-11-03
+35,Twistzz (Russel Van Dulken),Canada,46,Rifleman,,FaZe Clan,2025-10-04,2026-04-06
+4393,dgt (Franco Manuel Garcia Cabrera),Uruguay,46,Rifleman,,9z Team,2026-03-19,2026-11-03
+5345,HUASOPEEK (Matías Ibañez),Chile,46,Rifleman,Support,9z Team,2026-03-19,2026-11-03
+880,meyern (Ignacio Meyer),Argentina,46,AWPer,,9z Team,2026-03-19,2026-11-03
+27,rain (Håvard Nygaard),Norway,45,Rifleman,Entry Fragger,FaZe Clan,2025-02-01,2025-08-20
+4393,dgt (Franco Manuel Garcia Cabrera),Uruguay,45,Rifleman,,paiN Gaming,2025-04-30,2025-12-06
+163,electronic (Denis Sharipov),Russia,44,IGL,,Virtus.pro,2025-01-29,2025-08-21
+4048,MATYS (Matúš Šimko),Slovakia,44,Rifleman,Support,G2 Esports,2026-04-29,2026-11-03
+41,Magisk (Emil Reif),Denmark,44,Rifleman,,Team Falcons,2025-02-01,2025-06-09
+4329,lauNX (Laurentiu Tarlea),Romania,44,Rifleman,,FUT Esports,2025-10-14,2026-06-15
+945,TeSeS (Rene Madsen),Denmark,44,Rifleman,Entry Fragger,Team Falcons,2025-02-01,2025-06-09
+1913,dav1d (David Tapia Maldonado),Chile,43,Rifleman,,paiN Gaming,2025-05-12,2025-12-06
+8252,xKacpersky (Kacper Gabara),Poland,43,Rifleman,,Ninjas in Pyjamas,2025-07-23,2026-10-15
+216,exit (Raphael Lacerda),Brazil,42,IGL,,MIBR,2025-01-29,2025-11-30
+2776,xfl0ud (Yasin Koç),Türkiye,42,Rifleman,Support,Heroic,2025-09-13,2026-06-04
+1050,Vexite (Declan Portelli),Australia,41,Rifleman,,FlyQuest,2025-01-29,2026-06-07
+164,tabseN (Johannes Wodarz),Germany,41,IGL,,BIG,2025-01-29,2026-09-09
+269,AttackeR (Yuanzhang Sheng),China,41,Rifleman,,TYLOO,2025-03-01,2025-12-01
+272,INS (Joshua Potter),Australia,41,Rifleman,,FlyQuest,2025-01-29,2026-06-07
+28,karrigan (Finn Andersen),Denmark,41,IGL,,Team Falcons,2026-05-09,2026-11-04
+484,stavn (Martin Lund),Denmark,41,Rifleman,Lurker,Astralis,2025-01-29,2025-08-20
+4896,Soulfly (Caner Kesici),Türkiye,41,Rifleman,Support,Aurora Gaming,2026-01-28,2026-06-20
+2799,headtr1ck (Daniil Valitov),Ukraine,40,AWPer,,B8 Esports,2025-06-03,2025-12-07
+31,nitr0 (Nicholas Cannella),United States,40,IGL,,NRG Esports,2025-03-01,2026-09-19
+3396,r1nkle (Artem Moroz),Ukraine,38,AWPer,,Ninjas in Pyjamas,2025-05-10,2026-03-21
+4065,FL4MUS (Timur Marev),Russia,36,Rifleman,Entry Fragger,Virtus.pro,2025-01-29,2025-06-16
+6,Snax (Janusz Pogorzelski),Poland,36,IGL,,G2 Esports,2025-01-23,2025-06-15
+1003,magixx (Boris Vorobiev),Russia,35,Rifleman,Support,Team Spirit,2025-01-23,2025-06-19
+28569,zero (Su Jingshen),China,35,Rifleman,Lurker,TYLOO,2026-03-19,2026-11-04
+3397,zont1x (Myroslav Plakhotia),Ukraine,35,Rifleman,Lurker,Team Spirit,2025-01-23,2025-06-19
+1451,LNZ (Linus Holtäng),Sweden,34,IGL,,MIBR,2026-04-04,2026-09-19
+2989,regali (Iulian Harjău),Romania,34,AWPer,,FlyQuest,2025-01-29,2025-11-30
+5028,venomzera (Carlos Eduardo),Brazil,34,Rifleman,Lurker,MIBR,2026-04-04,2026-09-19
+746,oSee (Josh Ohm),United States,34,AWPer,,NRG Esports,2025-03-01,2026-06-05
+1518,piriaz1n (Guilherme Barbosa),Brazil,33,AWPer,,paiN Gaming,2026-01-28,2026-08-28
+2707,saffee (Rafael Costa),Brazil,33,AWPer,,MIBR,2025-01-29,2025-07-24
+3060,Spinx (Lotan Giladi),Israel,33,Rifleman,,MOUZ,2026-07-30,2026-11-07
+6284,PR (Oldřich Nový),Czechia,33,Rifleman,Lurker,MOUZ,2026-07-30,2026-11-07
+887,vsm (Vinicius Moreira),Brazil,33,Rifleman,Lurker,paiN Gaming,2026-01-28,2026-08-28
+2200,Jimpphat (Jimi Salo),Finland,32,Rifleman,,Aurora Gaming,2026-08-12,2026-11-04
+2611,kyxsan (Damjan Stoilkovski),North Macedonia,32,IGL,,Aurora Gaming,2026-08-12,2026-11-04
+4903,Wicadia ( Ali Haydar Yalçın),Türkiye,32,Rifleman,,Aurora Gaming,2026-08-12,2026-11-04
+1039,nettik (Corey Browne),New Zealand,31,Rifleman,,FlyQuest,2025-04-21,2026-06-07
+3032,br0 (Alexander Bro),Denmark,31,Rifleman,,NRG Esports,2025-09-28,2026-06-05
+416,huNter- (Nemanja Kovač),Serbia,31,Rifleman,,G2 Esports,2025-01-23,2025-06-15
+530,Sonic (Aran Groesbeek),South Africa,31,Rifleman,,NRG Esports,2025-09-28,2026-06-05
+1486,Misutaaa (Kévin Rabier),France,29,Rifleman,,Team 3DMAX,2026-03-01,2026-08-15
+2179,jL (Justinas Lekavicius),Lithuania,29,Rifleman,,Natus Vincere,2025-01-24,2025-06-20
+3112,story (João Vieira),Portugal,29,AWPer,,SAW,2025-01-29,2025-11-01
+3513,Ag1L (André Gil),Portugal,29,Rifleman,Lurker,SAW,2025-01-29,2025-11-01
+927,MUTiRiS (Christopher Fernandes),Portugal,29,IGL,,SAW,2025-01-29,2025-11-01
+1850,try (Santino Rigal),Argentina,28,AWPer,,Legacy,2026-08-12,2026-11-03
+2936,s1ren (Pavel Ogloblin),Russia,28,Rifleman,,BetBoom Team,2026-07-01,2026-11-07
+3110,ewjerkz (Michel Pinto),Portugal,28,Rifleman,,Ninjas in Pyjamas,2025-05-10,2025-12-02
+3289,d1Ledez (Daniil Kustov),Russia,28,Rifleman,,BetBoom Team,2026-07-01,2026-11-07
+3395,tN1R (Andrey Tatarinovich),Belarus,28,Rifleman,,Heroic,2025-01-29,2025-08-22
+35,Twistzz (Russel Van Dulken),Canada,28,Rifleman,Support,Team Liquid,2025-04-06,2025-09-20
+41,Magisk (Emil Reif),Denmark,28,Rifleman,Lurker,Astralis,2025-09-12,2025-12-02
+4421,sl3nd (Henrich Hevesi),Hungary,28,AWPer,,GamerLegion,2025-01-29,2025-05-19
+5364,Yxngstxr (Simon Boije),Sweden,28,Rifleman,,Heroic,2025-01-29,2025-08-22
+998,Lucaozy (Lucas Neves),Brazil,28,Rifleman,,MIBR,2025-01-29,2025-06-10
+6030,JBa (Josh Barutt),United States,27,Rifleman,Support,M80,2026-03-01,2026-10-07
+4042,susp (Tim Ångström),Sweden,26,Rifleman,,Heroic,2026-01-22,2026-11-04
+532,JT (Johnny Theodosiou),South Africa,26,IGL,,Passion UA,2025-09-18,2026-05-13
+6335,nicx (Nick Lee),United States,26,Rifleman,,Passion UA,2025-09-18,2026-05-13
+6470,Chr1zN (Christoffer Storgaard),Denmark,26,IGL,,Heroic,2026-01-22,2026-11-04
+1002,degster (Abdul Gasanov),Russia,25,AWPer,,Team Falcons,2025-02-01,2025-04-13
+16113,zweih (Ivan Gogin),Russia,25,Rifleman,,Team Spirit,2025-07-27,2025-12-13
+1719,cxzi (Danny Strzelczyk),United States,25,Rifleman,,Complexity,2025-01-29,2025-07-24
+3344,Xant3r (Kirill Kononov),Russia,25,Rifleman,,Nemiga Gaming,2025-03-01,2026-10-31
+3396,r1nkle (Artem Moroz),Ukraine,25,AWPer,,G2 Esports,2026-08-12,2026-11-03
+472,Grim (Michael Wince),United States,25,Rifleman,,Complexity,2025-01-29,2025-07-24
+5298,Kvem (Vladislav Korol),Ukraine,25,Rifleman,,Passion UA,2025-09-18,2026-05-11
+532,JT (Johnny Theodosiou),South Africa,25,IGL,,Complexity,2025-01-29,2025-07-24
+6,Snax (Janusz Pogorzelski),Poland,25,IGL,,GamerLegion,2026-01-23,2026-08-19
+6142,khaN (Beksultan Ospan),Kazakhstan,25,AWPer,,Nemiga Gaming,2025-03-01,2026-10-31
+6335,nicx (Nick Lee),United States,25,Rifleman,,Complexity,2025-01-29,2025-07-24
+881,malbsMd (Mario Samayoa),Guatemala,25,Rifleman,Support,Team Liquid,2026-03-19,2026-11-04
+1394,dav1g (David Granado Bermudo),Spain,24,Rifleman,,Gentle Mates,2025-09-18,2026-05-13
+1662,sausol (Pere Solsona Saumell),Spain,24,Rifleman,,Gentle Mates,2025-09-18,2026-05-13
+4530,MartinezSa (Antonio Martinez Sánchez),Spain,24,AWPer,,Gentle Mates,2025-09-18,2026-05-13
+772,mopoz (Alejandro Fernández-Quejo Cano),Spain,24,Rifleman,,Gentle Mates,2025-09-18,2026-05-13
+773,alex (Alejandro Masanet),Spain,24,IGL,,Gentle Mates,2025-09-18,2026-05-13
+1913,dav1d (David Tapia Maldonado),Chile,23,Rifleman,Lurker,paiN Gaming,2025-01-24,2025-04-22
+3274,jeorgesnorts (Jeorge Endicott),United States,23,Rifleman,,NRG Esports,2025-03-01,2026-02-02
+35,Twistzz (Russel Van Dulken),Canada,23,IGL,,FaZe Clan,2026-04-29,2026-11-03
+4010,Neityu (Ryan Aubry),France,23,Rifleman,Support,FaZe Clan,2026-04-29,2026-11-03
+5364,Yxngstxr (Simon Boije),Sweden,23,AWPer,,Heroic,2026-01-22,2026-06-04
+7519,kl1m (Klimentiy Krivosheev),Russia,23,Rifleman,,MIBR,2025-10-14,2026-06-08
+2041,m0NESY (Ilya Osipov),Russia,22,AWPer,,G2 Esports,2025-01-23,2025-04-13
+472,Grim (Michael Wince),United States,22,Rifleman,,NRG Esports,2026-03-01,2026-09-19
+103,jks (Justin Savage),Australia,21,Rifleman,Lurker,FlyQuest,2025-07-23,2026-06-07
+1098,Rainwaker (Alex Petrov),Bulgaria,21,Rifleman,Lurker,Monte,2026-03-01,2026-06-14
+1685,JDC (Jon de Castro),Germany,21,Rifleman,Lurker,BIG,2025-01-29,2025-07-25
+1958,Krimbo (Karim Moussa),Germany,21,Rifleman,,BIG,2025-01-29,2025-07-25
+2049,afro (Aurélien Drapier),France,21,AWPer,,Monte,2026-03-01,2026-06-14
+2063,Bymas (Aurimas Pipiras),Lithuania,21,Rifleman,,Monte,2026-03-01,2026-06-14
+2995,kyuubii (Can Kamber),Germany,21,Rifleman,Support,BIG,2025-01-29,2025-07-25
+3596,Gizmy (Jack von Spreckelsen),United Kingdom,21,IGL,,Monte,2026-03-01,2026-06-14
+439,cadiaN (Casper Møller),Denmark,21,IGL,,Astralis,2025-01-29,2025-04-10
+4833,hyped (Marcel Köhn),Germany,21,AWPer,,BIG,2025-01-29,2025-07-25
+540,Hallzerk (Hakon Fjaerli),Norway,21,AWPer,,Complexity,2025-01-29,2025-07-24
+5490,AZUWU (Oscar Bell),United Kingdom,21,Rifleman,,Monte,2026-03-01,2026-06-14
+1661,SunPayus (Alvaro Garcia),Spain,20,AWPer,,Heroic,2025-01-23,2025-06-10
+1685,JDC (Jon de Castro),Germany,20,Rifleman,,BIG,2026-06-02,2026-09-09
+1850,try (Santino Rigal),Argentina,20,AWPer,,Imperial Esports,2025-03-20,2025-12-06
+260,Liazz (Jay Tregillgas),Australia,20,Rifleman,Lurker,FlyQuest,2025-01-29,2025-06-06
+2710,kauez (Kaue Kaschuk),Brazil,20,Rifleman,,paiN Gaming,2025-01-24,2025-04-22
+2776,xfl0ud (Yasin Koç),Türkiye,20,Rifleman,Support,Heroic,2025-01-23,2025-06-10
+483,faveN (Josef Baumann),Germany,20,Rifleman,,BIG,2026-06-02,2026-09-09
+495,blameF (Benjamin Bremer),Denmark,20,Rifleman,,BIG,2026-06-02,2026-09-09
+627,VINI (Vinicius Figueiredo),Brazil,20,IGL,,Imperial Esports,2025-03-20,2025-12-06
+7784,gr1ks (Gleb Gazin),Belarus,20,Rifleman,,BIG,2026-06-02,2026-09-09
+7944,noway (Kaiky Santos),Brazil,20,Rifleman,,Imperial Esports,2025-03-20,2025-12-06
+1,FalleN (Gabriel Toledo),Brazil,19,IGL,,FURIA Esports,2025-01-29,2025-04-09
+204,chelo (Marcelo Cespedes),Brazil,19,Rifleman,,FURIA Esports,2025-01-29,2025-04-09
+2707,saffee (Rafael Costa),Brazil,19,AWPer,,paiN Gaming,2026-05-11,2026-08-28
+39,HObbit (Abay Khasenov),Kazakhstan,19,Rifleman,,PARIVISION,2026-07-01,2026-11-06
+5364,Yxngstxr (Simon Boije),Sweden,19,Rifleman,Lurker,Heroic,2025-09-13,2025-11-05
+540,Hallzerk (Hakon Fjaerli),Norway,19,AWPer,,Passion UA,2025-09-18,2026-05-13
+983,skullz (Felipe Medeiros),Brazil,19,Rifleman,,FURIA Esports,2025-01-29,2025-04-09
+25998,mo0n (Abdurakhim Issa),Kazakhstan,18,AWPer,,magic,2026-05-09,2026-09-18
+26432,tENZY (Nikita Kochenyuk),Russia,18,Rifleman,,magic,2026-05-09,2026-09-18
+4065,FL4MUS (Timur Marev),Russia,18,Rifleman,Entry Fragger,BetBoom Team,2026-05-11,2026-06-18
+472,Grim (Michael Wince),United States,18,Rifleman,,Passion UA,2025-09-18,2026-01-29
+4922,sFade8 (Vitaliy Marushka),Ukraine,18,Rifleman,,magic,2026-05-09,2026-09-18
+5276,MaSvAl (Svyatoslav Masko),Belarus,18,Rifleman,Lurker,magic,2026-05-09,2026-09-18
+5620,Snowzin (João Vinicius),Brazil,18,Rifleman,Support,paiN Gaming,2025-01-24,2025-03-10
+572,FL1T (Evgeny Lebedev),Russia,18,Rifleman,,PARIVISION,2026-08-12,2026-11-06
+16113,zweih (Ivan Gogin),Russia,17,Rifleman,Lurker,Nemiga Gaming,2025-03-01,2025-06-13
+1871,nqz (Lucas Soarez),Brazil,17,AWPer,,MIBR,2026-07-01,2026-09-19
+3538,1eeR (Aliaksandr Nahorny),Belarus,17,Rifleman,Support,Nemiga Gaming,2025-03-01,2025-06-13
+5284,riskyb0b (Maksim Churikov),Russia,17,IGL,,Nemiga Gaming,2025-03-01,2025-06-13
+1891,fear (Rodion Smyk),Ukraine,16,IGL,,Fnatic,2025-10-14,2025-12-01
+26127,alkarenn (Alimzhan Bitimbay),Kazakhstan,16,AWPer,,Heroic,2025-08-20,2025-11-05
+3395,tN1R (Andrey Tatarinovich),Belarus,16,Rifleman,,Team Spirit,2025-10-04,2025-12-13
+4042,susp (Tim Ångström),Sweden,16,Rifleman,,Wildcard Gaming,2025-01-29,2025-07-16
+4923,AW (Andrey Anisimov),Russia,16,Rifleman,,magic,2026-05-09,2026-09-10
+495,blameF (Benjamin Bremer),Denmark,16,Rifleman,Lurker,Fnatic,2025-10-14,2025-12-01
+530,Sonic (Aran Groesbeek),South Africa,16,Rifleman,Lurker,Wildcard Gaming,2025-01-29,2025-07-16
+65,KRIMZ (Freddy Johansson),Sweden,16,Rifleman,Support,Fnatic,2025-10-14,2025-12-01
+7082,Jambo (Dmytro Semera),Ukraine,16,AWPer,,Fnatic,2025-10-14,2025-12-01
+7404,JBOEN (Jason Nielsen),Denmark,16,AWPer,,FaZe Clan,2026-07-01,2026-11-03
+8305,jackasmo (Nikita Skyba),Ukraine,16,Rifleman,,Fnatic,2025-10-14,2025-12-01
+103,jks (Justin Savage),Australia,15,Rifleman,,Team Liquid,2025-01-29,2025-03-23
+1817,reck (Ethan Serrano),United States,15,Rifleman,,M80,2025-03-01,2025-06-09
+204,chelo (Marcelo Cespedes),Brazil,15,Rifleman,,Imperial Esports,2025-10-15,2025-12-06
+35,Twistzz (Russel Van Dulken),Canada,15,IGL,,Team Liquid,2025-01-29,2025-03-23
+4923,AW (Andrey Anisimov),Russia,15,Rifleman,,PARIVISION,2025-09-18,2025-12-05
+983,skullz (Felipe Medeiros),Brazil,15,Rifleman,Lurker,Imperial Esports,2025-10-15,2025-12-06
+1316,phzy (Love Smidebrant),Sweden,14,AWPer,,Wildcard Gaming,2025-01-29,2025-06-06
+2091,dukefissura ( Suleımen Orazaly),Kazakhstan,14,Rifleman,,HOTU,2025-05-10,2026-04-15
+2179,jL (Justinas Lekavicius),Lithuania,14,Rifleman,,MOUZ,2026-05-09,2026-05-24
+2225,zevy (Romeu Rocco),Brazil,14,AWPer,,Fluxo,2025-06-03,2025-11-27
+25560,Dawy (David Bibik),Ukraine,14,Rifleman,,Inner Circle,2025-09-28,2026-08-30
+26198,onic (Viktor Babii),Ukraine,14,Rifleman,Lurker,Inner Circle,2025-09-28,2026-08-30
+3192,Techno (Munkhbold Sodbayar),Mongolia,14,Rifleman,Support,The Mongolz,2026-07-31,2026-11-07
+34,stanislaw (Peter Jarguz),Canada,14,IGL,,Wildcard Gaming,2025-01-29,2025-06-06
+3445,Kye (Kayke Bertolucci),Brazil,14,Rifleman,Support,Fluxo,2025-06-03,2025-11-27
+5135,mizu (Dmitry Kondratev),Russia,14,Rifleman,,HOTU,2025-05-10,2026-04-15
+6030,JBa (Josh Barutt),United States,14,Rifleman,Support,Wildcard Gaming,2025-01-29,2025-06-06
+626,arT (Andrei Piovezan),Brazil,14,IGL,,Fluxo,2025-06-03,2025-11-27
+948,hades (Aleksander Miskiewicz),Poland,14,AWPer,,G2 Esports,2025-05-10,2025-06-15
+163,electronic (Denis Sharipov),Russia,13,Rifleman,Entry Fragger,BCGame,2026-01-28,2026-05-21
+1802,HexT (Jadan Postma),Canada,13,Rifleman,,M80,2025-09-05,2025-12-02
+2179,jL (Justinas Lekavicius),Lithuania,13,Rifleman,,Team Vitality,2026-08-27,2026-10-31
+27,rain (Håvard Nygaard),Norway,13,Rifleman,Support,FaZe Clan,2025-09-05,2025-10-12
+27474,slax (Vyacheslav Vinokurov),Russia,13,Rifleman,,PARIVISION,2026-07-01,2026-09-10
+2936,s1ren (Pavel Ogloblin),Russia,13,Rifleman,Support,BetBoom Team,2025-01-23,2025-07-19
+3289,d1Ledez (Daniil Kustov),Russia,13,Rifleman,Support,BetBoom Team,2026-06-02,2026-06-18
+3696,Kursy (Jeremy Gast),France,13,AWPer,,GamerLegion,2025-07-15,2025-09-17
+44,s1mple (Aleksandr Kostyliev),Ukraine,13,AWPer,,FaZe Clan,2025-05-19,2025-06-21
+44,s1mple (Aleksandr Kostyliev),Ukraine,13,AWPer,,BCGame,2026-01-28,2026-05-21
+553,Ax1Le (Sergey Rykhtorov),Russia,13,Rifleman,Lurker,BetBoom Team,2025-01-23,2025-07-19
+6617,krazy (Adones Nobry),Portugal,13,Rifleman,,BCGame,2026-01-28,2026-05-21
+1912,nin9 (Yesuntumur Gantulga),Mongolia,12,AWPer,,The Huns Esports,2025-03-19,2026-05-12
+20794,cairne (Artem Mushynskyi),Ukraine,12,Rifleman,,Ninjas in Pyjamas,2026-01-28,2026-05-21
+2302,Bart4k (Baatarkhuu Batbold),Mongolia,12,IGL,,The Huns Esports,2025-03-19,2026-05-12
+27048,tO0RO (Vadim Arkov),Russia,12,Rifleman,,Virtus.pro,2025-09-12,2025-11-05
+3524,controlez (Unudelger Baasanjargal),Mongolia,12,Rifleman,,The Mongolz,2025-11-03,2025-12-11
+612,Perfecto (Ilya Zalutskiy),Russia,12,IGL,,Virtus.pro,2025-09-12,2025-11-05
+6617,krazy (Adones Nobry),Portugal,12,Rifleman,,SAW,2025-07-15,2025-11-01
+7395,aragornN (António Barbosa),Portugal,12,Rifleman,,SAW,2025-07-15,2025-11-01
+1802,HexT (Jadan Postma),Canada,11,Rifleman,,NRG Esports,2025-03-01,2025-06-06
+2152,nicoodoz (Nico Tamjidi),Denmark,11,AWPer,,OG,2025-06-03,2025-10-16
+2790,kade0 (Aydos Khairzhan),Kazakhstan,11,Rifleman,,HOTU,2025-05-10,2025-10-07
+3032,br0 (Alexander Bro),Denmark,11,Rifleman,Lurker,NRG Esports,2025-03-01,2025-06-06
+3749,Decenty (Lucas Bacelar),Brazil,11,Rifleman,,Fluxo,2025-09-28,2025-11-27
+4518,spooke (Olle Grundström),Sweden,11,Rifleman,,OG,2025-06-03,2025-10-16
+484,stavn (Martin Lund),Denmark,11,Rifleman,Lurker,Ninjas in Pyjamas,2026-05-20,2026-10-15
+6470,Chr1zN (Christoffer Storgaard),Denmark,11,IGL,,OG,2025-06-03,2025-10-16
+998,Lucaozy (Lucas Neves),Brazil,11,Rifleman,,Fluxo,2025-09-28,2025-11-27
+1200,eraa (Sean Knutsson),Sweden,10,Rifleman,,Alliance,2026-07-01,2026-09-11
+209,dexter (Christopher Nong),Australia,10,IGL,,FlyQuest,2025-01-29,2025-03-05
+2276,sk0R (Tengis Batjargal),Mongolia,10,Rifleman,,The Huns Esports,2025-10-14,2026-05-12
+25616,Jorko (Georgi Mitev),Bulgaria,10,AWPer,,Team Liquid,2026-07-30,2026-11-04
+25889,frontales (Kim Argunov),Russia,10,AWPer,,HOTU,2025-09-28,2026-04-15
+2776,xfl0ud (Yasin Koç),Türkiye,10,Rifleman,,FUT Esports,2026-08-12,2026-08-31
+3413,xerolte (Munkhtogtokh Enkhbat),Mongolia,10,Rifleman,,The Huns Esports,2025-10-14,2026-05-12
+3768,Gafolo (Victor Andrade),Brazil,10,AWPer,,DENDELE CS,2026-06-02,2026-10-27
+3904,bobeksde (Jonatan Persson),Sweden,10,Rifleman,,Alliance,2026-07-01,2026-09-11
+4080,maxster (Max Jansson),Sweden,10,Rifleman,,EYEBALLERS,2026-04-04,2026-07-05
+4261,koala (Fahad Khaled Alkadyan),Saudi Arabia,10,Rifleman,,DENDELE CS,2026-06-02,2026-10-27
+4565,Ro1f (Kalle Johansson),Sweden,10,Rifleman,,EYEBALLERS,2026-04-04,2026-07-05
+4875,maxxkor (Máximo Cortina),Argentina,10,AWPer,,DENDELE CS,2026-06-02,2026-10-27
+49,twist (Simon Eliasson),Sweden,10,Rifleman,,Alliance,2026-07-01,2026-09-11
+532,JT (Johnny Theodosiou),South Africa,10,IGL,,Team Liquid,2026-07-30,2026-11-04
+5973,rdnzao (Daniel Monteiro),Brazil,10,Rifleman,,DENDELE CS,2026-06-02,2026-10-27
+62,JW (Jesper Wecksell),Sweden,10,AWPer,,EYEBALLERS,2026-04-04,2026-07-05
+6786,doc (Danilo Barros),Brazil,10,Rifleman,,DENDELE CS,2026-06-02,2026-10-27
+7327,upE (Markus Johansson),Sweden,10,AWPer,,Alliance,2026-07-01,2026-09-11
+7442,avid (Arvid Åberg),Sweden,10,Rifleman,,Alliance,2026-07-01,2026-09-11
+7495,dex (Sebastian Samuelsson),Sweden,10,Rifleman,,EYEBALLERS,2026-04-04,2026-07-05
+1673,SHOCK (Max Kvapil),Czechia,9,Rifleman,,Sinners Esports,2026-05-12,2026-07-03
+1675,beastik (Sebastian Dano),Czechia,9,IGL,,Sinners Esports,2026-05-12,2026-07-03
+1730,ChildKing (Junhao Peng),China,9,Rifleman,,Rare Atom,2025-04-06,2025-11-25
+1912,nin9 (Yesuntumur Gantulga),Mongolia,9,AWPer,,The Mongolz,2026-10-24,2026-11-07
+268,Summer (Yulun Cai),China,9,IGL,,Rare Atom,2025-04-06,2025-11-25
+3397,zont1x (Myroslav Plakhotia),Ukraine,9,Rifleman,,Team Spirit,2025-07-27,2025-08-20
+3844,AhaNg (Yihang Li),China,9,Rifleman,,Rare Atom,2025-04-06,2025-11-25
+4825,MoDo (Mădălin-Andrei Mirea),Romania,9,AWPer,,Sinners Esports,2026-05-12,2026-07-03
+5057,ArtFr0st (Artyom Kharitonov),Russia,9,AWPer,,BetBoom Team,2025-07-15,2025-10-29
+5490,AZUWU (Oscar Bell),United Kingdom,9,Rifleman,,SAW,2025-03-01,2025-04-22
+5875,tomaszin (Tomas Corna),Argentina,9,Rifleman,,MIBR,2026-09-08,2026-09-19
+6721,cej0t (Jan Dyl),Poland,9,Rifleman,,SAW,2025-03-01,2025-04-22
+7395,aragornN (António Barbosa),Portugal,9,Rifleman,,BCGame,2026-01-28,2026-04-07
+8073,stressarN (Jordan Manevski),North Macedonia,9,Rifleman,,Sinners Esports,2026-05-12,2026-07-03
+8126,kisserek (Kamil Banak),Poland,9,Rifleman,,Sinners Esports,2026-05-12,2026-07-03
+927,MUTiRiS (Christopher Fernandes),Portugal,9,IGL,,BCGame,2026-01-28,2026-04-07
+1586,Shr (Jose Gil),Portugal,8,Rifleman,,SAW,2025-01-29,2025-02-21
+1850,try (Santino Rigal),Argentina,8,AWPer,,Passion UA,2026-03-01,2026-05-13
+2163,KaiR0N (Aleksandr Anashkin),Russia,8,Rifleman,,Nemiga Gaming,2026-10-24,2026-10-31
+26179,syph0 (Daniel Ageyev),Kazakhstan,8,Rifleman,,Nemiga Gaming,2026-10-24,2026-10-31
+2732,XotiC (Zack Elshani),United States,8,AWPer,,NRG Esports,2025-09-28,2025-11-27
+7440,robo (Nikita Dushin),Russia,8,Rifleman,,Nemiga Gaming,2026-10-24,2026-10-31
+8280,cobrazera (Anarbileg Uuganbayar),Mongolia,8,Rifleman,Lurker,The Huns Esports,2025-03-19,2025-11-26
+928,rmn (Ricardo Oliveira),Portugal,8,Rifleman,,SAW,2025-01-29,2025-02-21
+1443,mezii (William Merriman),United Kingdom,7,IGL,,Team Vitality,2026-10-24,2026-10-31
+147,HEN1 (Henrique Teles),Brazil,7,AWPer,,Gaimin Gladiators,2026-03-01,2026-06-03
+1507,drop (André Abreu),Brazil,7,Rifleman,Support,MIBR,2025-01-29,2025-02-17
+1644,nEMANHA (Nemanja Đukić),Serbia,7,IGL,,Wildcard Gaming,2026-04-04,2026-08-15
+1802,HexT (Jadan Postma),Canada,7,Rifleman,,Wildcard Gaming,2026-04-04,2026-08-15
+1817,reck (Ethan Serrano),United States,7,Rifleman,,Wildcard Gaming,2026-04-04,2026-08-15
+205,NEKIZ (Gabriel Schenato),Brazil,7,Rifleman,,Gaimin Gladiators,2026-03-01,2026-06-03
+20794,cairne (Artem Mushynskyi),Ukraine,7,Rifleman,,Inner Circle,2025-09-28,2025-10-07
+2109,cptkurtka023 (Arsenly Derevinskly),Ukraine,7,Rifleman,,Inner Circle,2026-04-04,2026-08-30
+2710,kauez (Kaue Kaschuk),Brazil,7,Rifleman,,RED Canids,2025-11-24,2026-04-15
+2799,headtr1ck (Daniil Valitov),Ukraine,7,AWPer,,Inner Circle,2026-04-04,2026-08-30
+28266,tikuak (Zolbayar Chimedtseren),Mongolia,7,Rifleman,,The Mongolz,2026-07-31,2026-09-09
+29604,DarkMeister (Dugarsuren Ireedui),Mongolia,7,Rifleman,,The Mongolz,2026-07-31,2026-09-09
+3112,story (João Vieira),Portugal,7,AWPer,,FlyQuest,2026-06-02,2026-06-07
+3447,n1ssim (Vinicius Pereira),Brazil,7,Rifleman,Support,Legacy,2026-10-14,2026-10-27
+3696,Kursy (Jeremy Gast),France,7,AWPer,,Team 3DMAX,2026-07-01,2026-08-15
+4019,chay (Richard Sheidy),Brazil,7,IGL,,RED Canids,2025-11-24,2026-04-15
+4481,JOTA (Jhonatan Willian),Brazil,7,Rifleman,,Gaimin Gladiators,2026-03-01,2026-06-03
+4600,Buzz (Christian Andersen),Denmark,7,Rifleman,,OG,2025-06-03,2025-06-08
+493,n0rb3r7 (David Danielyan),Russia,7,Rifleman,Support,HOTU,2025-09-28,2025-10-07
+5728,n0te (Roman Hamze),Belgium,7,IGL,,Ninjas in Pyjamas,2026-07-01,2026-08-16
+612,Perfecto (Ilya Zalutskiy),Russia,7,Rifleman,Support,Virtus.pro,2025-07-15,2025-08-21
+6307,nifee (Dmitry Tediashvili),Ukraine,7,IGL,,Inner Circle,2025-09-28,2025-10-07
+656,Lucky (Lucas Chastang),France,7,Rifleman,Support,Team 3DMAX,2026-07-01,2026-08-15
+752,Luken (Luca Nadotti),Argentina,7,Rifleman,,Gaimin Gladiators,2026-03-01,2026-06-03
+7774,Flierax (Artem Khioara),Ukraine,7,Rifleman,Support,Inner Circle,2025-09-28,2025-10-07
+7784,gr1ks (Gleb Gazin),Belarus,7,Rifleman,,Heroic,2025-07-15,2025-07-28
+8304,zeRRoFIX (Eduard Petrovskyi),Ukraine,7,Rifleman,Support,Inner Circle,2026-04-04,2026-08-30
+949,mhL (Miłosz Knasiak),Poland,7,AWPer,,Wildcard Gaming,2026-04-04,2026-08-15
+994,F1KU (Maciej Miklas),Poland,7,Rifleman,Support,OG,2025-06-03,2025-06-08
+3517,arrozdoce (Rafael Wing),Portugal,6,Rifleman,,Ninjas in Pyjamas,2025-05-10,2025-05-16
+3904,bobeksde (Jonatan Persson),Sweden,6,Rifleman,,EYEBALLERS,2026-04-04,2026-04-09
+504,Kaze (Andrew Khong),Malaysia,6,AWPer,,Rare Atom,2025-04-06,2025-07-16
+1004,rigoN (Rigon Gashi),Switzerland,5,Rifleman,,ENCE,2025-09-28,2025-10-02
+1199,ztr (Erik Gustafsson),Sweden,5,IGL,,FOKUS,2026-04-04,2026-04-08
+1455,WOOD7 (Adriano Cerato),Brazil,5,AWPer,,ODDIK,2025-05-10,2025-05-14
+16114,kashl1d (Danila Dronov),Russia,5,Rifleman,,K27,2026-05-09,2026-08-14
+2271,naitte (João Maia),Brazil,5,Rifleman,,ODDIK,2025-05-10,2025-05-14
+25616,Jorko (Georgi Mitev),Bulgaria,5,AWPer,,FOKUS,2026-04-04,2026-04-08
+25689,qw1nk1 (Daniil Kabilov),Russia,5,Rifleman,,K27,2026-05-09,2026-08-14
+25794,hfah (Oskar Wroński),Poland,5,Rifleman,,Betclic,2025-04-06,2025-04-10
+275,zhokiNg (Weijie Zhong),China,5,Rifleman,,TYLOO,2025-07-15,2026-10-27
+2785,fame (Petr Bolyshev),Russia,5,Rifleman,,1w Team,2026-10-03,2026-10-09
+2786,Prism (Wojciech Zięba),Poland,5,Rifleman,Support,Betclic,2025-04-06,2025-04-10
+2805,volt (Sebastian Malos),United Kingdom,5,Rifleman,,FOKUS,2026-04-04,2026-04-08
+2894,Djoko (Thomas Pavoni),France,5,Rifleman,,Team 3DMAX,2025-01-29,2025-02-03
+2936,s1ren (Pavel Ogloblin),Russia,5,Rifleman,Support,BetBoom Team,2026-05-11,2026-05-17
+2954,twenty3 (Alexandra Timonina),Russia,5,Rifleman,,Imperial Female,2025-01-29,2025-02-16
+2988,BELCHONOKK (Andrey Yasinskiy),Russia,5,Rifleman,,1w Team,2026-10-03,2026-10-09
+3314,Hypex (Milan Polowiec),Poland,5,AWPer,,Betclic,2025-04-06,2025-04-10
+3334,X5G7V (Daniil Maryshev),Russia,5,Rifleman,,K27,2026-05-09,2026-08-14
+3637,Banjo (Matias Kivistö),Finland,5,Rifleman,,FOKUS,2026-04-04,2026-04-08
+3749,Decenty (Lucas Bacelar),Brazil,5,Rifleman,,Imperial Esports,2025-03-20,2025-06-05
+4010,Neityu (Ryan Aubry),France,5,Rifleman,,ENCE,2025-09-28,2025-10-02
+4019,chay (Richard Sheidy),Brazil,5,IGL,,Imperial Esports,2025-03-20,2025-06-05
+4065,FL4MUS (Timur Marev),Russia,5,Rifleman,Entry Fragger,GamerLegion,2026-08-12,2026-09-09
+4440,matios (João Guedes),Brazil,5,Rifleman,,ODDIK,2025-05-10,2025-05-14
+4840,myltsi (Ville Vilkman),Finland,5,Rifleman,,ENCE,2025-09-28,2025-10-02
+5057,ArtFr0st (Artyom Kharitonov),Russia,5,AWPer,,1w Team,2026-10-03,2026-10-09
+528,Demho (Patryk Tomaszewski),Poland,5,Rifleman,,Betclic,2025-04-06,2025-04-10
+553,Ax1Le (Sergey Rykhtorov),Russia,5,Rifleman,,1w Team,2026-10-03,2026-10-09
+5620,Snowzin (João Vinicius),Brazil,5,Rifleman,,paiN Gaming,2025-04-06,2025-04-22
+5630,podi (Paavo Heiskanen),Finland,5,AWPer,,ENCE,2025-09-28,2025-10-02
+5664,Kat (Katarína Vašková),Slovakia,5,Rifleman,,Imperial Female,2025-01-29,2025-02-16
+607,sdy (Viktor Orudjev),Ukraine,5,IGL,,ENCE,2025-09-28,2025-10-02
+630,pancc (Fillipe Martins),Brazil,5,Rifleman,,ODDIK,2025-05-10,2025-05-14
+6336,Peeping (Jaxon Cornwell),United States,5,Rifleman,Support,Wildcard Gaming,2026-04-04,2026-04-08
+6424,Ksloks (Italo Meinberg),Brazil,5,Rifleman,,ODDIK,2025-05-10,2025-05-14
+660,ANa (Ana Dumbravă),Romania,5,AWPer,,Imperial Female,2025-01-29,2025-02-16
+6715,Jcobbb (Jakub Pietruszewski),Poland,5,Rifleman,Entry Fragger,Betclic,2025-04-06,2025-04-10
+680,zAAz (Zainab Turkie),Sweden,5,Rifleman,Lurker,Imperial Female,2025-01-29,2025-02-16
+7338,nicks (Nicollas Poloni),Brazil,5,Rifleman,,MIBR,2025-07-15,2025-07-24
+7645,deemO (Iago Henrique),Brazil,5,Rifleman,,paiN Gaming,2025-04-06,2025-04-22
+7785,XeeDo (Aleksey Mikulich),Belarus,5,Rifleman,,K27,2026-05-09,2026-08-14
+8,TaZ (Wiktor Wojtas),Poland,5,Rifleman,Support,G2 Esports,2025-05-10,2025-05-14
+8065,Matheos (Mateo Prišlin),Croatia,5,Rifleman,,FOKUS,2026-04-04,2026-04-08
+82,daps (Damian Steele),Canada,5,IGL,,NRG Esports,2025-11-24,2025-11-27
+948,hades (Aleksander Miskiewicz),Poland,5,AWPer,,Heroic,2025-10-14,2025-10-19
+966,nafany (Vladislav Gorshkov),Russia,5,IGL,,1w Team,2026-10-03,2026-10-09
+1098,Rainwaker (Alex Petrov),Bulgaria,4,Rifleman,Lurker,Luminosity Gaming,2026-07-02,2026-08-13
+1166,Junior (Paytyn Johnson),United States,4,AWPer,,Complexity,2025-06-03,2025-06-05
+1322,neuz (Uuganbayar Nyam-Otgon),Mongolia,4,Rifleman,,5star eSports,2026-09-08,2026-09-10
+142,felps (João Vasconcellos),Brazil,4,Rifleman,,Gaimin Gladiators,2026-03-01,2026-03-04
+1507,drop (André Abreu),Brazil,4,Rifleman,Support,RED Canids,2025-11-24,2025-11-26
+1526,BobZ (Pedro Rocha),Brazil,4,Rifleman,,Legacy,2026-10-03,2026-10-06
+159,somebody (Haowen Xu),China,4,Rifleman,Lurker,Rare Atom,2025-04-06,2025-04-09
+1661,SunPayus (Alvaro Garcia),Spain,4,AWPer,,FUT Esports,2026-10-24,2026-10-29
+2049,afro (Aurélien Drapier),France,4,AWPer,,Luminosity Gaming,2026-07-02,2026-08-13
+2063,Bymas (Aurimas Pipiras),Lithuania,4,Rifleman,,Luminosity Gaming,2026-07-02,2026-08-13
+2274,rate (Boldbaatar Tengis),Mongolia,4,Rifleman,,5star eSports,2026-09-08,2026-09-10
+2299,cool4st (Sodbileg Batbaatar),Mongolia,4,Rifleman,,Chinggis Warriors,2025-06-03,2025-06-05
+2305,clouden (Gereltod Jargal),Mongolia,4,Rifleman,,5star eSports,2026-09-08,2026-09-10
+2536,ScrunK (Robin Röpke),Germany,4,IGL,,BCGame,2026-05-11,2026-05-21
+25709,hoolig4n (Dulguun Batsaikhan),Mongolia,4,Rifleman,,5star eSports,2026-09-08,2026-09-10
+27523,youka (Anatoliy Aprosimov),Russia,4,AWPer,,HOTU,2025-05-10,2025-05-13
+2776,xfl0ud (Yasin Koç),Türkiye,4,Rifleman,Support,FUT Esports,2026-10-24,2026-10-29
+28237,Nucleonz (Matej Trajkoski),North Macedonia,4,Rifleman,,Team Falcons,2026-01-22,2026-03-18
+2936,s1ren (Pavel Ogloblin),Russia,4,Rifleman,,BetBoom Team,2025-10-26,2025-10-29
+3060,Spinx (Lotan Giladi),Israel,4,Rifleman,Lurker,MOUZ,2026-06-11,2026-06-14
+315,Brollan (Ludvig Brolin),Sweden,4,Rifleman,Entry Fragger,MOUZ,2026-06-11,2026-06-14
+3157,ROUX (Undrakhbayar Zolbayar),Mongolia,4,Rifleman,,Chinggis Warriors,2025-06-03,2025-06-05
+3289,d1Ledez (Daniil Kustov),Russia,4,Rifleman,,BetBoom Team,2025-10-26,2025-10-29
+3447,n1ssim (Vinicius Pereira),Brazil,4,Rifleman,,Legacy,2026-10-03,2026-10-06
+3517,arrozdoce (Rafael Wing),Portugal,4,Rifleman,,OG,2025-09-18,2025-10-16
+3524,controlez (Unudelger Baasanjargal),Mongolia,4,Rifleman,,Chinggis Warriors,2025-06-03,2025-06-05
+3524,controlez (Unudelger Baasanjargal),Mongolia,4,Rifleman,Support,The Huns Esports,2026-05-09,2026-05-12
+3526,senzu (Munkhbold Azbayar),Mongolia,4,Rifleman,,Passion UA,2026-03-01,2026-03-04
+3526,senzu (Munkhbold Azbayar),Mongolia,4,Rifleman,,BCGame,2026-05-11,2026-05-21
+3534,tAk (Keserauskas Vilius),Lithuania,4,Rifleman,,G2 Esports,2026-04-13,2026-04-15
+3746,lux (Lucas Christofoletti Meneghini),Brazil,4,Rifleman,,Luminosity Gaming,2026-07-02,2026-08-13
+4048,MATYS (Matúš Šimko),Slovakia,4,Rifleman,,G2 Esports,2026-04-13,2026-04-15
+4275,Adamb (Adam Ångström),Sweden,4,Rifleman,,OG,2025-09-18,2025-10-16
+4516,history (Allan Lawrenz Santi Botton),Brazil,4,AWPer,,RED Canids,2025-11-24,2025-11-26
+5028,venomzera (Carlos Eduardo),Brazil,4,Rifleman,Lurker,RED Canids,2025-11-24,2025-11-26
+5137,lampada (Mark Ivanov),Russia,4,Rifleman,,HOTU,2025-05-10,2025-05-13
+5490,AZUWU (Oscar Bell),United Kingdom,4,Rifleman,,Luminosity Gaming,2026-07-02,2026-08-13
+5555,ariucle (Ariunjargal Yadam),Mongolia,4,Rifleman,,Chinggis Warriors,2025-06-03,2025-06-05
+5555,ariucle (Ariunjargal Yadam),Mongolia,4,Rifleman,,5star eSports,2026-09-08,2026-09-10
+641,acoR (Frederik Gyldstrand),Denmark,4,AWPer,,GamerLegion,2025-05-20,2025-05-24
+65,KRIMZ (Freddy Johansson),Sweden,4,Rifleman,,EYEBALLERS,2026-07-01,2026-07-05
+7662,efire (Tugserdene Erdenebold),Mongolia,4,Rifleman,,Chinggis Warriors,2025-06-03,2025-06-05
+1033,apocdud (Tom Henry),Australia,3,IGL,,Housebets,2025-03-01,2025-03-03
+1053,BRACE (Toby Barnes),Australia,3,Rifleman,,Housebets,2025-03-01,2025-03-03
+1069,asap (Tyson Paterson),Australia,3,Rifleman,,Rooster,2025-09-28,2025-09-30
+1153,Marek (Tzuchi Huang),Taiwan,3,Rifleman,,Rare Atom,2025-11-24,2025-11-25
+1166,Junior (Paytyn Johnson),United States,3,AWPer,,Team Voca,2026-04-04,2026-04-06
+1473,Bibu (Bebu Aadil),Iraq,3,Rifleman,,JiJieHao,2026-08-12,2026-08-15
+1507,drop (André Abreu),Brazil,3,Rifleman,,RED Canids,2026-04-13,2026-04-15
+1518,piriaz1n (Guilherme Barbosa),Brazil,3,AWPer,,Fluxo,2025-06-03,2025-06-04
+1696,nosraC (Carson O'Reilly),United States,3,Rifleman,,Team Voca,2026-04-04,2026-04-06
+1857,tom1jed (Tomas Rivero),Argentina,3,Rifleman,,ShindeN,2026-10-03,2026-10-05
+1913,dav1d (David Tapia Maldonado),Chile,3,Rifleman,Lurker,RED Canids,2026-04-13,2026-04-15
+1942,CacaNito (Aleksandar Kjulukoski),North Macedonia,3,Rifleman,,JiJieHao,2026-08-12,2026-08-15
+1949,pz (Jordan White),Australia,3,AWPer,,Housebets,2025-03-01,2025-03-03
+1958,Krimbo (Karim Moussa),Germany,3,Rifleman,,Team Liquid,2026-01-28,2026-01-30
+1961,gump (Maclane Cross),Australia,3,Rifleman,,Mindfreak,2025-03-01,2025-03-03
+1977,damyo (Damon Portelli),Australia,3,Rifleman,,Housebets,2025-03-01,2025-03-03
+2,fer (Fernando Alvarenga),Brazil,3,Rifleman,,Gaimin Gladiators,2026-06-02,2026-06-03
+20792,b1st (Vladimir Krasikov),Russia,3,AWPer,,Virtus.pro,2025-11-03,2025-11-05
+2086,retchy (Sebastian Tropiano),Canada,3,Rifleman,,Team Voca,2026-04-04,2026-04-06
+2517,snav (Wyatt Phillippi),United States,3,Rifleman,Support,Team Voca,2026-04-04,2026-04-06
+25794,hfah (Oskar Wroński),Poland,3,Rifleman,,Team Venom,2025-10-15,2025-10-17
+25837,Texta (Matthew O'Rourke),Australia,3,Rifleman,,Mindfreak,2025-03-01,2025-03-03
+25863,Crunchy (Ethan Laker),Australia,3,Rifleman,,Mindfreak,2025-03-01,2025-03-03
+264,qikert (Alexey Golubev),Kazakhstan,3,Rifleman,Support,MIBR,2025-10-14,2025-10-15
+264,qikert (Alexey Golubev),Kazakhstan,3,Rifleman,,MIBR,2025-10-26,2025-10-28
+264,qikert (Alexey Golubev),Kazakhstan,3,Rifleman,Support,MIBR,2025-11-29,2025-11-30
+271,tucks (Tyler Reilly),Australia,3,IGL,,Mindfreak,2025-03-01,2025-03-03
+27335,FraGuTy (Lautaro Gómez),Argentina,3,Rifleman,,ShindeN,2026-10-03,2026-10-05
+2736,ADDICT (Christian Pendleton),Australia,3,Rifleman,,SemperFi,2026-03-01,2026-03-03
+2739,yourwombat (Will Allchin),Australia,3,Rifleman,,Housebets,2025-03-01,2025-03-03
+2776,xfl0ud (Yasin Koç),Türkiye,3,Rifleman,Support,Aurora Gaming,2025-07-26,2025-07-29
+2785,fame (Petr Bolyshev),Russia,3,Rifleman,,K27,2026-05-09,2026-05-11
+28603,reNTU (Renan Cardoso),Brazil,3,Rifleman,,RED Canids,2026-04-13,2026-04-15
+291,innocent (Paweł Mocek),Poland,3,Rifleman,,Team Venom,2025-10-15,2025-10-17
+3061,SaVage (James Savage),Australia,3,Rifleman,,SemperFi,2026-03-01,2026-03-03
+3069,AlekS (Alexander Andersson),Sweden,3,Rifleman,,Fisher College,2026-05-09,2026-05-11
+315,Brollan (Ludvig Brolin),Sweden,3,Rifleman,Entry Fragger,Heroic,2026-11-02,2026-11-04
+3226,CrePoW (Milan Libbrecht),Belgium,3,Rifleman,,Fisher College,2026-05-09,2026-05-11
+3274,jeorgesnorts (Jeorge Endicott),United States,3,Rifleman,,Team Voca,2026-04-04,2026-04-06
+3274,jeorgesnorts (Jeorge Endicott),United States,3,Rifleman,,NRG Esports,2026-09-17,2026-09-19
+3292,keen (Kristers Dārznieks),Latvia,3,Rifleman,,SemperFi,2026-03-01,2026-03-03
+3337,shadiy (Mārtiņš Gūtmanis),Latvia,3,Rifleman,Lurker,SemperFi,2026-03-01,2026-03-03
+3421,th0rsteinnf (Þorsteinn Friðfinnsson),Iceland,3,Rifleman,,Fisher College,2026-05-09,2026-05-11
+3501,abizz (Matias Muñiz Cusi),Argentina,3,Rifleman,,ShindeN,2026-10-03,2026-10-05
+4033,m1N1 (Hussein Hijazi),Lebanon,3,Rifleman,,JiJieHao,2026-08-12,2026-08-15
+4164,TjP (Tynan Purtell),Australia,3,Rifleman,,Rooster,2025-09-28,2025-09-30
+4314,Sliimey (Kalan Lorenzo),Australia,3,Rifleman,Support,Rooster,2025-09-28,2025-09-30
+4500,ivanzinho (Ivan Quintana),Argentina,3,Rifleman,,ShindeN,2026-10-03,2026-10-05
+4505,Terryyy (Lee Lam Fung),Hong Kong,3,Rifleman,,Rooster,2025-09-28,2025-09-30
+4530,MartinezSa (Antonio Martinez Sánchez),Spain,3,AWPer,,Heroic,2026-11-02,2026-11-04
+4707,naz (Nazareno Romero),Argentina,3,Rifleman,,ShindeN,2026-10-03,2026-10-05
+493,n0rb3r7 (David Danielyan),Russia,3,Rifleman,,HOTU,2026-04-14,2026-04-15
+5024,mlhzin (Matheus Marçola),Brazil,3,Rifleman,,Fluxo,2025-06-03,2025-06-04
+5258,brn$ (Bruno Araújo),Brazil,3,Rifleman,,MIBR,2025-10-26,2025-10-28
+530,Sonic (Aran Groesbeek),South Africa,3,Rifleman,Lurker,NRG Esports,2026-09-17,2026-09-19
+5345,HUASOPEEK (Matías Ibañez),Chile,3,Rifleman,,9z Team,2025-10-15,2025-10-17
+540,Hallzerk (Hakon Fjaerli),Norway,3,AWPer,,NRG Esports,2026-09-17,2026-09-19
+5509,Flayy (Alan Krupa),Poland,3,Rifleman,,Team Venom,2025-10-15,2025-10-17
+608,neaLaN (Sanzhar Ishkakov),Kazakhstan,3,Rifleman,,Fisher College,2026-05-09,2026-05-11
+6090,urban0 (Lucas Urbano),Brazil,3,Rifleman,,9z Team,2025-10-15,2025-10-17
+6417,corn (Tommy Eckhart),United States,3,Rifleman,,Fisher College,2026-05-09,2026-05-11
+6729,Qlocuu (Konrad Klocek),Poland,3,Rifleman,,Team Venom,2025-10-15,2025-10-17
+6836,0SAMAS (Osama Orabi),Jordan,3,Rifleman,,JiJieHao,2026-08-12,2026-08-15
+6860,Tiger (Junbing Zhen),China,3,Rifleman,,Rare Atom,2025-11-24,2025-11-25
+716,Sobol (Kamil Sobolewski),Poland,3,Rifleman,,Team Venom,2025-10-15,2025-10-17
+752,Luken (Luca Nadotti),Argentina,3,Rifleman,,9z Team,2025-10-15,2025-10-17
+7687,levi (Guilherme Gustavo),Brazil,3,Rifleman,,9z Team,2025-10-15,2025-10-17
+7833,pain (Kristian Isaac),Lebanon,3,Rifleman,,Mindfreak,2025-03-01,2025-03-03
+7929,kAlash (Altair Askarov),Kazakhstan,3,Rifleman,,HOTU,2026-04-14,2026-04-15
+831,tory (Victoria Kazieva),Russia,3,Rifleman,,Imperial Female,2025-02-14,2025-02-16
+897,HaZR (Jared O'Bree),Australia,3,Rifleman,,SemperFi,2026-03-01,2026-03-03
+901,chelleos (Michael Hawkins),New Zealand,3,IGL,,Rooster,2025-09-28,2025-09-30
+958,sinnopsyy (Dionis Budeci),Kosovo,3,Rifleman,,JiJieHao,2026-08-12,2026-08-15
+983,skullz (Felipe Medeiros),Brazil,3,Rifleman,,FaZe Clan,2025-05-19,2025-05-21
+1017,FaNg (Justin Coakley),Canada,2,Rifleman,,Passion UA,2026-04-13,2026-04-14
+11,device (Nicolai Reedtz),Denmark,2,AWPer,,100 Thieves,2026-08-12,2026-08-14
+1343,clax (Timur Sabirov),Russia,2,Rifleman,,K27,2026-08-12,2026-08-14
+1719,cxzi (Danny Strzelczyk),United States,2,Rifleman,,Wildcard Gaming,2026-08-12,2026-08-15
+1913,dav1d (David Tapia Maldonado),Chile,2,Rifleman,,paiN Gaming,2025-04-30,2025-05-01
+1913,dav1d (David Tapia Maldonado),Chile,2,Rifleman,Lurker,paiN Gaming,2025-05-10,2025-05-11
+1942,CacaNito (Aleksandar Kjulukoski),North Macedonia,2,Rifleman,,BCGame,2025-05-19,2025-05-20
+1958,Krimbo (Karim Moussa),Germany,2,Rifleman,,Ninjas in Pyjamas,2026-10-14,2026-10-15
+2128,coolio (András Fercsák),Hungary,2,Rifleman,,FUT Esports,2026-04-29,2026-04-30
+2298,yAmi (Yalalt Oyunbileg),Mongolia,2,Rifleman,Support,The Huns Esports,2025-03-19,2025-03-21
+2362,fr3nd (Sebastian Kuśmierz),Poland,2,AWPer,,Wildcard Gaming,2025-07-15,2025-07-16
+249,bubble (Kamen Kostadinov),Bulgaria,2,IGL,,Imperial Female,2025-01-29,2025-01-30
+2638,CYPHER (Cai Watson),United Kingdom,2,Rifleman,,BCGame,2025-05-19,2025-05-20
+26487,Trash (Aojie Tian),China,2,Rifleman,,Rare Atom,2025-07-15,2025-07-16
+2673,rikz (Henrique Waku),Brazil,2,Rifleman,,paiN Gaming,2025-05-10,2025-05-11
+27,rain (Håvard Nygaard),Norway,2,Rifleman,Entry Fragger,100 Thieves,2026-08-12,2026-08-14
+273,nexa (Nemanja Isaković),Serbia,2,Rifleman,,BCGame,2025-05-19,2025-05-20
+28192,segukawa (Mykhailo-Nazarii Bybel),Ukraine,2,Rifleman,,B8 Esports,2026-01-28,2026-01-29
+3202,kRaSnaL (Szymon Mrozek),Poland,2,Rifleman,Lurker,B8 Esports,2025-10-14,2025-10-15
+3236,Grashog (Denis Hristov),Bulgaria,2,IGL,,GamerLegion,2026-09-08,2026-09-09
+3241,kraghen (Tobias Kragh Jensen),Denmark,2,Rifleman,Support,9INE,2025-09-18,2025-09-19
+3596,Gizmy (Jack von Spreckelsen),United Kingdom,2,IGL,,100 Thieves,2026-08-12,2026-08-14
+4275,Adamb (Adam Ångström),Sweden,2,Rifleman,,Ninjas in Pyjamas,2026-10-14,2026-10-15
+4351,pr1metapz (Luca Voigt),Germany,2,Rifleman,,BCGame,2025-05-19,2025-05-20
+436,raalz (Rasmus Steensborg),Denmark,2,IGL,,9INE,2025-09-18,2025-09-19
+4825,MoDo (Mădălin-Andrei Mirea),Romania,2,AWPer,,9INE,2025-09-18,2025-09-19
+483,faveN (Josef Baumann),Germany,2,Rifleman,,9INE,2025-09-18,2025-09-19
+4924,eksiver (Danila Yurkov),Russia,2,Rifleman,Support,magic,2026-09-17,2026-09-18
+5620,Snowzin (João Vinicius),Brazil,2,Rifleman,Support,paiN Gaming,2025-04-30,2025-05-01
+5620,Snowzin (João Vinicius),Brazil,2,Rifleman,,paiN Gaming,2025-05-10,2025-05-11
+570,nawwk (Tim Jonasson),Sweden,2,Rifleman,,BCGame,2025-05-19,2025-05-20
+6030,JBa (Josh Barutt),United States,2,Rifleman,,Wildcard Gaming,2025-07-15,2025-07-16
+607,sdy (Viktor Orudjev),Ukraine,2,IGL,,Passion UA,2026-05-11,2026-05-13
+6336,Peeping (Jaxon Cornwell),United States,2,Rifleman,,Wildcard Gaming,2025-07-15,2025-07-16
+6424,Ksloks (Italo Meinberg),Brazil,2,Rifleman,Support,Legacy,2026-11-02,2026-11-03
+6665,sirah (William Kjærsgaard),Denmark,2,Rifleman,,100 Thieves,2026-08-12,2026-08-14
+6721,cej0t (Jan Dyl),Poland,2,Rifleman,,9INE,2025-09-18,2025-09-19
+7663,veccil (Bilegsaihan Riina),Mongolia,2,Rifleman,,The Huns Esports,2025-03-19,2025-03-21
+8274,poiii (Alex Nyholm Sundgren),Sweden,2,Rifleman,,100 Thieves,2026-08-12,2026-08-14
+178,mir (Nikolay Bityukov),Russia,1,IGL,,Virtus.pro,2025-02-07,2025-02-07
+2163,KaiR0N (Aleksandr Anashkin),Russia,1,Rifleman,,BetBoom Team,2025-01-23,2025-01-23
+225,ruggah (Casper Due),Denmark,1,Rifleman,,Astralis,2025-10-30,2025-10-30
+26221,Nivera (Nabil Benrlitom),Belgium,1,Rifleman,Lurker,Team 3DMAX,2025-09-28,2025-09-28
+2820,flashie (Viktor Tamás Bea),Hungary,1,Rifleman,Support,Team Liquid,2026-05-20,2026-05-20
+5364,Yxngstxr (Simon Boije),Sweden,1,Rifleman,Lurker,Heroic,2025-01-23,2025-01-23
+966,nafany (Vladislav Gorshkov),Russia,1,IGL,,BetBoom Team,2025-01-23,2025-01-23
+981,sAw (Eetu Saha),Finland,1,Rifleman,Support,G2 Esports,2025-11-05,2025-11-05
+982,Maden (Pavle Bošković),Montenegro,1,Rifleman,,Heroic,2025-01-23,2025-01-23
