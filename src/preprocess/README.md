@@ -1,37 +1,38 @@
-# Tier 1 数据预处理流程
+# Tier 1 Preprocessing
 
-- 原始数据审计：[简体中文](audit/audit_report_zh-CN.md) · [English](audit/audit_report.md)
-- [Games 报告](games/games_report.md) 记录地图字段、地图和比分补录、选手覆盖与验收。
-- [Series 报告](series/series_report.md) 记录系列赛字段、地图覆盖、赛制修正与验收。
+[简体中文](README_zh-CN.md)
 
-## 准备输入和环境
+- [Raw data audit](audit/audit_report.md) documents the source data and missing values.
+- [Games report](games/games_report.md) documents map fields, verified repairs, player coverage, and validation.
+- [Series report](series/series_report.md) documents series fields, map coverage, format corrections, and validation.
+- [Handoff validation](handoff_validation.md) records the comparison with William's data and provides reproduction commands.
 
-1. 下载 [Kaggle Counter-Strike Pro Matches v10](https://www.kaggle.com/api/v1/datasets/download/ektarr/counter-strike-pro-matches?datasetVersionNumber=10)，将七个 CSV 解压到仓库根目录的 `data/raw/`。审计需要四个比赛 CSV 和 `players.csv`、`teams.csv`、`tournaments.csv`。清洗读取 `cs2_tier1_games.csv` 和 `players.csv`。
-2. 在仓库根目录运行 `uv sync --locked --python 3.14.0 --group dev`。本次验证使用 uv 0.9.5、Python 3.14.0、pandas 3.1.1，依赖版本记录在仓库的 `uv.lock` 中。
+## Inputs and environment
 
-用于本次审计的 Tier 1 CSV 的 SHA-256 为 `56e51c3da85fcbdec5e8b6b766e4184a0ca55f3e74715d7f116c995c66a54142`。本地七个输入文件已逐字节与 v10 压缩包核对。
+1. Download [Kaggle Counter-Strike Pro Matches v10](https://www.kaggle.com/api/v1/datasets/download/ektarr/counter-strike-pro-matches?datasetVersionNumber=10). Extract its seven CSVs to `data/raw/` at the repository root. The audit uses all seven. Cleaning reads `cs2_tier1_games.csv` and `players.csv`.
+2. From the repository root, run `uv sync --locked --python 3.14.0 --group dev`. Validation used uv 0.9.5, Python 3.14.0, and pandas 3.1.1. The repository's `uv.lock` records dependency versions.
 
-## 运行流程
+The Tier 1 source CSV has SHA-256 `56e51c3da85fcbdec5e8b6b766e4184a0ca55f3e74715d7f116c995c66a54142`. All seven local inputs were compared byte for byte with the v10 archive.
 
-在仓库根目录运行：
+## Run the pipeline
+
+Run this from the repository root.
 
 ```bash
 uv run --no-sync python src/preprocess/run_pipeline.py
 ```
 
-| 顺序 | 代码 | 产物 |
+| Step | Code | Output |
 | --- | --- | --- |
-| 1. 审计与拆表 | [utils/](utils/) 下的 `audit_raw_data.py` 和 `split.py` | 更新 [原始审计 TXT](utils/audit_raw_data.txt)，按 `is_total` 拆成地图和系列赛表。 |
-| 2. 核对比分与赛制 | [utils/series_results.py](utils/series_results.py)、[utils/bestof.py](utils/bestof.py) | 同步修正已核实的系列赛比分、胜负和赛制，再按共用规则处理 `bestOf`。 |
-| 3. 清洗系列赛 | [series/clean_series.py](series/clean_series.py) | 按已核对的记录去重，排除缺少最终比分的 `match_id=10095505`，删除汇总行的地图级字段。 |
-| 4. 统一队伍编号 | [utils/team_ids.py](utils/team_ids.py) | 用系列赛建立[队伍对照表](output/tier1_team_id_crosswalk.tsv)，为两张表加上 `team1_canonical_id` 和 `team2_canonical_id`。 |
-| 5. 清洗地图并导出 | [games/clean_games.py](games/clean_games.py) 和 [run_pipeline.py](run_pipeline.py) | [地图表](output/tier1_games_cleaned.csv) 7,796 行 × 107 列。[系列赛表](output/tier1_series_cleaned.csv) 5,163 行 × 95 列。 |
-| 6. 导出待核实清单 | [utils/series_results.py](utils/series_results.py) | [系列赛待核实清单](output/tier1_series_review_queue.tsv) 记录缺赛制或标记冲突的场次及其地图明细条数。 |
+| 1. Audit and split | [audit_raw_data.py](utils/audit_raw_data.py) and [split.py](utils/split.py) | Regenerate the raw audit in [English](utils/audit_raw_data.txt) and [Simplified Chinese](utils/audit_raw_data_zh-CN.txt). Split the source by `is_total`. |
+| 2. Verify results and formats | [series_results.py](utils/series_results.py) and [bestof.py](utils/bestof.py) | Apply verified score, winner, and format corrections before resolving `bestOf`. |
+| 3. Clean series | [clean_series.py](series/clean_series.py) | Deduplicate reviewed records, exclude `match_id=10095505` because it lacks a final score, and drop map fields from summaries. |
+| 4. Assign canonical team IDs | [team_ids.py](utils/team_ids.py) | Build the [team crosswalk](output/tier1_team_id_crosswalk.tsv) and add `team1_canonical_id` and `team2_canonical_id` to both tables. |
+| 5. Clean maps and export | [clean_games.py](games/clean_games.py) and [run_pipeline.py](run_pipeline.py) | [Games](output/tier1_games_cleaned.csv) has 7,796 rows × 107 columns. [Series](output/tier1_series_cleaned.csv) has 5,163 rows × 95 columns. |
+| 6. Export the review queue | [series_results.py](utils/series_results.py) | The [series review queue](output/tier1_series_review_queue.tsv) lists missing or conflicting formats and the number of available map rows. |
 
-流程直接读取原始 CSV，重新生成同名产物。单独复跑原始审计可执行：
+To regenerate only the English raw audit, run the following command. For Simplified Chinese, add `--lang zh-CN` and redirect to `src/preprocess/utils/audit_raw_data_zh-CN.txt`. Use `--raw-dir` to specify a different source directory.
 
 ```bash
 uv run --no-sync python -X utf8 src/preprocess/utils/audit_raw_data.py > src/preprocess/utils/audit_raw_data.txt
 ```
-
-可给审计脚本传入 `--raw-dir` 指定其他源文件目录。

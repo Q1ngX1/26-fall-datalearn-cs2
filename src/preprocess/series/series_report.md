@@ -1,6 +1,8 @@
-# Tier 1 系列赛表报告 / Series report
+# Tier 1 Series Report
 
-本报告覆盖 Kaggle v10 系列赛汇总与地图覆盖、共用赛制修正及验收。地图字段、比分补录和选手覆盖见 [Games 报告](../games/games_report.md)。复跑方式见 [流程 README](../README.md)。
+[简体中文](series_report_zh-CN.md)
+
+This report covers Kaggle v10 series summaries, map coverage, shared format corrections, and validation. See the [Games report](../games/games_report.md) for map fields, score repairs, and player coverage. See the [preprocessing README](../README.md) for reproduction commands.
 
 ## Source inventory
 
@@ -14,108 +16,108 @@
 | `teams.csv` | 22,856 | 2 | — | — | 2 |
 | `tournaments.csv` | 402 | 1 | — | — | 0 |
 
-## 系列赛字段和地图覆盖
+## Series fields and map coverage
 
-`match_id` 标识系列赛。原始表用 `is_total=True` 标识汇总行。系列赛字段包括 `datetime`、`tournament`、双方队伍 ID 和名称、`bestOf`、`games_played`、`score1_match`、`score2_match` 和原始 `team1_win`。比分表示双方赢下的地图数。`games_played` 是实际地图数。汇总行上的 `game_id`、地图名、地图比分和选手表现需要按来源核对才能用于地图分析。
+`match_id` identifies a series. In the source, `is_total=True` marks the summary row. Series fields include `datetime`, `tournament`, both team IDs and names, `bestOf`, `games_played`, `score1_match`, `score2_match`, and the original `team1_win`. Series scores count maps won by each team. `games_played` records the number of maps played. Verify the summary row's `game_id`, map name, map score, and player stats against the source before using them for map analysis.
 
-| 核查项 | Tier 1 结果 |
+| Check | Tier 1 result |
 | --- | ---: |
-| 汇总行 | 5,166 |
-| 不同 `match_id` | 5,164 |
-| 只有系列赛汇总，缺地图明细 | 1,424 |
-| 有地图行但少于 `games_played` | 466 |
-| 汇总结果缺失 | 1 |
-| 汇总行缺 `map_name` | 3,466 |
-| 汇总行各缺 `score1_game`、`score2_game` | 3,462 |
+| Summary rows | 5,166 |
+| Distinct `match_id` values | 5,164 |
+| Series summaries with no map detail | 1,424 |
+| Series with some map rows but fewer than `games_played` | 466 |
+| Missing series result | 1 |
+| Summary rows missing `map_name` | 3,466 |
+| Summary rows missing each of `score1_game` and `score2_game` | 3,462 |
 
-上表描述原始数据。原始和清洗输出的时间顺序为从新到旧。做历史窗口时按 `datetime` 升序处理，同时间戳互不使用对方结果，按 `match_id` 成组切分。
+These counts describe the raw data. The raw and cleaned outputs are ordered newest first. Sort by `datetime` ascending for historical windows, group splits by `match_id`, and prevent records sharing a timestamp from supplying results to one another.
 
-## 系列赛去重记录
+## Series deduplication
 
-| `match_id` | 对阵 | 保留的汇总 `game_id` | 移除的汇总 `game_id` | 依据 |
+| `match_id` | Match | Kept summary `game_id` | Removed summary `game_id` | Evidence |
 | --- | --- | --- | --- | --- |
-| `7287899` | K27 vs. WW Team | `-153225` | `-153223` | K27 在 Mirage 和 Dust2 分别赢 13–6 和 13–7，支持保留行的系列赛比分 2–0 和 `team1_win=1`。移除行记录了 `team1_win=0` 和 Overpass 0–0。 |
-| `7298940` | Lavked vs. 100 Thieves | `-153267` | `-153266` | 两条汇总的系列赛比分均为 1–2，与三条地图记录一致。保留行的赛事名称与该场的三条地图行一致。 |
+| `7287899` | K27 vs. WW Team | `-153225` | `-153223` | K27 won Mirage 13–6 and Dust2 13–7, supporting the retained 2–0 result and `team1_win=1`. The removed row showed `team1_win=0` and Overpass 0–0. |
+| `7298940` | Lavked vs. 100 Thieves | `-153267` | `-153266` | Both summaries show 1–2, consistent with three map rows. The retained tournament name agrees with those map rows. |
 
-去重规则纳入 [clean_series.py](clean_series.py)。去重后，汇总行的 `game_id` 有 1,424 / 5,164 个空值（27.6%）。脚本在导出时删除该列。需要追溯汇总行的标识时，可按 `match_id` 回查原始 CSV。
+After deduplication, 1,424 of 5,164 summary rows (27.6%) lack a `game_id`. [clean_series.py](clean_series.py) drops this column from the export. Look up source summary identifiers using `match_id` in the raw CSV.
 
-`match_id=10095505`（美国对加拿大）的 `score1_match` 和 `score2_match` 均为空，地图表也没有对应记录。去重后从系列赛输出中移除这一行。原始记录可按 `match_id` 回查。
+The summary for USA vs. Canada (`match_id=10095505`) lacks both final scores and has no corresponding maps. The pipeline removes this row after deduplication. The raw record remains available by `match_id`.
 
-系列赛导出同时删除 `score1_game`、`score2_game`、`map_id` 和 `map_name`。原始汇总行的这些单图字段可能留空，也可能带有未开打的地图。例如 `match_id=7302876` 的汇总行记录了 Nuke 0–0，Falcons 以 3–0 结束系列赛，Nuke 未开打。汇总行上的原值可按 `match_id` 回查原始 CSV。[HLTV 比赛页](https://www.hltv.org/matches/2395002/furia-vs-falcons-iem-cologne-major-2026)
+The series export also drops `score1_game`, `score2_game`, `map_id`, and `map_name`. The source summary may carry an unplayed map. For example, `match_id=7302876` records Nuke 0–0 on the summary after Falcons won the series 3–0. [HLTV match page](https://www.hltv.org/matches/2395002/furia-vs-falcons-iem-cologne-major-2026)
 
-清洗后 5,163 个 `match_id` 全部非空且唯一，两列系列赛比分均无缺失。以地图表为左表按 `match_id` 做多对一关联，7,796 条地图行全部匹配。单张地图的 ID、名称和比分从 `games` 表读取。系列赛的总比分从 `score1_match` 和 `score2_match` 读取。
+All 5,163 cleaned series have distinct, nonblank `match_id` values and complete series scores. All 7,796 map rows match when joined many to one on `match_id`. Use `games` for map identifiers, names, and scores. Use `score1_match` and `score2_match` for the series score.
 
-`bestof.py` 把 `1.0`、`3.0`、`5.0` 等表示统一为 `1`、`3`、`5`，并优先用同一 `match_id` 下已有且一致的赛制补齐。当两张表都缺有效赛制时，脚本检查队伍和系列赛比分是否一致、地图 ID 是否完整且唯一、地图行数是否等于 `games_played`，以及逐图算出的胜场是否等于最终系列赛比分。符合这些条件的多地图系列赛，按标准先到目标胜场的规则推断：胜方赢 2 张填 BO3，赢 3 张填 BO5。只有一张地图、证据不完整或存在冲突时，空值保留。由于推断使用了赛后结果，若将 `bestOf` 作为赛前特征，应仅使用赛前可知的赛制。
+`bestof.py` normalizes decimal representations to integers and fills from a consistent format recorded for the same `match_id`. When both tables lack a valid format, it checks team and series score agreement, distinct populated map IDs, a map row count equal to `games_played`, and map wins equal to the final series score. For qualifying multi-map series, two wins imply BO3 and three imply BO5 under the standard first-to-win rule. Single-map rows and cases with missing or conflicting evidence retain blanks. For pre-match modeling, use formats known before play because these inferences use final results.
 
-## 外部赛制核实记录
+## Verified formats from external records
 
-2026 年 11 月 12 日核对下列比赛。`utils/bestof.py` 按 `match_id` 将已核实的赛制填入两张表的空值，复跑时直接使用代码中记录的值。
+On November 12, 2026, the following formats were verified. `utils/bestof.py` fills the missing values in both tables using the recorded `match_id` and format.
 
-| `match_id` | 比赛 | 填入 `bestOf` | 来源和核对备注 |
+| `match_id` | Match | Filled `bestOf` | Evidence |
 | --- | --- | ---: | --- |
-| `1518000` | QUAZAR vs. ROFLAN SQUAD | `1` | HLTV 标注 BO1。Kaggle 汇总行记录 Mirage `13–10`，HLTV 记录 `13–11`，比分差异留待单独核对。 [HLTV 比赛页](https://www.hltv.org/matches/2374732/quazar-vs-roflan-squad-iem-rio-2024-europe-open-qualifier-1) |
-| `1518003` | B8 vs. BLEED | `1` | HLTV 归入 BO1，Nuke `13–8` 与原始地图记录一致。 [HLTV 比赛页](https://www.hltv.org/matches/2374727/b8-vs-bleed-iem-rio-2024-europe-open-qualifier-1) · [HLTV BO1 结果](https://www.hltv.org/results?bestOfX=BestOf1&player=13670) |
+| `1518000` | QUAZAR vs. ROFLAN SQUAD | `1` | HLTV lists BO1. Its Mirage result is 13–11, compared with 13–10 on the Kaggle summary. [HLTV match page](https://www.hltv.org/matches/2374732/quazar-vs-roflan-squad-iem-rio-2024-europe-open-qualifier-1) |
+| `1518003` | B8 vs. BLEED | `1` | HLTV lists BO1 and Nuke 13–8, consistent with the original map record. [HLTV match page](https://www.hltv.org/matches/2374727/b8-vs-bleed-iem-rio-2024-europe-open-qualifier-1) · [HLTV BO1 results](https://www.hltv.org/results?bestOfX=BestOf1&player=13670) |
 
-## 赛制更正
+## Format corrections
 
-以下 20 场原为 BO1，比赛记录确认是 BO3。同步修正 24 条地图行和 20 条系列赛汇总行。
+The following 20 matches were recorded as BO1. Match records confirmed BO3, yielding corrections to 24 map rows and 20 summaries.
 
-| match_id | 比赛 | 赛制证据 |
+| match_id | Match | Format evidence |
 | --- | --- | --- |
-| `10080161` | EYEBALLERS – Hesta | [BO3 比赛记录](https://www.hltv.org/stats/matches/mapstatsid/195864/hesta-vs-eyeballers) |
-| `1820216` | Legacy – RED Canids | [BO3 比赛记录](https://www.hltv.org/matches/2376995/legacy-vs-red-canids-perfect-world-shanghai-major-2024-americas-rmr) |
-| `1263575` | OG – ATOX | [BO3 比赛记录](https://www.hltv.org/matches/2372467/og-vs-atox-mesa-nomadic-masters-spring-2024) |
-| `1263578` | Aurora – Lynn Vision | [BO3 比赛记录](https://www.hltv.org/matches/2372464/aurora-vs-lynn-vision-mesa-nomadic-masters-spring-2024) |
-| `934500` | legacy – mibr | [BO3 比赛记录](https://www.hltv.org/matches/2370204/legacy-vs-mibr-pgl-cs2-major-copenhagen-2024-americas-rmr) |
-| `934501` | red-canids – oddik | [BO3 比赛记录](https://www.hltv.org/matches/2370202/red-canids-vs-oddik-pgl-cs2-major-copenhagen-2024-americas-rmr) |
-| `934502` | furia – complexity | [BO3 比赛记录](https://www.hltv.org/matches/2370203/furia-vs-complexity-pgl-cs2-major-copenhagen-2024-americas-rmr) |
-| `934503` | pain – imperial | [BO3 比赛记录](https://www.hltv.org/matches/2370201/pain-vs-imperial-pgl-cs2-major-copenhagen-2024-americas-rmr) |
-| `934504` | m80 – wildcard | [BO3 比赛记录](https://www.hltv.org/matches/2370200/m80-vs-wildcard-pgl-cs2-major-copenhagen-2024-americas-rmr) |
-| `934505` | boss – liquid | [BO3 比赛记录](https://www.hltv.org/matches/2370199/boss-vs-liquid-pgl-cs2-major-copenhagen-2024-americas-rmr) |
-| `10066736` | pain – case | [BO3 比赛记录](https://www.hltv.org/matches/2369310/pain-vs-case-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
-| `10066737` | red-canids – flamengo | [BO3 比赛记录](https://www.hltv.org/matches/2369311/red-canids-vs-flamengo-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
-| `10066738` | bestia – w7m | [BO3 比赛记录](https://www.hltv.org/matches/2369308/bestia-vs-w7m-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
-| `799131` | flamengo – galorys | [BO3 比赛记录](https://www.hltv.org/matches/2369302/flamengo-vs-galorys-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
-| `799132` | case – adalyamigos | [BO3 比赛记录](https://www.hltv.org/matches/2369301/case-vs-adalyamigos-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
-| `10066673` | legacy – red-canids | [BO3 比赛记录](https://www.hltv.org/matches/2369300/legacy-vs-red-canids-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
-| `10066672` | mibr – bestia | [BO3 比赛记录](https://www.hltv.org/matches/2369299/mibr-vs-bestia-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
-| `10066128` | FLUFFY AIMERS – LOS | [BO3 比赛记录](https://draft5.gg/partida/26930-FLUFFY-AIMERS-vs-LOS-PGL-CS2-Major-Copenhagen-2024%3A-North-American-RMR-Closed-Qualifier) |
-| `10066122` | M80 – Wildcard | [BO3 比赛记录](https://www.hltv.org/matches/2369009/m80-vs-wildcard-pgl-cs2-major-copenhagen-2024-na-rmr-closed-qualifier) |
-| `10066123` | Party Astronauts – Complexity | [BO3 比赛记录](https://www.hltv.org/matches/2369010/party-astronauts-vs-complexity-pgl-cs2-major-copenhagen-2024-na-rmr-closed-qualifier) |
+| `10080161` | EYEBALLERS – Hesta | [BO3 match record](https://www.hltv.org/stats/matches/mapstatsid/195864/hesta-vs-eyeballers) |
+| `1820216` | Legacy – RED Canids | [BO3 match record](https://www.hltv.org/matches/2376995/legacy-vs-red-canids-perfect-world-shanghai-major-2024-americas-rmr) |
+| `1263575` | OG – ATOX | [BO3 match record](https://www.hltv.org/matches/2372467/og-vs-atox-mesa-nomadic-masters-spring-2024) |
+| `1263578` | Aurora – Lynn Vision | [BO3 match record](https://www.hltv.org/matches/2372464/aurora-vs-lynn-vision-mesa-nomadic-masters-spring-2024) |
+| `934500` | legacy – mibr | [BO3 match record](https://www.hltv.org/matches/2370204/legacy-vs-mibr-pgl-cs2-major-copenhagen-2024-americas-rmr) |
+| `934501` | red-canids – oddik | [BO3 match record](https://www.hltv.org/matches/2370202/red-canids-vs-oddik-pgl-cs2-major-copenhagen-2024-americas-rmr) |
+| `934502` | furia – complexity | [BO3 match record](https://www.hltv.org/matches/2370203/furia-vs-complexity-pgl-cs2-major-copenhagen-2024-americas-rmr) |
+| `934503` | pain – imperial | [BO3 match record](https://www.hltv.org/matches/2370201/pain-vs-imperial-pgl-cs2-major-copenhagen-2024-americas-rmr) |
+| `934504` | m80 – wildcard | [BO3 match record](https://www.hltv.org/matches/2370200/m80-vs-wildcard-pgl-cs2-major-copenhagen-2024-americas-rmr) |
+| `934505` | boss – liquid | [BO3 match record](https://www.hltv.org/matches/2370199/boss-vs-liquid-pgl-cs2-major-copenhagen-2024-americas-rmr) |
+| `10066736` | pain – case | [BO3 match record](https://www.hltv.org/matches/2369310/pain-vs-case-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
+| `10066737` | red-canids – flamengo | [BO3 match record](https://www.hltv.org/matches/2369311/red-canids-vs-flamengo-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
+| `10066738` | bestia – w7m | [BO3 match record](https://www.hltv.org/matches/2369308/bestia-vs-w7m-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
+| `799131` | flamengo – galorys | [BO3 match record](https://www.hltv.org/matches/2369302/flamengo-vs-galorys-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
+| `799132` | case – adalyamigos | [BO3 match record](https://www.hltv.org/matches/2369301/case-vs-adalyamigos-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
+| `10066673` | legacy – red-canids | [BO3 match record](https://www.hltv.org/matches/2369300/legacy-vs-red-canids-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
+| `10066672` | mibr – bestia | [BO3 match record](https://www.hltv.org/matches/2369299/mibr-vs-bestia-pgl-cs2-major-copenhagen-2024-sa-rmr-closed-qualifier) |
+| `10066128` | FLUFFY AIMERS – LOS | [BO3 match record](https://draft5.gg/partida/26930-FLUFFY-AIMERS-vs-LOS-PGL-CS2-Major-Copenhagen-2024%3A-North-American-RMR-Closed-Qualifier) |
+| `10066122` | M80 – Wildcard | [BO3 match record](https://www.hltv.org/matches/2369009/m80-vs-wildcard-pgl-cs2-major-copenhagen-2024-na-rmr-closed-qualifier) |
+| `10066123` | Party Astronauts – Complexity | [BO3 match record](https://www.hltv.org/matches/2369010/party-astronauts-vs-complexity-pgl-cs2-major-copenhagen-2024-na-rmr-closed-qualifier) |
 
-`bestof_result_conflict` 标记赛制、系列赛比分和实际地图数不一致。缺任一字段时留空。含地图明细的 9 场冲突已修正。地图表现在有 0 条冲突，系列赛表有 49 条冲突和 76 条赛制缺失。
+`bestof_result_conflict` flags inconsistencies among format, series score, and the recorded number of maps played. It is blank when a required value is missing. The nine conflicts with map details were corrected. The maps table has zero conflicts. The series table retains 49 conflicts and 76 missing formats.
 
-| 清洗输出 | 行数 | BO1 | BO3 | BO5 | `bestOf` 仍缺失 |
+| Cleaned output | Rows | BO1 | BO3 | BO5 | Missing `bestOf` |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 地图表 | 7,796 | 593 | 6,964 | 239 | 0 |
-| 系列赛表 | 5,163 | 1,119 | 3,900 | 68 | 76 |
+| Maps | 7,796 | 593 | 6,964 | 239 | 0 |
+| Series | 5,163 | 1,119 | 3,900 | 68 | 76 |
 
-清洗后的系列赛表为 **5,163 行 × 95 列**。原始逐列统计见 [审计 TXT](../utils/audit_raw_data.txt)。清洗输出见 [tier1_series_cleaned.csv](../output/tier1_series_cleaned.csv)。
+The [cleaned series table](../output/tier1_series_cleaned.csv) has **5,163 rows × 95 columns**. The [raw audit](../utils/audit_raw_data.txt) has per-field counts.
 
-## 比分与赛制冲突复核
+## Review of result and format conflicts
 
-`7298927`（NRG 对 Voca）的原始汇总写为 1–1，逐图比分是 Mirage 13–4、Inferno 13–3。PGL 官方赛程确认 NRG 以 2–0 赢得这场 BO3。两张表的系列赛比分改为 2–0，`team1_win` 改为 1。[PGL 官方赛程](https://www.pglesports.com/cs2/pgl-bucharest-2026/) · [逐图比分](https://www.hltv.org/matches/2393006/nrg-vs-voca-pgl-bucharest-2026)
+The original NRG vs. Voca summary (`7298927`) showed 1–1. NRG won Mirage 13–4 and Inferno 13–3. PGL confirms a 2–0 BO3 win for NRG. Both tables now record 2–0 and `team1_win=1`. [PGL bracket](https://www.pglesports.com/cs2/pgl-bucharest-2026/) · [Map results](https://www.hltv.org/matches/2393006/nrg-vs-voca-pgl-bucharest-2026)
 
-以下 8 场是 2025 年 11 月 29 日布达佩斯 Major 第二阶段的单图比赛。逐图比分与原始地图记录相符，两张表的 `bestOf` 改为 1，并按已核实的最终比分同步 `team1_win`。比分顺序沿用本地表。[第二阶段比赛记录](https://www.hltv.org/results?event=8505)
+These eight single-map matches took place in Stage 2 of the Budapest Major on November 29, 2025. The map scores agree with the source. Both tables now record `bestOf=1` and the verified series winner. Scores use the local team's ordering. [Stage 2 results](https://www.hltv.org/results?event=8505)
 
-| `match_id` | 对阵 | 地图比分 |
+| `match_id` | Match | Map score |
 | --- | --- | --- |
-| 5711839 | Liquid 对 PARIVISION | Dust2 3–13 |
-| 5711840 | B8 对 fnatic | Ancient 13–11 |
-| 5711841 | MIBR 对 Passion UA | Mirage 10–13 |
-| 5711842 | Aurora 对 FaZe | Dust2 10–13 |
-| 5711843 | Astralis 对 M80 | Ancient 11–13 |
-| 5711844 | NAVI 对 Imperial | Mirage 13–10 |
-| 5711845 | 3DMAX 对 FlyQuest | Inferno 13–7 |
-| 5711846 | TYLOO 对 Ninjas in Pyjamas | Nuke 8–13 |
+| 5711839 | Liquid vs. PARIVISION | Dust2 3–13 |
+| 5711840 | B8 vs. fnatic | Ancient 13–11 |
+| 5711841 | MIBR vs. Passion UA | Mirage 10–13 |
+| 5711842 | Aurora vs. FaZe | Dust2 10–13 |
+| 5711843 | Astralis vs. M80 | Ancient 11–13 |
+| 5711844 | NAVI vs. Imperial | Mirage 13–10 |
+| 5711845 | 3DMAX vs. FlyQuest | Inferno 13–7 |
+| 5711846 | TYLOO vs. Ninjas in Pyjamas | Nuke 8–13 |
 
-修正在 [series_results.py](../utils/series_results.py) 中维护。重跑会生成[待核实清单](../output/tier1_series_review_queue.tsv)，包含 49 场赛制与结果冲突和 76 场赛制缺失。这 125 场在地图表中均无对应行，系列赛记录保留。当前做 BO3 比例统计时，仅纳入赛制已知且结果无冲突的系列赛。
+[series_results.py](../utils/series_results.py) applies the corrections. Each run exports a [review queue](../output/tier1_series_review_queue.tsv) containing 49 format/result conflicts and 76 missing formats. All 125 have no map rows and remain in the series table. Include only series with a known, conflict-free format in BO3 proportion estimates.
 
-## 统一队伍编号
+## Canonical team IDs
 
-原始队伍 ID 各自只出现在一个系列赛中。去重后，[team_ids.py](../utils/team_ids.py) 从系列赛的两侧建立[队伍对照表](../output/tier1_team_id_crosswalk.tsv)，用原 ID 将新编号回填到所有地图。两张主表保留原 ID 和队名，新增 `team1_canonical_id` 和 `team2_canonical_id`。
+Each source team ID appears in only one series. After deduplication, [team_ids.py](../utils/team_ids.py) builds the [team crosswalk](../output/tier1_team_id_crosswalk.tsv) from the two sides of each series and uses the source IDs to attach the canonical IDs to every map. Both tables retain source IDs and names and add `team1_canonical_id` and `team2_canonical_id`.
 
-- 队名先做 Unicode NFKC 规范化，折叠大小写和多余空白。用处理后的队名生成固定编号，同一个名称键重跑时得到相同编号。
-- `BetBoom Team` 和 `BETBOOM TEAM` 合并为同一个编号。原始全量表的 `match_id=7298778` 中，原 ID `289157` 出现过这两种写法。对照表将此例标为 `verified_case_alias`，其余记录标为 `normalized_name`。
-- 主队、青训队和其他不同名称各有自己的编号。MOUZ 与 MOUZ NXT、Natus Vincere Junior 与 FUT Esports 分别保留独立编号。跨组织阵容延续、改名、跨语言别名与同名歧义仍需逐案核实。579 是本版按队名生成的编号数。
-- 对照表收录 10,326 个原 ID，每个原 ID 只对应一个系列赛参赛方。两张表双方的新编号均齐全，所有地图都与所属系列赛的队伍编号逐侧一致，同场双方没有被归为同一队。
+- Team names use Unicode NFKC normalization, case folding, and collapsed whitespace. The same name key produces the same canonical ID on repeated runs.
+- `BetBoom Team` and `BETBOOM TEAM` share one ID. Source ID `289157` appears with both spellings in the all-tiers file under `match_id=7298778`. The crosswalk marks this reviewed case as `verified_case_alias` and the other mappings as `normalized_name`.
+- Different names for main teams, academy teams, and other teams retain separate IDs, including MOUZ and MOUZ NXT, and Natus Vincere Junior and FUT Esports. Roster moves, renames, multilingual aliases, and ambiguous identical names need individual review. The 579 IDs are the current name-based count.
+- The crosswalk contains 10,326 source IDs, each identifying one series side. The canonical IDs are present and agree by side in both tables. Opponents in the same match have distinct IDs.

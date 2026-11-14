@@ -2,7 +2,10 @@
 
 import argparse
 from collections import Counter
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
+import re
 
 import pandas as pd
 
@@ -105,6 +108,66 @@ def report_tier1(games, lookups):
 DEFAULT_RAW_DIR = Path(__file__).resolve().parents[3] / 'data' / 'raw'
 
 
+AUDIT_HEADINGS_ZH = {
+    'Fields': '字段',
+    'Exact duplicate rows': '完全重复的行',
+    'Missing tokens': '缺失值标记',
+    'Duplicate nonmissing keys': '重复的非空键',
+    'Missing cells by field': '各字段缺失单元格数',
+    'Affected keys (up to 10)': '受影响的键（最多 10 个）',
+    'is_total counts': 'is_total 分组计数',
+    'Missing cells by field (including zero counts)': '各字段缺失单元格数（含零值计数）',
+    'Player field totals across the ten slots': '十个选手槽位的字段统计',
+    'All four game files share the same ordered fields': '四个比赛文件的字段及顺序一致',
+    'All tiers equals the three tier files combined (including row multiplicity)': '全档位文件等于三个档位文件合并（计入重复行次数）',
+    'Duplicate nonmissing game_id': '重复的非空 game_id',
+    'Date range': '日期范围',
+    'Missing or unparseable timestamps': '缺失或无法解析的时间戳',
+    'Series with shared map timestamps': '地图间共享时间戳的系列赛',
+    'bestOf values': 'bestOf 值分布',
+    'Invalid or missing scores': '比分无效或缺失的地图',
+    'Missing map ID or name': '缺少地图 ID 或名称的地图',
+    'Missing map identity and at least one score': '地图标识和至少一方比分缺失的地图',
+    'Rows with only one of map_id and map_name missing': 'map_id 和 map_name 仅缺一项的行',
+    'Rows with exactly one map score missing': '只有一方地图比分缺失的行',
+    'team1_win disagreements with valid map scores': 'team1_win 与有效地图比分不一致的行',
+    'Maps with usable keys and scores': '标识和比分可用的地图',
+    'Usable maps with all player IDs and five performance fields': '选手 ID 和五项表现均齐全的可用地图',
+    'Player coverage by year': '按年份统计选手数据覆盖情况（incomplete 为不完整，complete 为完整）',
+    'Player name and all six stats missing in the same slots': '显示名与六项表现是否在同一批槽位缺失',
+    'Slots with player ID but missing kills': '有选手 ID 但缺击杀数的槽位',
+    'Slots with kills but missing player ID': '有击杀数但缺选手 ID 的槽位',
+}
+
+
+def localize_audit_zh_cn(report):
+    lines = []
+    for line in report.splitlines():
+        heading, separator, value = line.partition(':')
+        if heading in AUDIT_HEADINGS_ZH:
+            if heading == 'Date range':
+                value = value.replace(' to ', ' 至 ')
+            line = f'{AUDIT_HEADINGS_ZH[heading]}{separator}{value}'
+        elif line.startswith(('=== ', 'is_total=', '  ')) or ' observed zeroes' in line or ' unmatched nonmissing' in line:
+            for source, translation in (
+                ('Tier 1 map checks', 'Tier 1 地图检查'), (' rows x ', ' 行 × '),
+                (' columns ===', ' 列 ==='), (' affected rows', ' 行受影响'),
+                (' observed zeroes', ' 个观测零值'), (' invalid numeric cells', ' 个无效数值单元格'),
+                (' missing cells', ' 个缺失单元格'), (' cells', ' 个单元格'), (' rows', ' 行'),
+                ('range [', '范围 ['), (' unmatched nonmissing Tier 1 keys', ' 个未匹配的 Tier 1 非空键'),
+            ):
+                line = line.replace(source, translation)
+        lines.append(line.rstrip())
+    return '\n'.join(lines) + '\n'
+
+
+def render_audit(raw_dir=DEFAULT_RAW_DIR):
+    output = StringIO()
+    with redirect_stdout(output):
+        audit_raw_data(raw_dir)
+    return output.getvalue()
+
+
 def audit_raw_data(raw_dir=DEFAULT_RAW_DIR):
     raw_frames = {}
     clean_frames = {}
@@ -135,9 +198,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--raw-dir', type=Path, default=DEFAULT_RAW_DIR,
                         help='Directory with the seven Kaggle CSVs (default: repository data/raw).')
+    parser.add_argument('--lang', choices=['en', 'zh-CN'], default='en', help='Audit output language.')
     args = parser.parse_args()
     try:
-        audit_raw_data(args.raw_dir)
+        report = render_audit(args.raw_dir)
+        print(localize_audit_zh_cn(report) if args.lang == 'zh-CN' else report, end='')
     except FileNotFoundError as error:
         parser.error(str(error))
 

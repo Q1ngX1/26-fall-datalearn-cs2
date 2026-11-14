@@ -91,5 +91,5 @@ Series summary rows can also have gaps in `game_id`, map fields, lineups, player
 Run the [audit script](../utils/audit_raw_data.py) from the repository root to regenerate the [full text output](../utils/audit_raw_data.txt). Use `--raw-dir` to point the script to a different source directory.
 
 ```bash
-uv run --no-sync python src/preprocess/utils/audit_raw_data.py > src/preprocess/utils/audit_raw_data.txt
+uv run --no-sync python -X utf8 src/preprocess/utils/audit_raw_data.py > src/preprocess/utils/audit_raw_data.txt
 ```

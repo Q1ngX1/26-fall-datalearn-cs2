@@ -1,12 +1,10 @@
 """Regenerate the raw-data audit and both Tier 1 cleaned CSVs."""
 
-from contextlib import redirect_stdout
-from io import StringIO
 from pathlib import Path
 
 from games.clean_games import clean_games
 from series.clean_series import clean_series
-from utils.audit_raw_data import audit_raw_data
+from utils.audit_raw_data import localize_audit_zh_cn, render_audit
 from utils.bestof import resolve_formats, write_cleaned
 from utils.series_results import repair_series_results, write_series_review_queue
 from utils.split import load_tier1_tables
@@ -15,12 +13,12 @@ from utils.team_ids import add_team_ids
 
 def main():
     root = Path(__file__).resolve().parent
-    audit_path = root / 'utils' / 'audit_raw_data.txt'
-    audit_output = StringIO()
-    with redirect_stdout(audit_output):
-        audit_raw_data()
-    audit_path.write_text(audit_output.getvalue(), encoding='utf-8', newline='\n')
-    print(f'Wrote {audit_path.name}')
+    audit_output = render_audit()
+    reports = {'audit_raw_data.txt': audit_output,
+               'audit_raw_data_zh-CN.txt': localize_audit_zh_cn(audit_output)}
+    for filename, report in reports.items():
+        (root / 'utils' / filename).write_text(report, encoding='utf-8', newline='\n')
+        print(f'Wrote {filename}')
 
     games, series = load_tier1_tables()
     repair_series_results(games, series)

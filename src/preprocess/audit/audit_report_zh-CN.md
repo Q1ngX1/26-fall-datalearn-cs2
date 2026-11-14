@@ -2,13 +2,13 @@
 
 [English](audit_report.md)
 
-本文统计基于原始数据。当前清洗规则和验收结果见 [Games 报告](../games/games_report.md) 和 [Series 报告](../series/series_report.md)。
+本文统计基于原始数据。当前清洗规则和验收结果见 [地图表报告](../games/games_report_zh-CN.md) 和 [系列赛表报告](../series/series_report_zh-CN.md)。
 
 ## 审计范围
 
 **审计日期** 2026 年 11 月 12 日
 
-本阶段在 `notebooks/exploration/preprocess/` 检查原始字段并制定清洗规则。第一版使用 Tier 1 单地图记录预测 Team 1 的赛前胜率。以下统计来自本地 `data/raw/` 中的七个 CSV。处理规则供后续 notebook 实现，原始 CSV 保留备查。
+项目使用 Tier 1 单地图记录预测 Team 1 的赛前胜率。本报告记录本地 `data/raw/` 中七个原始 CSV 的字段、缺失情况和建议处理规则。
 
 [Kaggle Counter-Strike Pro Matches](https://www.kaggle.com/datasets/ektarr/counter-strike-pro-matches/data)
 
@@ -78,8 +78,8 @@ Tier 1 地图行的 `match_id`、`game_id`、`datetime`、`tournament`、双方�
 
 ## 复跑统计
 
-在仓库根目录运行下面的命令可重新生成 [完整审计输出](../utils/audit_raw_data.txt)。脚本读取 `data/raw/` 下的七个 CSV，输出字段清单、按 `is_total` 分组的逐列缺失数、维表关联检查及 Tier 1 标签和时间覆盖统计。可用 `--raw-dir` 指定其他原始数据目录。
+在仓库根目录运行下面的命令可重新生成 [完整审计输出](../utils/audit_raw_data_zh-CN.txt)。脚本读取 `data/raw/` 下的七个 CSV，输出字段清单、按 `is_total` 分组的逐列缺失数、维表关联检查及 Tier 1 标签和时间覆盖统计。可用 `--raw-dir` 指定其他原始数据目录。
 
 ```bash
-uv run --no-sync python src/preprocess/utils/audit_raw_data.py > src/preprocess/utils/audit_raw_data.txt
+uv run --no-sync python -X utf8 src/preprocess/utils/audit_raw_data.py --lang zh-CN > src/preprocess/utils/audit_raw_data_zh-CN.txt
 ```
