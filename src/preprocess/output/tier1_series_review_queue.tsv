@@ -1,0 +1,126 @@
+match_id	datetime	tournament	team1	team2	bestOf	score1_match	score2_match	games_played	issue	map_rows
+10097991	2026-09-10 05:00:00	PGL Masters Bucharest 2026. Закрытые отборочные	Marsborne	Chicken Coop Esports	3	1	0	1	format_result_conflict	0
+10097520	2026-09-04 22:30:00	PGL Masters Bucharest 2026. Открытые квалификации	BRUTE	Nemiga Gaming		1	2	3	missing_bestof	0
+10097516	2026-09-04 22:15:00	PGL Masters Bucharest 2026. Открытые квалификации	FOKUS	BET-M 33		1	2	3	missing_bestof	0
+10096894	2026-09-03 20:15:00	IEM Beijing 2026. Закрытая квалификация	HOTU	Heroic	3	0	1	1	format_result_conflict	0
+10096871	2026-09-02 12:00:00	IEM Beijing 2026. Закрытая квалификация	Nuclear TigeRES	GamerLegion	3	1	0	1	format_result_conflict	0
+10095996	2026-08-08 17:30:00	Esports World Cup 2026 по CS2. Открытая квалификация	ASTRAL Esports	team_Kreazion	3	1	0	1	format_result_conflict	0
+10096016	2026-08-08 17:30:00	Esports World Cup 2026 по CS2. Открытая квалификация	Giant Pandas	Infinite Gaming	3	0	1	1	format_result_conflict	0
+10096045	2026-08-08 12:00:00	Esports World Cup 2026 по CS2. Открытая квалификация	SadFamous	Eternal Fire	3	0	1	1	format_result_conflict	0
+10095477	2026-07-19 15:00:00	Esports Nations Cup 2026. Региональные отборочные	Южно-Африканская Республика	Сенегал	3	1.0	0.0	1	format_result_conflict	0
+10095412	2026-07-19 01:00:00	Esports Nations Cup 2026. Региональные отборочные	Гватемала	Панама	3	1.0	0.0	1	format_result_conflict	0
+10095413	2026-07-18 23:30:00	Esports Nations Cup 2026. Региональные отборочные	Мексика	Пуэрто-Рико	3	1.0	0.0	1	format_result_conflict	0
+10095476	2026-07-18 20:00:00	Esports Nations Cup 2026. Региональные отборочные	Сенегал	Нигерия	3	1.0	0.0	1	format_result_conflict	0
+10095475	2026-07-17 22:30:00	Esports Nations Cup 2026. Региональные отборочные	Южно-Африканская Республика	Сенегал	3	1.0	0.0	1	format_result_conflict	0
+10095408	2026-07-17 21:00:00	Esports Nations Cup 2026. Региональные отборочные	Мексика	Панама	3	1.0	0.0	1	format_result_conflict	0
+10095409	2026-07-17 21:00:00	Esports Nations Cup 2026. Региональные отборочные	Канада	Пуэрто-Рико	3	1.0	0.0	1	format_result_conflict	0
+10095474	2026-07-17 20:00:00	Esports Nations Cup 2026. Региональные отборочные	Сенегал	Нигерия	3	1.0	0.0	1	format_result_conflict	0
+10095438	2026-07-17 17:30:00	Esports Nations Cup 2026. Региональные отборочные	Грузия	Таджикистан	3	0.0	1.0	1	format_result_conflict	0
+10095439	2026-07-17 16:30:00	Esports Nations Cup 2026. Региональные отборочные	Ирак	ОАЭ	3	1.0	0.0	1	format_result_conflict	0
+10095426	2026-07-17 15:00:00	Esports Nations Cup 2026. Региональные отборочные	Казахстан	Грузия	3	1.0	0.0	1	format_result_conflict	0
+10095429	2026-07-17 15:00:00	Esports Nations Cup 2026. Региональные отборочные	Палестина	ОАЭ	3	1.0	0.0	1	format_result_conflict	0
+10095446	2026-07-17 08:25:00	Esports Nations Cup 2026. Региональные отборочные	Япония	Гонконг	3	0.0	1.0	1	format_result_conflict	0
+10095442	2026-07-17 07:00:00	Esports Nations Cup 2026. Региональные отборочные	Монголия	Япония	3	1.0	0.0	1	format_result_conflict	0
+10091632	2026-04-05 11:00:00	PGL Bucharest 2026	FaZe Clan	Wildcard Gaming	3	0.0	1.0	1	format_result_conflict	0
+10091552	2026-04-04 19:00:00	PGL Bucharest 2026	FaZe Clan	EYEBALLERS	3	0.0	1.0	1	format_result_conflict	0
+10089835	2026-02-08 21:30:00	IEM Atlanta 2026. Open Qualifier	ARCRED	BASEMENT BOYS	3	0	1	1	format_result_conflict	0
+10086231	2025-10-04 19:00:00	ESL Pro League Season 22	G2 Esports	FaZe Clan	3	1	0	1	format_result_conflict	0
+10084591	2025-08-15 10:00:00	StarLadder StarSeries Fall 2025. Closed Qualifier	Passion UA	Ninjas in Pyjamas	3	0	1	1	format_result_conflict	0
+10083491	2025-07-14 15:30:00	ESL Pro League Season 22. European Qualifier	9Pandas	ESC Gaming	3	0	1	1	format_result_conflict	0
+10083480	2025-07-14 12:00:00	ESL Pro League Season 22. European Qualifier	1win Team	Sashi Esport	3	0	1	1	format_result_conflict	0
+10080960	2025-04-16 15:45:00	BLAST.tv Austin Major 2025. Closed Qualifier	Rare Atom	DogEvil	3	1	0	1	format_result_conflict	0
+10080749	2025-04-15 15:25:00	BLAST.tv Austin Major 2025. Closed Qualifier	TYLOO	DogEvil	3	1	0	1	format_result_conflict	0
+10079637	2025-03-07 18:59:00	PGL Bucharest 2025. European Qualifiers	Fnatic	500	3	1	0	1	format_result_conflict	0
+10079622	2025-03-07 18:00:00	PGL Bucharest 2025. European Qualifiers	Heroic	BASEMENT BOYS	3	1	0	1	format_result_conflict	0
+10078749	2025-02-08 23:30:00	IEM Dallas 2025: Qualifier Europe	nEvermore	Little Red Door		1	0	1	missing_bestof	0
+10078750	2025-02-08 22:40:00	IEM Dallas 2025: Qualifier Europe	TEAM NEXT LEVEL	OG		0	1	1	missing_bestof	0
+10078748	2025-02-08 22:20:00	IEM Dallas 2025: Qualifier Europe	ex-Daystar	Hesta		0	1	1	missing_bestof	0
+10078747	2025-02-08 22:15:00	IEM Dallas 2025: Qualifier Europe	Zero Tenacity	BCGame		0	1	1	missing_bestof	0
+10078745	2025-02-08 22:00:00	IEM Dallas 2025: Qualifier Europe	nEvermore	ToxicAndCritic		1	0	1	missing_bestof	0
+10078746	2025-02-08 21:30:00	IEM Dallas 2025: Qualifier Europe	benched	OG		0	1	1	missing_bestof	0
+10078739	2025-02-08 21:15:00	IEM Dallas 2025: Qualifier Europe	Betera	ex-Daystar		0	1	1	missing_bestof	0
+10078741	2025-02-08 21:15:00	IEM Dallas 2025: Qualifier Europe	CYBERSHOKE Esports	TEAM NEXT LEVEL		0	1	1	missing_bestof	0
+10078742	2025-02-08 21:15:00	IEM Dallas 2025: Qualifier Europe	Partizan Esports	BCGame		0	1	1	missing_bestof	0
+10078743	2025-02-08 21:15:00	IEM Dallas 2025: Qualifier Europe	QPT	Little Red Door		0	1	1	missing_bestof	0
+10078744	2025-02-08 21:15:00	IEM Dallas 2025: Qualifier Europe	ENCE	Zero Tenacity		0	1	1	missing_bestof	0
+10078740	2025-02-08 21:10:00	IEM Dallas 2025: Qualifier Europe	Hesta	Natus Vincere Junior		1	0	1	missing_bestof	0
+10078558	2025-02-05 12:15:00	BLAST Rising Europe Spring 2025. Closed Qualifier	Imperial Female	PARIVISION	3	0	1	1	format_result_conflict	0
+10073972	2024-09-06 17:15:00	Thunderpick World Championship 2024 - Qualifiers Europe #2	BetBoom Team	Cloud9		1	2	3	missing_bestof	0
+10073921	2024-09-06 13:40:00	Thunderpick World Championship 2024 - Qualifiers Europe #2	Zero Tenacity	Young Ninjas		2	0	2	missing_bestof	0
+10073639	2024-08-28 18:00:00	Perfect World Shanghai Major 2024: Asia‍-‍Pacific Qualifier	The Punishers	POGGERZ	3	0	1	1	format_result_conflict	0
+10073612	2024-08-28 09:00:00	Perfect World Shanghai Major 2024: Asia‍-‍Pacific Qualifier	Mindfreak	Vantage Esports	3	1	0	1	format_result_conflict	0
+10073385	2024-08-21 20:15:00	Perfect World Shanghai Major 2024: EU Qualifier	ENCE	UNiTY	3	0	1	1	format_result_conflict	0
+10073386	2024-08-21 20:15:00	Perfect World Shanghai Major 2024: EU Qualifier	B8 Esports	ENTERPRISE esports	3	1	0	1	format_result_conflict	0
+10073381	2024-08-21 19:10:00	Perfect World Shanghai Major 2024: EU Qualifier	PARIVISION	Sinners Esports	3	0	1	1	format_result_conflict	0
+10073383	2024-08-21 19:10:00	Perfect World Shanghai Major 2024: EU Qualifier	Monte	KOI	3	0	1	1	format_result_conflict	0
+10073375	2024-08-21 18:15:00	Perfect World Shanghai Major 2024: EU Qualifier	GamerLegion	TSM	3	1	0	1	format_result_conflict	0
+10073376	2024-08-21 18:15:00	Perfect World Shanghai Major 2024: EU Qualifier	Dynamo Eclot	1win Team	3	1	0	1	format_result_conflict	0
+10073373	2024-08-21 17:00:00	Perfect World Shanghai Major 2024: EU Qualifier	Sangal Esports	BCGame	3	1	0	1	format_result_conflict	0
+10073374	2024-08-21 17:00:00	Perfect World Shanghai Major 2024: EU Qualifier	Bleed Esports	Rhyno Esports	3	1	0	1	format_result_conflict	0
+10073195	2024-08-15 20:40:00	IEM Rio 2024: Qualifier Europe	Team Spirit Academy	B8 Esports		0	1	1	missing_bestof	0
+10073197	2024-08-15 20:35:00	IEM Rio 2024: Qualifier Europe	Team QUAZAR	HOTU		1	0	1	missing_bestof	0
+10073196	2024-08-15 20:20:00	IEM Rio 2024: Qualifier Europe	Fnatic	Gaimin Gladiators		1	0	1	missing_bestof	0
+10073194	2024-08-15 20:05:00	IEM Rio 2024: Qualifier Europe	PARIVISION	OG		0	1	1	missing_bestof	0
+10073176	2024-08-15 19:15:00	IEM Rio 2024: Qualifier Europe	FAVBET Team	Team Spirit Academy		0	1	1	missing_bestof	0
+10073175	2024-08-15 19:00:00	IEM Rio 2024: Qualifier Europe	HOTU	KOI		1	0	1	missing_bestof	0
+10073178	2024-08-15 19:00:00	IEM Rio 2024: Qualifier Europe	9INE	PARIVISION		0	1	1	missing_bestof	0
+10073179	2024-08-15 19:00:00	IEM Rio 2024: Qualifier Europe	ARCRED	OG		0	1	1	missing_bestof	0
+10073180	2024-08-15 19:00:00	IEM Rio 2024: Qualifier Europe	Fnatic	Rebels Gaming		1	0	1	missing_bestof	0
+10073181	2024-08-15 19:00:00	IEM Rio 2024: Qualifier Europe	Gaimin Gladiators	Betera		1	0	1	missing_bestof	0
+10073167	2024-08-15 17:45:00	IEM Rio 2024: Qualifier Europe	ghoulsW	9INE		0	1	1	missing_bestof	0
+10073174	2024-08-14 23:40:00	IEM Rio 2024: Qualifier Europe	KOI	Verdant		1	0	1	missing_bestof	0
+10073171	2024-08-14 23:35:00	IEM Rio 2024: Qualifier Europe	Rebels Gaming	Permitta Esports		1	0	1	missing_bestof	0
+10073127	2024-08-14 23:30:00	IEM Rio 2024: Qualifier Europe	Cloud9	Betera		0	1	1	missing_bestof	0
+10073137	2024-08-14 23:25:00	IEM Rio 2024: Qualifier Europe	Nemiga Gaming	ROFLAN SQUAD		0	1	1	missing_bestof	0
+10073169	2024-08-14 23:25:00	IEM Rio 2024: Qualifier Europe	500	ARCRED		0	1	1	missing_bestof	0
+10073128	2024-08-14 23:20:00	IEM Rio 2024: Qualifier Europe	Gaimin Gladiators	Johnny Speeds		1	0	1	missing_bestof	0
+10073165	2024-08-14 23:20:00	IEM Rio 2024: Qualifier Europe	B8 Esports	BLUDS		1	0	1	missing_bestof	0
+10073168	2024-08-14 23:15:00	IEM Rio 2024: Qualifier Europe	GUN5	PARIVISION		0	1	1	missing_bestof	0
+10073173	2024-08-14 23:15:00	IEM Rio 2024: Qualifier Europe	Team QUAZAR	CYBERSHOKE Esports		1	0	1	missing_bestof	0
+10073170	2024-08-14 23:05:00	IEM Rio 2024: Qualifier Europe	OG	ENJOY		1	0	1	missing_bestof	0
+10073104	2024-08-14 22:55:00	IEM Rio 2024: Qualifier Europe	LEON	FAVBET Team		0	1	1	missing_bestof	0
+10073143	2024-08-14 22:50:00	IEM Rio 2024: Qualifier Europe	HOTU	nEvermore		1	0	1	missing_bestof	0
+10073172	2024-08-14 17:30:00	IEM Rio 2024: Qualifier Europe	Fnatic	tutel		1	0	1	missing_bestof	0
+10073166	2024-08-14 00:00:00	IEM Rio 2024: Qualifier Europe	Bleed Esports	Qiang		1	0	1	missing_bestof	0
+10072426	2024-07-29 17:00:00	BetBoom Dacha Belgrade 2024 #2. Qualifier ЮА	Smoke Gaming	Bounty Hunters Esports	3	1	0	1	format_result_conflict	0
+10072186	2024-07-21 23:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #2	paiN Gaming	Fluxo		0	2	2	missing_bestof	0
+10072189	2024-07-21 20:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #2	RED Canids	BESTIA		0	2	2	missing_bestof	0
+10070868	2024-06-09 23:00:00	Thunderpick World Championship 2024 - Qualifiers СА #2	Legacy	Nouns Esports		1	0	1	missing_bestof	0
+10071022	2024-06-09 00:00:00	Thunderpick World Championship 2024 - Qualifiers СА #2	Wildcard Gaming	Party Astronauts		0	2	2	missing_bestof	0
+10070296	2024-05-23 05:00:00	Thunderpick World Championship 2024 - Qualifiers СА #1	Party Astronauts	Nouns Esports		0	2	2	missing_bestof	0
+10070294	2024-05-23 02:00:00	Thunderpick World Championship 2024 - Qualifiers СА #1	LAG Gaming	Wildcard Gaming		0	2	2	missing_bestof	0
+10070295	2024-05-22 20:00:00	Thunderpick World Championship 2024 - Qualifiers СА #1	Legacy	NRG Esports		0	2	2	missing_bestof	0
+10070293	2024-05-22 13:00:00	Thunderpick World Championship 2024 - Qualifiers СА #1	M80	Mythic		2	0	2	missing_bestof	0
+10070290	2024-05-20 01:40:00	Thunderpick World Championship 2024 - Qualifiers СА #1	NRG Esports	Take Flyte	3	1	0	1	format_result_conflict	0
+10070284	2024-05-16 21:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #1	Imperial Esports	9z Team		2	1	3	missing_bestof	0
+10070283	2024-05-15 23:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #1	9z Team	Sharks Esports		2	1	3	missing_bestof	0
+10070282	2024-05-15 20:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #1	Imperial Esports	Fluxo		2	0	2	missing_bestof	0
+10070278	2024-05-15 00:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #1	Imperial Esports	BESTIA		2	0	2	missing_bestof	0
+10070280	2024-05-14 21:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #1	9z Team	Galorys		2	0	2	missing_bestof	0
+10070279	2024-05-14 18:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #1	Fluxo	ODDIK		2	0	2	missing_bestof	0
+10070281	2024-05-14 00:00:00	Thunderpick World Championship 2024 - Qualifiers ЮА #1	RED Canids	Sharks Esports		0	2	2	missing_bestof	0
+10067921	2024-03-03 21:25:00	IEM Dallas 2024: Qualifier Europe	The Chosen Few	TSM		1	0	1	missing_bestof	0
+10067922	2024-03-03 21:20:00	IEM Dallas 2024: Qualifier Europe	ILIN	Metizport		0	1	1	missing_bestof	0
+10067919	2024-03-03 21:15:00	IEM Dallas 2024: Qualifier Europe	BetBoom Team	Preasy Esport		0	1	1	missing_bestof	0
+10067920	2024-03-03 21:10:00	IEM Dallas 2024: Qualifier Europe	Fnatic	ECSTATIC		0	1	1	missing_bestof	0
+10067767	2024-02-26 07:05:00	PGL CS2 Major Copenhagen 2024: Asia-Pacific RMR	Twisted Minds	Lynn Vision Gaming	3	0	1	1	format_result_conflict	0
+10067119	2024-01-31 00:00:00	IEM Chengdu 2024. Open Qualifier	Espionage	Insilio		2	1	3	missing_bestof	0
+10067118	2024-01-30 23:10:00	IEM Chengdu 2024. Open Qualifier	Espionage	FORZE		1	0	1	missing_bestof	0
+10067120	2024-01-30 22:30:00	IEM Chengdu 2024. Open Qualifier	Nemiga Gaming	RUBY		2	0	2	missing_bestof	0
+10067115	2024-01-30 21:20:00	IEM Chengdu 2024. Open Qualifier	Insilio	Fnatic		1	0	1	missing_bestof	0
+10067116	2024-01-30 21:20:00	IEM Chengdu 2024. Open Qualifier	RUBY	Permitta Esports		1	0	1	missing_bestof	0
+10067117	2024-01-30 21:20:00	IEM Chengdu 2024. Open Qualifier	Sprout	Nemiga Gaming		0	1	1	missing_bestof	0
+10066569	2024-01-19 11:00:00	PGL CS2 Major Copenhagen 2024: Closed Qualifiers	Rooster	Mindfreak	3	1	0	1	format_result_conflict	0
+10066564	2024-01-19 04:00:00	IEM Chengdu 2024. Open Qualifier	Nouns Esports	Wildcard Gaming		1	2	3	missing_bestof	0
+10066121	2024-01-14 00:15:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	ECSTATIC	sYnck		1	0	1	missing_bestof	0
+10066119	2024-01-13 21:45:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	Permitta Esports	OG		0	1	1	missing_bestof	0
+10066118	2024-01-13 19:45:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	500	ECSTATIC		1	2	3	missing_bestof	0
+10066117	2024-01-13 19:25:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	OG	Anonymo Esports		2	0	2	missing_bestof	0
+10066115	2024-01-13 19:15:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	Insilio	Permitta Esports		0	2	2	missing_bestof	0
+10066116	2024-01-13 19:15:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	Betera	sYnck		1	2	3	missing_bestof	0
+10065987	2024-01-12 00:45:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	Heroic	Sinners Esports		1	0	1	missing_bestof	0
+10065985	2024-01-11 23:00:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	Heroic	IKLA		1	0	1	missing_bestof	0
+10065986	2024-01-11 22:40:00	PGL CS2 Major Copenhagen 2024: Open Qualifiers	Sinners Esports	Pera Esports		1	0	1	missing_bestof	0
+10065029	2023-11-18 17:30:00	ESL Challenger Atlanta 2023. Qualifiers	FTW	Apeks	3	0	1	1	format_result_conflict	0
+10064774	2023-11-18 10:00:00	BetBoom Dacha. Closed Qualifier	MIBR	FORZE	3	1	0	1	format_result_conflict	0
+10065021	2023-11-16 22:00:00	ESL Challenger Atlanta 2023. Qualifiers	Aurora Gaming	FTW	3	0	1	1	format_result_conflict	0
