@@ -9,6 +9,25 @@ uv run --no-sync python src/preprocess/run_pipeline.py
 uv run --no-sync python -X utf8 src/preprocess/utils/validate_handoff.py
 ```
 
+## Source split and cleaning scope
+
+The raw Tier 1 CSV contains 12,962 rows. Splitting by `is_total` yields 7,796 map rows and 5,166 series summaries. The cleaned `games` table has one row per map, identified by `game_id`. The cleaned `series` table has one row per series, identified by `match_id`. The two tables join on `match_id`.
+
+- **Maps.** Recovered map identifiers for 44 existing rows and both map scores for 25 of those rows. Corrected verified scores and derived map winner labels and round counts. Recovered 278 player display names using player IDs or verified lineups. Kept unresolved values blank and recorded player coverage for both sides.
+- **Series.** Removed one redundant row from each of two duplicate summary groups and excluded one match with both final scores missing. Dropped `game_id`, map identifiers, and map scores from the summary table.
+- **Both tables.** Standardized `bestOf` and corrected format or result conflicts for nine series with map detail. Added canonical team IDs for tracking teams across matches and retained source IDs and names for traceability.
+
+| Metric | Numerator / denominator | Rate |
+| --- | ---: | ---: |
+| Original map rows retained | 7,796 / 7,796 | 100% |
+| Original series summary rows retained | 5,163 / 5,166 | 99.94% |
+| Cleaned maps with identifiers, scores, round counts, and winner labels | 7,796 / 7,796 | 100% |
+| Cleaned maps with all ten player IDs, display names, and all six performance fields | 7,114 / 7,796 | 91.25% |
+| Cleaned series with known format and a passing format/result consistency check | 5,038 / 5,163 | 97.58% |
+| Cleaned series with at least one map row | 3,740 / 5,163 | 72.44% |
+
+Map retention uses the map rows present in the raw file as its denominator. Player and map detail coverage describe which records support the corresponding analyses. The final modeling sample also depends on available historical features and chronological split rules. [Games report](games/games_report.md) · [Series report](series/series_report.md)
+
 ## Core data
 
 - The maps table contains 7,796 rows with nonblank, unique `game_id` values. Map identifiers, scores, counts of rounds, and `team1_map_win` are complete. Labels agree with the cleaned scores. The adjudicated map uses the official result for its label and records the actual number of rounds separately.
