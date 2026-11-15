@@ -1,0 +1,12 @@
+plan_step,status,evidence
+latest aligned inputs / source hashes,implemented,"Final csv; older version audited, never concatenated"
+stable map/series/player/team keys,implemented,76 supplied canonical team IDs; provisional fallback outside target names
+map outcomes / quarantines / repair ledger,implemented,All outcomes rederived; adjudicated maps require review
+Part I map/series/player units,implemented,EDA units and metric-specific denominators; 51 summary-only series preserved
+role / roster / nationality joins,implemented,Unique period join; retrospective labels remain outside X
+16 candidate predictors + quality flags,implemented_input_missing,DOB/verified communication unavailable; X15/X16 remain NA
+as-of priors / windows / availability,implemented,Series frozen; 24h proxy; CLI supports 48h and planned lookbacks
+outer + inner chronological splits,implemented,6/12/18/24m and fixed starts; incomplete horizons explicit
+A/B/C/D / train-only transforms / swaps,implemented,Outer and inner configs; original/swapped matrices share state
+LAN / stage / TO pool / veto / real minutes,external_input_missing,Unknown retained; requirements table provided
+hypothesis tests / fitted player ratings / win models,analysis_later,No model training or reserved-test performance inspected

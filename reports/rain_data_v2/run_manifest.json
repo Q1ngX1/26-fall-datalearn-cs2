@@ -1,0 +1,71 @@
+{
+  "repository": "Q1ngX1/26-fall-datalearn-cs2",
+  "base_commit": "d6bf3aa7def949f017722d326e4c82497d3e2215",
+  "data_source_commit": "d6bf3aa7def949f017722d326e4c82497d3e2215",
+  "input_files_sha256": {
+    "11.13 William/cs2_tier1_games.csv": "56e51c3da85fcbdec5e8b6b766e4184a0ca55f3e74715d7f116c995c66a54142",
+    "11.13 William/cs2_wanted_games.csv": "b15c469ea2deb508e4454849aa0487dbb96a87cf7d3160c1d7480462b4439fba",
+    "11.13 William/cs2_wanted_players.csv": "d41e648bc6c353a392f50e542678bff7894f46c55de3370386da4b876b08cf85",
+    "11.13 William/cs2_wanted_teams.csv": "f089157d91656d5ed1327a9b7e0bcc44cb289d5004ffdeda29af80fd80e34bca",
+    "11.13 William/cs2_wanted_tournaments.csv": "09cd55c0e32c91df8b9eee5e7e2d3bd47216030293e3fc52bd0047ddc3890d7d",
+    "11.13 William/players.csv": "822942ce49ea193b6246eca7db621bc61891e2e0b30a41612d412293f72ddb93",
+    "11.13 William/teams.csv": "afedf90bd695d99c218a6f11357f432a7931c901eb57bdfbfb3f22bb77638cf4",
+    "11.13 William/tournaments.csv": "ce173accd162a216549577bc38b406fe46942ee5e6122becea069a17a0b5732a",
+    "Final csv/cs2_players_aligned.csv": "adccda62fc45334b1663a8ecf845f3c381b466c49176f3ff694f2225e6cf7e7c",
+    "Final csv/cs2_teams_aligned.csv": "bcda6ada760712d3d0394c56c33b0bf93d8fcd2c77f27ac13cf616e70cd794bd",
+    "Final csv/cs2_tournaments_aligned.csv": "4d1d04ab1dcdf1b0345d7b78af6bf50a75c8f7ebc22e7ff5fd02983b62828598",
+    "Final csv/tier1_games_aligned.csv": "44db619cdd0c7563ec628925ec92b283721acc7bef366146716a55d23a9bcea9",
+    "Final csv/tier1_series_aligned.csv": "888295a55ffdbd554f02aff4066faf5ebe50b89326967c7596ffcd617f50b81b"
+  },
+  "source_sha256": {
+    "cs2_tournaments_aligned.csv": "4d1d04ab1dcdf1b0345d7b78af6bf50a75c8f7ebc22e7ff5fd02983b62828598",
+    "tier1_games_aligned.csv": "44db619cdd0c7563ec628925ec92b283721acc7bef366146716a55d23a9bcea9",
+    "tier1_series_aligned.csv": "888295a55ffdbd554f02aff4066faf5ebe50b89326967c7596ffcd617f50b81b",
+    "cs2_teams_aligned.csv": "bcda6ada760712d3d0394c56c33b0bf93d8fcd2c77f27ac13cf616e70cd794bd",
+    "cs2_players_aligned.csv": "adccda62fc45334b1663a8ecf845f3c381b466c49176f3ff694f2225e6cf7e7c"
+  },
+  "pipeline_sha256": {
+    "src/__init__.py": "bcf93a878f5c49edbc34f3c14c1f7656e6c3f2d49c3b0d2b3608d7daa7840ab0",
+    "src/alignment.py": "5793b02fc815cc2d797301da4babed2350bd72898764c567fd719d05155bdd07",
+    "src/data.py": "73cc4ba2b407fb2b73344ba700db4da42db605d341e36bb63cd69304921b32ce",
+    "src/eda.py": "135ef2f3a7e6607859bbf969f811e64a2bf8b01e1a2a3e855ca0b420124a766c",
+    "src/features.py": "697fd174351b63bfdac4bfe3ec84c428706f47cb7474abca3ef03b731d2c2b59",
+    "src/opponents.py": "82523b50b69c3928612200f526abd1567391ae709ccee156b83d3a17d48de13f",
+    "src/preprocessing.py": "7184aeee6260e6bb19e9014622bd59390c3923e16d66da0489d1c63597ede886",
+    "src/splits.py": "8709bb9927caee3d5649dd04905e01729969cc8934cf1e78ba9cbaa5d4890444",
+    "scripts/prepare_rain_data.py": "d3995f5f19c74818128192747b5cb04cdcf82e3e861690814b60a5f71b127cab",
+    "config/rain_data.json": "9edfb5051127a490a2680e62f046a931d5bf99a06470c3b597cc8426d7589199"
+  },
+  "feature_config": {
+    "player_days": 90,
+    "half_life_days": null,
+    "availability_delay_hours": 24,
+    "pseudo_rounds": 100,
+    "prior_days": 365
+  },
+  "versions": {
+    "python": "3.12.14",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "settings": {
+    "schema_version": 2,
+    "data_source_commit": "d6bf3aa7def949f017722d326e4c82497d3e2215",
+    "target_scope": "Final csv/tier1_games_aligned.csv map keys",
+    "target_scope_start": "2025-01-01",
+    "history_scope": "all_supplied_tier1_valid_map_records",
+    "player_days": 90,
+    "half_life_days": null,
+    "availability_delay_hours": 24,
+    "pseudo_rounds": 100,
+    "prior_days": 365,
+    "default_training_horizon": "18m",
+    "confirmed_lan_required_for_formal_primary_claim": true,
+    "pregame_lineup_evidence_required_for_formal_primary_claim": true,
+    "completion_status_evidence_required_for_formal_primary_claim": true,
+    "tournament_weight_in_model": false,
+    "country_based_language_proxy_in_model": false,
+    "role_annotations_in_model": false
+  },
+  "raw_sources_unchanged": true
+}

@@ -1,0 +1,9 @@
+domain,required_field,source_available,handling
+event/stage,stage,False,Match-level evidence needed for stage comparisons
+map pool/patch,actual_map_pool_era,False,Use TO adoption; client-date proxy is insufficient
+LAN/online,venue_kind,False,Event name does not establish venue/stage
+veto,acting_team/pick/ban/decider,False,Occurrence is available; active pick is not
+time,map/OT start/end,False,Round counts available; minutes unavailable
+player,DOB,False,No DOB in latest source; raw X15 remains missing
+communication,verified language/native share,False,Country proxy retained outside main X
+roles,player-map primary role,True,Unique period join; retrospective scouting estimates

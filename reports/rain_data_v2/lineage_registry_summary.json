@@ -1,0 +1,9 @@
+{
+  "sets": 3520,
+  "registry_sha256": "5e037853a61d88611e0527d2502d09c4012ebb02f01001fd0d75e47f3f512207",
+  "history_memberships_checked": 9108401,
+  "same_series_violations": 0,
+  "unavailable_history_violations": 0,
+  "minimum_available_to_prediction_gap_hours": 0.08333333333333333,
+  "history_sets": 3520
+}

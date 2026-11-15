@@ -1,0 +1,160 @@
+{
+  "input_columns": [
+    "team1_kd",
+    "team1_apr",
+    "team1_kast",
+    "team1_adr",
+    "team2_kd",
+    "team2_apr",
+    "team2_kast",
+    "team2_adr",
+    "roster_days_diff",
+    "form_diff",
+    "history_log_rounds_diff",
+    "low_history_fraction_diff",
+    "cold_start_fraction_diff",
+    "age_missing_fraction_diff",
+    "language_missing_diff",
+    "rest_missing_diff",
+    "archive_left_censored_any",
+    "language_unknown_any"
+  ],
+  "parameters": {
+    "team1_kd": {
+      "median": 1.0084247299122275,
+      "mean": 1.010086300410292,
+      "std": 0.057536115968209275,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team2_kd": {
+      "median": 1.0084247299122275,
+      "mean": 1.010086300410292,
+      "std": 0.057536115968209275,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team1_apr": {
+      "median": 0.23665183217477925,
+      "mean": 0.23516063126411826,
+      "std": 0.012818566161774219,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team2_apr": {
+      "median": 0.23665183217477925,
+      "mean": 0.23516063126411826,
+      "std": 0.012818566161774219,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team1_kast": {
+      "median": 0.7179557345907037,
+      "mean": 0.7192921625087059,
+      "std": 0.016391327299008166,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team2_kast": {
+      "median": 0.7179557345907037,
+      "mean": 0.7192921625087059,
+      "std": 0.016391327299008166,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team1_adr": {
+      "median": 73.29146706247664,
+      "mean": 73.14834203287731,
+      "std": 1.7375280275578746,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "team2_adr": {
+      "median": 73.29146706247664,
+      "mean": 73.14834203287731,
+      "std": 1.7375280275578746,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "roster_days_diff": {
+      "median": 0.0,
+      "mean": 0.2203913491246138,
+      "std": 9.774535331078605,
+      "pooled_columns": [
+        "roster_days_diff"
+      ]
+    },
+    "form_diff": {
+      "median": 0.0002670226969292422,
+      "mean": -0.006930816261073856,
+      "std": 0.09595863927405705,
+      "pooled_columns": [
+        "form_diff"
+      ]
+    },
+    "history_log_rounds_diff": {
+      "median": 0.10506245796594005,
+      "mean": 0.041309748689667886,
+      "std": 1.4450432444349661,
+      "pooled_columns": [
+        "history_log_rounds_diff"
+      ]
+    },
+    "low_history_fraction_diff": {
+      "median": 0.0,
+      "mean": 0.015447991761071062,
+      "std": 0.2716397174008293,
+      "pooled_columns": [
+        "low_history_fraction_diff"
+      ]
+    },
+    "cold_start_fraction_diff": {
+      "median": 0.0,
+      "mean": 0.013388259526261586,
+      "std": 0.17349011026152686,
+      "pooled_columns": [
+        "cold_start_fraction_diff"
+      ]
+    },
+    "rest_missing_diff": {
+      "median": 0.0,
+      "mean": -0.003089598352214212,
+      "std": 0.09622499383561754,
+      "pooled_columns": [
+        "rest_missing_diff"
+      ]
+    }
+  },
+  "inactive": {
+    "age_missing_fraction_diff": "constant_in_train",
+    "language_missing_diff": "constant_in_train",
+    "archive_left_censored_any": "constant_in_train",
+    "language_unknown_any": "constant_in_train"
+  },
+  "fitted_only_on": "training_rows",
+  "scale_ddof": 0,
+  "level": "outer",
+  "fold": "A",
+  "training_horizon": "6m",
+  "block": "B_roster_form",
+  "training_maps": 971,
+  "fit_cutoff": "2026-01-01 00:00:00+00:00",
+  "full_horizon_available": true,
+  "training_keys_sha256": "ae21735aa1a762fa5683386e12da1f53bf65daa9f6f69d4922becf571ee57bc9"
+}

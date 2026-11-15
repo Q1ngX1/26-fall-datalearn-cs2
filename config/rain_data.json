@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "data_source_commit": "d6bf3aa7def949f017722d326e4c82497d3e2215",
+  "target_scope": "Final csv/tier1_games_aligned.csv map keys",
+  "target_scope_start": "2025-01-01",
+  "history_scope": "all_supplied_tier1_valid_map_records",
+  "player_days": 90,
+  "half_life_days": null,
+  "availability_delay_hours": 24,
+  "pseudo_rounds": 100,
+  "prior_days": 365,
+  "default_training_horizon": "18m",
+  "confirmed_lan_required_for_formal_primary_claim": true,
+  "pregame_lineup_evidence_required_for_formal_primary_claim": true,
+  "completion_status_evidence_required_for_formal_primary_claim": true,
+  "tournament_weight_in_model": false,
+  "country_based_language_proxy_in_model": false,
+  "role_annotations_in_model": false
+}

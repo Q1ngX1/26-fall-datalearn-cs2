@@ -1,0 +1,17 @@
+match_id,tournament,datetime,team1,team2,bestOf,explicit_map_rows,exhibition_candidate_unverified
+10094898,XSE Pro League 2026,2026-07-09 15:30:00,Team Nemesis,Alliance,3,0,False
+7303124,XSE Pro League 2026,2026-07-04 17:50:00,EYEBALLERS,Team Nemesis,3,3,False
+7303090,XSE Pro League 2026,2026-07-03 19:20:00,BetBoom Team,Team Nemesis,3,2,False
+7303078,XSE Pro League 2026,2026-07-02 18:30:00,B8 Esports,Team Nemesis,1,1,False
+7302569,XSE Pro League 2026,2026-07-01 14:45:00,Luminosity Gaming,Team Nemesis,1,1,False
+10094318,IEM Cologne Major 2026,2026-06-21 15:30:00,Team Germany,Team Poland,1,0,True
+7302402,IEM Cologne Major 2026,2026-06-04 15:00:00,THUNDERdOWNUNDER,FlyQuest,3,2,False
+7302376,IEM Cologne Major 2026,2026-06-03 16:30:00,THUNDERdOWNUNDER,BIG,1,1,False
+7302349,IEM Cologne Major 2026,2026-06-02 18:35:00,B8 Esports,THUNDERdOWNUNDER,1,1,False
+7301544,IEM Cologne Major 2026,2026-06-02 14:50:00,MIBR,THUNDERdOWNUNDER,1,1,False
+10093215,PGL Astana 2026,2026-05-16 11:00:00,Team Buster,Team StRoGo,1,0,True
+10088240,StarLadder Budapest Major 2025,2025-12-14 18:00:00,Team VACO,Team GOAT,1,0,True
+10083083,BLAST.tv Austin Major 2025,2025-06-22 20:30:00,Team USA,Stream Team,1,0,True
+3037935,BLAST.tv Austin Major 2025,2025-06-04 22:45:00,Imperial Esports,Metizport,3,2,False
+10082171,BLAST.tv Austin Major 2025,2025-06-04 03:10:00,TYLOO,Metizport,1,0,False
+2942890,BLAST.tv Austin Major 2025,2025-06-03 21:45:00,Wildcard Gaming,Metizport,1,1,False

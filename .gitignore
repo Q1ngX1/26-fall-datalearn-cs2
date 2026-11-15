@@ -1,6 +1,7 @@
 # Python caches and local virtual environments
 __pycache__/
 *.py[cod]
+.venv/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
@@ -11,6 +12,8 @@ __pycache__/
 
 # Downloaded datasets
 /data/raw/
+/data/processed/
+/reports/rain_data/
 
 # OS metadata
 .DS_Store

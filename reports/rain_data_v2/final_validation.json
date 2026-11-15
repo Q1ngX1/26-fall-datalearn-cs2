@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "source_csv_sha256_unchanged": true,
+  "current_code_hashes_match_run": true,
+  "X_exact_allowlist": true,
+  "target_labels_match_map_scores": true,
+  "unknown_quarantine_labels_remain_missing": true,
+  "whole_series_splits": true,
+  "nested_splits_exclude_outer_evaluation": true,
+  "swapped_raw_feature_contract": true,
+  "training_labels_available_before_fit": true,
+  "independent_rate_formula_checks": 24,
+  "independent_preprocessing_parameter_checks": 4300,
+  "role_join_one_row_per_player_map": true,
+  "preprocessing_states_validated": 288,
+  "published_files_hash_verified": 313,
+  "win_models_trained": false,
+  "reserved_test_scores_examined": false
+}

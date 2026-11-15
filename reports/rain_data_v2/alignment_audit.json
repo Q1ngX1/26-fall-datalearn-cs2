@@ -1,0 +1,15 @@
+{
+  "aligned_maps": 3569,
+  "aligned_series": 1652,
+  "aligned_players": 436,
+  "new_target_keys": 0,
+  "removed_target_keys": 0,
+  "filled_map_names": 7,
+  "filled_map_scores": 6,
+  "series_without_aligned_maps": 51,
+  "provided_canonical_teams": 76,
+  "player_performance_unchanged": true,
+  "adjudicated_maps": 0,
+  "ledger_cells": 54,
+  "source_version": "Final csv"
+}

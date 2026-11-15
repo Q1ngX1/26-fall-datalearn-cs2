@@ -1,0 +1,260 @@
+{
+  "schema_version": 2,
+  "config": {
+    "player_days": 90,
+    "half_life_days": null,
+    "availability_delay_hours": 24,
+    "pseudo_rounds": 100,
+    "prior_days": 365
+  },
+  "data": {
+    "raw_rows": 12962,
+    "explicit_maps": 7796,
+    "valid_score_maps": 7758,
+    "quarantined_maps": 38,
+    "wanted_explicit_maps": 3569,
+    "wanted_eligible_targets": 3569,
+    "raw_map_label_conflicts": 296,
+    "wanted_map_label_conflicts": 203,
+    "wanted_value_changes_except_team_names": [],
+    "invalid_player_kd_observations": 1995,
+    "kast_rounding_suspect_observations": 279,
+    "wanted_source_team_name_changes": 0
+  },
+  "alignment": {
+    "aligned_maps": 3569,
+    "aligned_series": 1652,
+    "aligned_players": 436,
+    "new_target_keys": 0,
+    "removed_target_keys": 0,
+    "filled_map_names": 7,
+    "filled_map_scores": 6,
+    "series_without_aligned_maps": 51,
+    "provided_canonical_teams": 76,
+    "player_performance_unchanged": true,
+    "adjudicated_maps": 0,
+    "ledger_cells": 54,
+    "source_version": "Final csv"
+  },
+  "annotations": {
+    "role_phase_rows": 611,
+    "unique_labeled_players": 436,
+    "wanted_player_map_rows": 35690,
+    "role_join_matched": 35690,
+    "role_join_ambiguous": 0,
+    "role_join_unmatched": 0,
+    "five_role_unknown": 12663,
+    "lineup_proxy_unmatched": 0,
+    "lineup_rows": 226,
+    "team_total_rows": 76,
+    "dob_column_present": false,
+    "language_verified_for_model": 0,
+    "role_phase_count_mismatches": 0,
+    "lineup_count_mismatches": 0
+  },
+  "lineage": {
+    "history_memberships_checked": 9108401,
+    "same_series_violations": 0,
+    "unavailable_history_violations": 0,
+    "minimum_available_to_prediction_gap_hours": 0.08333333333333333,
+    "history_sets": 3520
+  },
+  "preprocessing": [
+    {
+      "level": "outer",
+      "fold": "A",
+      "training_horizon": "18m",
+      "block": "A_core",
+      "training_maps": 1938,
+      "full_horizon_available": false,
+      "active_columns": 12,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "A",
+      "training_horizon": "18m",
+      "block": "B_roster_form",
+      "training_maps": 1938,
+      "full_horizon_available": false,
+      "active_columns": 14,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "A",
+      "training_horizon": "18m",
+      "block": "C_map",
+      "training_maps": 1938,
+      "full_horizon_available": false,
+      "active_columns": 16,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "A",
+      "training_horizon": "18m",
+      "block": "D_available",
+      "training_maps": 1938,
+      "full_horizon_available": false,
+      "active_columns": 18,
+      "inactive": {
+        "age_diff": "all_missing_in_train",
+        "native_language_diff": "all_missing_in_train",
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "B",
+      "training_horizon": "18m",
+      "block": "A_core",
+      "training_maps": 2396,
+      "full_horizon_available": false,
+      "active_columns": 12,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "B",
+      "training_horizon": "18m",
+      "block": "B_roster_form",
+      "training_maps": 2396,
+      "full_horizon_available": false,
+      "active_columns": 14,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "B",
+      "training_horizon": "18m",
+      "block": "C_map",
+      "training_maps": 2396,
+      "full_horizon_available": false,
+      "active_columns": 16,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "B",
+      "training_horizon": "18m",
+      "block": "D_available",
+      "training_maps": 2396,
+      "full_horizon_available": false,
+      "active_columns": 18,
+      "inactive": {
+        "age_diff": "all_missing_in_train",
+        "native_language_diff": "all_missing_in_train",
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "final",
+      "training_horizon": "18m",
+      "block": "A_core",
+      "training_maps": 2946,
+      "full_horizon_available": true,
+      "active_columns": 12,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "final",
+      "training_horizon": "18m",
+      "block": "B_roster_form",
+      "training_maps": 2946,
+      "full_horizon_available": true,
+      "active_columns": 14,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "final",
+      "training_horizon": "18m",
+      "block": "C_map",
+      "training_maps": 2946,
+      "full_horizon_available": true,
+      "active_columns": 16,
+      "inactive": {
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    },
+    {
+      "level": "outer",
+      "fold": "final",
+      "training_horizon": "18m",
+      "block": "D_available",
+      "training_maps": 2946,
+      "full_horizon_available": true,
+      "active_columns": 18,
+      "inactive": {
+        "age_diff": "all_missing_in_train",
+        "native_language_diff": "all_missing_in_train",
+        "age_missing_fraction_diff": "constant_in_train",
+        "language_missing_diff": "constant_in_train",
+        "archive_left_censored_any": "constant_in_train",
+        "language_unknown_any": "constant_in_train"
+      }
+    }
+  ],
+  "preprocessing_state_count": 288,
+  "target_rows": 3569,
+  "target_series": 1652,
+  "eda_series_rows": 1703,
+  "eda_player_map_rows": 35690,
+  "formal_primary_rows": 0,
+  "first_target_utc": "2025-01-23 18:00:00+00:00",
+  "last_target_utc": "2026-11-07 12:45:00+00:00",
+  "model_training_performed": false,
+  "test_performance_examined": false
+}

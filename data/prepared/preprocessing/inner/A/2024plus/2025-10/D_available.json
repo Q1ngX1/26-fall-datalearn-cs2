@@ -1,0 +1,202 @@
+{
+  "input_columns": [
+    "team1_kd",
+    "team1_apr",
+    "team1_kast",
+    "team1_adr",
+    "team2_kd",
+    "team2_apr",
+    "team2_kast",
+    "team2_adr",
+    "roster_days_diff",
+    "form_diff",
+    "map_wr_diff",
+    "map_exp_diff",
+    "observed_start_gap_diff",
+    "delayed_map_load_diff",
+    "age_diff",
+    "native_language_diff",
+    "history_log_rounds_diff",
+    "low_history_fraction_diff",
+    "cold_start_fraction_diff",
+    "age_missing_fraction_diff",
+    "language_missing_diff",
+    "rest_missing_diff",
+    "archive_left_censored_any",
+    "language_unknown_any"
+  ],
+  "parameters": {
+    "team1_kd": {
+      "median": 1.0168816130857001,
+      "mean": 1.0218359387768952,
+      "std": 0.06296812492281927,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team2_kd": {
+      "median": 1.0168816130857001,
+      "mean": 1.0218359387768952,
+      "std": 0.06296812492281927,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team1_apr": {
+      "median": 0.23553246304524245,
+      "mean": 0.23480296246792126,
+      "std": 0.013935532760614495,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team2_apr": {
+      "median": 0.23553246304524245,
+      "mean": 0.23480296246792126,
+      "std": 0.013935532760614495,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team1_kast": {
+      "median": 0.7222096521486049,
+      "mean": 0.723560221312684,
+      "std": 0.017924359367766214,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team2_kast": {
+      "median": 0.7222096521486049,
+      "mean": 0.723560221312684,
+      "std": 0.017924359367766214,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team1_adr": {
+      "median": 73.43179783386215,
+      "mean": 73.34185519977251,
+      "std": 1.8726515389255007,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "team2_adr": {
+      "median": 73.43179783386215,
+      "mean": 73.34185519977251,
+      "std": 1.8726515389255007,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "roster_days_diff": {
+      "median": 0.0,
+      "mean": 0.4083885209713024,
+      "std": 8.64628033482034,
+      "pooled_columns": [
+        "roster_days_diff"
+      ]
+    },
+    "form_diff": {
+      "median": -0.007462686567164201,
+      "mean": -0.014383642680576049,
+      "std": 0.10285410030266512,
+      "pooled_columns": [
+        "form_diff"
+      ]
+    },
+    "map_wr_diff": {
+      "median": -0.0064102564102564985,
+      "mean": -0.011954641666642653,
+      "std": 0.15158913425245396,
+      "pooled_columns": [
+        "map_wr_diff"
+      ]
+    },
+    "map_exp_diff": {
+      "median": 0.0,
+      "mean": -0.12067696835908756,
+      "std": 4.244219457789461,
+      "pooled_columns": [
+        "map_exp_diff"
+      ]
+    },
+    "observed_start_gap_diff": {
+      "median": -0.003472222222222321,
+      "mean": 1.0574002534543372,
+      "std": 31.120043958111918,
+      "pooled_columns": [
+        "observed_start_gap_diff"
+      ]
+    },
+    "delayed_map_load_diff": {
+      "median": 0.0,
+      "mean": 0.16629874908020603,
+      "std": 3.6050835339504634,
+      "pooled_columns": [
+        "delayed_map_load_diff"
+      ]
+    },
+    "history_log_rounds_diff": {
+      "median": -0.017915159189551666,
+      "mean": 0.023072269659006318,
+      "std": 1.4880097332144948,
+      "pooled_columns": [
+        "history_log_rounds_diff"
+      ]
+    },
+    "low_history_fraction_diff": {
+      "median": 0.0,
+      "mean": -0.012067696835908755,
+      "std": 0.26771605026630757,
+      "pooled_columns": [
+        "low_history_fraction_diff"
+      ]
+    },
+    "cold_start_fraction_diff": {
+      "median": 0.0,
+      "mean": -0.0005886681383370134,
+      "std": 0.19470460081550847,
+      "pooled_columns": [
+        "cold_start_fraction_diff"
+      ]
+    },
+    "rest_missing_diff": {
+      "median": 0.0,
+      "mean": -0.005886681383370125,
+      "std": 0.11493641761806161,
+      "pooled_columns": [
+        "rest_missing_diff"
+      ]
+    }
+  },
+  "inactive": {
+    "age_diff": "all_missing_in_train",
+    "native_language_diff": "all_missing_in_train",
+    "age_missing_fraction_diff": "constant_in_train",
+    "language_missing_diff": "constant_in_train",
+    "archive_left_censored_any": "constant_in_train",
+    "language_unknown_any": "constant_in_train"
+  },
+  "fitted_only_on": "training_rows",
+  "scale_ddof": 0,
+  "level": "inner",
+  "fold": "A",
+  "training_horizon": "2024plus",
+  "block": "D_available",
+  "training_maps": 1359,
+  "fit_cutoff": "2025-10-01 00:00:00+00:00",
+  "full_horizon_available": false,
+  "training_keys_sha256": "7389d7756c1ab25bbdd860e567ec16a660c3276a3dc9984a024ded360a0374f2",
+  "inner_id": "2025-10",
+  "inner_prefix_calendar_months": 21
+}

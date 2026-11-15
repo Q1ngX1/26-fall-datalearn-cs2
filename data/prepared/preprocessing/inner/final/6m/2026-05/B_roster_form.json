@@ -1,0 +1,162 @@
+{
+  "input_columns": [
+    "team1_kd",
+    "team1_apr",
+    "team1_kast",
+    "team1_adr",
+    "team2_kd",
+    "team2_apr",
+    "team2_kast",
+    "team2_adr",
+    "roster_days_diff",
+    "form_diff",
+    "history_log_rounds_diff",
+    "low_history_fraction_diff",
+    "cold_start_fraction_diff",
+    "age_missing_fraction_diff",
+    "language_missing_diff",
+    "rest_missing_diff",
+    "archive_left_censored_any",
+    "language_unknown_any"
+  ],
+  "parameters": {
+    "team1_kd": {
+      "median": 1.0024264251817532,
+      "mean": 1.0082998757031996,
+      "std": 0.06130943322170068,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team2_kd": {
+      "median": 1.0024264251817532,
+      "mean": 1.0082998757031996,
+      "std": 0.06130943322170068,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team1_apr": {
+      "median": 0.23764790418826073,
+      "mean": 0.23698262091685773,
+      "std": 0.013887987756557455,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team2_apr": {
+      "median": 0.23764790418826073,
+      "mean": 0.23698262091685773,
+      "std": 0.013887987756557455,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team1_kast": {
+      "median": 0.7182988846973282,
+      "mean": 0.7189818011978052,
+      "std": 0.01842195357571463,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team2_kast": {
+      "median": 0.7182988846973282,
+      "mean": 0.7189818011978052,
+      "std": 0.01842195357571463,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team1_adr": {
+      "median": 71.96086622753958,
+      "mean": 72.10617512861768,
+      "std": 1.6102056304568804,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "team2_adr": {
+      "median": 71.96086622753958,
+      "mean": 72.10617512861768,
+      "std": 1.6102056304568804,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "roster_days_diff": {
+      "median": 0.0,
+      "mean": -0.09740259740259741,
+      "std": 9.460457335338472,
+      "pooled_columns": [
+        "roster_days_diff"
+      ]
+    },
+    "form_diff": {
+      "median": 0.005342399222923788,
+      "mean": -0.015524889071609482,
+      "std": 0.10751729952547348,
+      "pooled_columns": [
+        "form_diff"
+      ]
+    },
+    "history_log_rounds_diff": {
+      "median": -0.09593407501017026,
+      "mean": -0.16249453136639064,
+      "std": 1.569688312675704,
+      "pooled_columns": [
+        "history_log_rounds_diff"
+      ]
+    },
+    "low_history_fraction_diff": {
+      "median": 0.0,
+      "mean": 0.028896103896103902,
+      "std": 0.3070747226808089,
+      "pooled_columns": [
+        "low_history_fraction_diff"
+      ]
+    },
+    "cold_start_fraction_diff": {
+      "median": 0.0,
+      "mean": 0.012337662337662338,
+      "std": 0.19434469380489852,
+      "pooled_columns": [
+        "cold_start_fraction_diff"
+      ]
+    },
+    "rest_missing_diff": {
+      "median": 0.0,
+      "mean": 0.008116883116883116,
+      "std": 0.08972736107425637,
+      "pooled_columns": [
+        "rest_missing_diff"
+      ]
+    }
+  },
+  "inactive": {
+    "age_missing_fraction_diff": "constant_in_train",
+    "language_missing_diff": "constant_in_train",
+    "archive_left_censored_any": "constant_in_train",
+    "language_unknown_any": "constant_in_train"
+  },
+  "fitted_only_on": "training_rows",
+  "scale_ddof": 0,
+  "level": "inner",
+  "fold": "final",
+  "training_horizon": "6m",
+  "block": "B_roster_form",
+  "training_maps": 616,
+  "fit_cutoff": "2026-05-01 00:00:00+00:00",
+  "full_horizon_available": false,
+  "training_keys_sha256": "3cff1a3f26a5c3b6d01fd08146b5a48e123cee16c7d3c8469a007cfd176082d6",
+  "inner_id": "2026-05",
+  "inner_prefix_calendar_months": 4
+}

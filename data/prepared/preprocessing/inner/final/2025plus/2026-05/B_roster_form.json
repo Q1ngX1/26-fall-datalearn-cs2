@@ -1,0 +1,162 @@
+{
+  "input_columns": [
+    "team1_kd",
+    "team1_apr",
+    "team1_kast",
+    "team1_adr",
+    "team2_kd",
+    "team2_apr",
+    "team2_kast",
+    "team2_adr",
+    "roster_days_diff",
+    "form_diff",
+    "history_log_rounds_diff",
+    "low_history_fraction_diff",
+    "cold_start_fraction_diff",
+    "age_missing_fraction_diff",
+    "language_missing_diff",
+    "rest_missing_diff",
+    "archive_left_censored_any",
+    "language_unknown_any"
+  ],
+  "parameters": {
+    "team1_kd": {
+      "median": 1.0095191409517574,
+      "mean": 1.0153944132489425,
+      "std": 0.061732553437350804,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team2_kd": {
+      "median": 1.0095191409517574,
+      "mean": 1.0153944132489425,
+      "std": 0.061732553437350804,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team1_apr": {
+      "median": 0.23626930265135193,
+      "mean": 0.2355762319205424,
+      "std": 0.013554619998669708,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team2_apr": {
+      "median": 0.23626930265135193,
+      "mean": 0.2355762319205424,
+      "std": 0.013554619998669708,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team1_kast": {
+      "median": 0.7198915822568617,
+      "mean": 0.7212011875788885,
+      "std": 0.017805631138366557,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team2_kast": {
+      "median": 0.7198915822568617,
+      "mean": 0.7212011875788885,
+      "std": 0.017805631138366557,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team1_adr": {
+      "median": 72.98939524050819,
+      "mean": 72.98276544821474,
+      "std": 1.8409798994227056,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "team2_adr": {
+      "median": 72.98939524050819,
+      "mean": 72.98276544821474,
+      "std": 1.8409798994227056,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "roster_days_diff": {
+      "median": 0.0,
+      "mean": 0.12607674236491778,
+      "std": 9.357792812989466,
+      "pooled_columns": [
+        "roster_days_diff"
+      ]
+    },
+    "form_diff": {
+      "median": -0.00019669551534229335,
+      "mean": -0.01142402743520789,
+      "std": 0.10142991241238475,
+      "pooled_columns": [
+        "form_diff"
+      ]
+    },
+    "history_log_rounds_diff": {
+      "median": -0.0005644185159265902,
+      "mean": -0.020292032465689207,
+      "std": 1.4978977188978664,
+      "pooled_columns": [
+        "history_log_rounds_diff"
+      ]
+    },
+    "low_history_fraction_diff": {
+      "median": 0.0,
+      "mean": 0.007047768206734535,
+      "std": 0.2819228223282426,
+      "pooled_columns": [
+        "low_history_fraction_diff"
+      ]
+    },
+    "cold_start_fraction_diff": {
+      "median": 0.0,
+      "mean": 0.006734534064213001,
+      "std": 0.18667867989633136,
+      "pooled_columns": [
+        "cold_start_fraction_diff"
+      ]
+    },
+    "rest_missing_diff": {
+      "median": 0.0,
+      "mean": -0.0011746280344557558,
+      "std": 0.09488994597150321,
+      "pooled_columns": [
+        "rest_missing_diff"
+      ]
+    }
+  },
+  "inactive": {
+    "age_missing_fraction_diff": "constant_in_train",
+    "language_missing_diff": "constant_in_train",
+    "archive_left_censored_any": "constant_in_train",
+    "language_unknown_any": "constant_in_train"
+  },
+  "fitted_only_on": "training_rows",
+  "scale_ddof": 0,
+  "level": "inner",
+  "fold": "final",
+  "training_horizon": "2025plus",
+  "block": "B_roster_form",
+  "training_maps": 2554,
+  "fit_cutoff": "2026-05-01 00:00:00+00:00",
+  "full_horizon_available": true,
+  "training_keys_sha256": "aa18d0a66cc028d9585fd4b312ddd342844e50397c65d069e17de01b9cdf21c2",
+  "inner_id": "2026-05",
+  "inner_prefix_calendar_months": 16
+}

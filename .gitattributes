@@ -1,0 +1,3 @@
+data/prepared/** linguist-generated=true
+reports/rain_data_v2/*.csv linguist-generated=true
+reports/rain_data_v2/*.json linguist-generated=true

@@ -1,0 +1,3 @@
+# Validated reproduction profile: Python 3.12 (NumPy requires Python >=3.11).
+numpy==2.3.5
+pandas==2.2.3

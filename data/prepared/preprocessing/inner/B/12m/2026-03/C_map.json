@@ -1,0 +1,180 @@
+{
+  "input_columns": [
+    "team1_kd",
+    "team1_apr",
+    "team1_kast",
+    "team1_adr",
+    "team2_kd",
+    "team2_apr",
+    "team2_kast",
+    "team2_adr",
+    "roster_days_diff",
+    "form_diff",
+    "map_wr_diff",
+    "map_exp_diff",
+    "history_log_rounds_diff",
+    "low_history_fraction_diff",
+    "cold_start_fraction_diff",
+    "age_missing_fraction_diff",
+    "language_missing_diff",
+    "rest_missing_diff",
+    "archive_left_censored_any",
+    "language_unknown_any"
+  ],
+  "parameters": {
+    "team1_kd": {
+      "median": 1.0089811712831942,
+      "mean": 1.0155273622349148,
+      "std": 0.05789688257355813,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team2_kd": {
+      "median": 1.0089811712831942,
+      "mean": 1.0155273622349148,
+      "std": 0.05789688257355813,
+      "pooled_columns": [
+        "team1_kd",
+        "team2_kd"
+      ]
+    },
+    "team1_apr": {
+      "median": 0.2361583747154394,
+      "mean": 0.2354721578026245,
+      "std": 0.012894185032839688,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team2_apr": {
+      "median": 0.2361583747154394,
+      "mean": 0.2354721578026245,
+      "std": 0.012894185032839688,
+      "pooled_columns": [
+        "team1_apr",
+        "team2_apr"
+      ]
+    },
+    "team1_kast": {
+      "median": 0.7193523119379871,
+      "mean": 0.7210516742320046,
+      "std": 0.01634428653651151,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team2_kast": {
+      "median": 0.7193523119379871,
+      "mean": 0.7210516742320046,
+      "std": 0.01634428653651151,
+      "pooled_columns": [
+        "team1_kast",
+        "team2_kast"
+      ]
+    },
+    "team1_adr": {
+      "median": 73.06996827909882,
+      "mean": 73.08993995823943,
+      "std": 1.733657317270162,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "team2_adr": {
+      "median": 73.06996827909882,
+      "mean": 73.08993995823943,
+      "std": 1.733657317270162,
+      "pooled_columns": [
+        "team1_adr",
+        "team2_adr"
+      ]
+    },
+    "roster_days_diff": {
+      "median": 0.0,
+      "mean": 0.4840394660475914,
+      "std": 9.597660985526781,
+      "pooled_columns": [
+        "roster_days_diff"
+      ]
+    },
+    "form_diff": {
+      "median": 0.0008927575047427694,
+      "mean": -0.008633298237497375,
+      "std": 0.10084954834504588,
+      "pooled_columns": [
+        "form_diff"
+      ]
+    },
+    "map_wr_diff": {
+      "median": 0.0,
+      "mean": -0.0030596162858896226,
+      "std": 0.15659733896897127,
+      "pooled_columns": [
+        "map_wr_diff"
+      ]
+    },
+    "map_exp_diff": {
+      "median": 0.0,
+      "mean": 0.1636680208937899,
+      "std": 4.66061439447795,
+      "pooled_columns": [
+        "map_exp_diff"
+      ]
+    },
+    "history_log_rounds_diff": {
+      "median": 0.010204170174241689,
+      "mean": 0.03648988844887598,
+      "std": 1.3603084390661888,
+      "pooled_columns": [
+        "history_log_rounds_diff"
+      ]
+    },
+    "low_history_fraction_diff": {
+      "median": 0.0,
+      "mean": -0.0023215322112594312,
+      "std": 0.24764791844404077,
+      "pooled_columns": [
+        "low_history_fraction_diff"
+      ]
+    },
+    "cold_start_fraction_diff": {
+      "median": 0.0,
+      "mean": 0.0025536854323853736,
+      "std": 0.16408306537032344,
+      "pooled_columns": [
+        "cold_start_fraction_diff"
+      ]
+    },
+    "rest_missing_diff": {
+      "median": 0.0,
+      "mean": -0.0046430644225188625,
+      "std": 0.10210453909320479,
+      "pooled_columns": [
+        "rest_missing_diff"
+      ]
+    }
+  },
+  "inactive": {
+    "age_missing_fraction_diff": "constant_in_train",
+    "language_missing_diff": "constant_in_train",
+    "archive_left_censored_any": "constant_in_train",
+    "language_unknown_any": "constant_in_train"
+  },
+  "fitted_only_on": "training_rows",
+  "scale_ddof": 0,
+  "level": "inner",
+  "fold": "B",
+  "training_horizon": "12m",
+  "block": "C_map",
+  "training_maps": 1723,
+  "fit_cutoff": "2026-03-01 00:00:00+00:00",
+  "full_horizon_available": false,
+  "training_keys_sha256": "9b221f450d1e875999196e11f242118ca56364f959e8629c8552537d720e3f32",
+  "inner_id": "2026-03",
+  "inner_prefix_calendar_months": 11
+}
