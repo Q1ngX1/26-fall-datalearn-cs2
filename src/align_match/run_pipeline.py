@@ -7,6 +7,9 @@ import pandas as pd
 from utils.selection import load_selected_maps
 
 
+TEAM_DISPLAY_NAMES = {'BETBOOM TEAM': 'BetBoom Team'}
+
+
 def main():
     root = Path(__file__).resolve().parent
     source = root.parent / 'preprocess' / 'output'
@@ -33,6 +36,7 @@ def main():
     output = root / 'output'
     output.mkdir(parents=True, exist_ok=True)
     for filename, rows in [('tier1_games_aligned.csv', games), ('tier1_series_aligned.csv', series)]:
+        rows = rows.replace({column: TEAM_DISPLAY_NAMES for column in ('team1', 'team2')})
         rows.to_csv(output / filename, index=False, encoding='utf-8', lineterminator='\n')
         print(f'{filename}: {len(rows):,} rows × {len(rows.columns)} columns')
 
