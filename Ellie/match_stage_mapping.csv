@@ -1,0 +1,1653 @@
+match_id,stage_id,tournament,datetime_source,assignment_basis
+7312892,iem_beijing_2026_playoffs,IEM Beijing 2026,2026-11-07 12:45:00,event_stage_date_window
+7312889,iem_beijing_2026_playoffs,IEM Beijing 2026,2026-11-07 09:30:00,event_stage_date_window
+7312801,iem_beijing_2026_playoffs,IEM Beijing 2026,2026-11-06 14:00:00,event_stage_date_window
+7312802,iem_beijing_2026_playoffs,IEM Beijing 2026,2026-11-06 09:30:00,event_stage_date_window
+7312789,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-04 13:20:00,event_stage_date_window
+7312742,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-04 12:30:00,event_stage_date_window
+7312728,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-04 10:00:00,event_stage_date_window
+7312788,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-04 10:00:00,event_stage_date_window
+7312729,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-04 07:30:00,event_stage_date_window
+7312743,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-04 07:30:00,event_stage_date_window
+7312718,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-04 05:00:00,event_stage_date_window
+7312727,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-04 05:00:00,event_stage_date_window
+7312645,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-03 13:50:00,event_stage_date_window
+7312667,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-03 13:15:00,event_stage_date_window
+7312646,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-03 11:00:00,event_stage_date_window
+7312666,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-03 10:00:00,event_stage_date_window
+7312663,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-03 09:00:00,event_stage_date_window
+7312662,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-03 07:30:00,event_stage_date_window
+7312652,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-03 05:00:00,event_stage_date_window
+7312653,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-03 05:00:00,event_stage_date_window
+7311909,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-02 14:45:00,event_stage_date_window
+7311917,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-02 13:15:00,event_stage_date_window
+7311910,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-02 11:50:00,event_stage_date_window
+7311916,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-02 10:00:00,event_stage_date_window
+7311914,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-02 08:30:00,event_stage_date_window
+7311915,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-02 07:40:00,event_stage_date_window
+7311911,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-02 05:00:00,event_stage_date_window
+7311912,iem_beijing_2026_group_stage,IEM Beijing 2026,2026-11-02 05:00:00,event_stage_date_window
+7312556,pgl_masters_bucharest_2026_playoffs,PGL Masters Bucharest 2026,2026-10-31 14:00:00,event_stage_date_window
+7312557,pgl_masters_bucharest_2026_playoffs,PGL Masters Bucharest 2026,2026-10-31 11:00:00,event_stage_date_window
+7312403,pgl_masters_bucharest_2026_playoffs,PGL Masters Bucharest 2026,2026-10-30 18:00:00,event_stage_date_window
+7312388,pgl_masters_bucharest_2026_playoffs,PGL Masters Bucharest 2026,2026-10-30 15:00:00,event_stage_date_window
+7312347,pgl_masters_bucharest_2026_playoffs,PGL Masters Bucharest 2026,2026-10-29 18:20:00,event_stage_date_window
+7312348,pgl_masters_bucharest_2026_playoffs,PGL Masters Bucharest 2026,2026-10-29 16:45:00,event_stage_date_window
+7312349,pgl_masters_bucharest_2026_playoffs,PGL Masters Bucharest 2026,2026-10-29 13:25:00,event_stage_date_window
+7312350,pgl_masters_bucharest_2026_playoffs,PGL Masters Bucharest 2026,2026-10-29 11:00:00,event_stage_date_window
+7312273,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-28 19:00:00,event_stage_date_window
+7312274,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-28 16:40:00,event_stage_date_window
+7312275,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-28 14:00:00,event_stage_date_window
+7312221,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-27 20:50:00,event_stage_date_window
+7312222,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-27 19:15:00,event_stage_date_window
+7312223,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-27 17:35:00,event_stage_date_window
+7312224,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-27 15:55:00,event_stage_date_window
+7312225,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-27 14:00:00,event_stage_date_window
+7312226,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-27 14:00:00,event_stage_date_window
+7312184,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-26 20:00:00,event_stage_date_window
+7312183,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-26 19:30:00,event_stage_date_window
+7312186,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-26 17:00:00,event_stage_date_window
+7312185,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-26 16:45:00,event_stage_date_window
+7312187,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-26 14:00:00,event_stage_date_window
+7312188,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-26 13:25:00,event_stage_date_window
+7312189,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-26 11:00:00,event_stage_date_window
+7312190,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-26 11:00:00,event_stage_date_window
+7312155,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-25 20:00:00,event_stage_date_window
+7312154,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-25 18:50:00,event_stage_date_window
+7312156,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-25 16:00:00,event_stage_date_window
+7312157,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-25 16:00:00,event_stage_date_window
+7312158,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-25 13:00:00,event_stage_date_window
+7312159,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-25 12:45:00,event_stage_date_window
+7312160,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-25 11:00:00,event_stage_date_window
+7312161,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-25 11:00:00,event_stage_date_window
+7311660,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-24 19:20:00,event_stage_date_window
+7311659,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-24 19:15:00,event_stage_date_window
+7311661,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-24 17:05:00,event_stage_date_window
+7311662,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-24 15:50:00,event_stage_date_window
+7311664,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-24 13:35:00,event_stage_date_window
+7311663,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-24 12:15:00,event_stage_date_window
+7311665,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-24 10:00:00,event_stage_date_window
+7311666,pgl_masters_bucharest_2026_group_stage,PGL Masters Bucharest 2026,2026-10-24 10:00:00,event_stage_date_window
+7311743,thunderpick_world_championship_2026_playoffs,Thunderpick World Championship 2026,2026-10-18 18:45:00,event_stage_date_window
+7311742,thunderpick_world_championship_2026_playoffs,Thunderpick World Championship 2026,2026-10-18 14:30:00,event_stage_date_window
+7311699,thunderpick_world_championship_2026_playoffs,Thunderpick World Championship 2026,2026-10-17 20:00:00,event_stage_date_window
+7311686,thunderpick_world_championship_2026_playoffs,Thunderpick World Championship 2026,2026-10-17 17:00:00,event_stage_date_window
+7311638,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-16 20:00:00,event_stage_date_window
+7311623,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-16 17:00:00,event_stage_date_window
+7311582,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-15 21:50:00,event_stage_date_window
+7311581,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-15 18:10:00,event_stage_date_window
+7311566,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-15 14:30:00,event_stage_date_window
+7311565,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-15 11:30:00,event_stage_date_window
+7311377,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-14 22:00:00,event_stage_date_window
+7311378,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-14 18:35:00,event_stage_date_window
+7311379,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-14 15:30:00,event_stage_date_window
+7311380,thunderpick_world_championship_2026_group_stage,Thunderpick World Championship 2026,2026-10-14 11:55:00,event_stage_date_window
+7311399,esl_pro_league_season_24_playoffs,ESL Pro League Season 24,2026-10-11 18:00:00,event_stage_date_window
+7311400,esl_pro_league_season_24_playoffs,ESL Pro League Season 24,2026-10-11 14:30:00,event_stage_date_window
+7311261,esl_pro_league_season_24_playoffs,ESL Pro League Season 24,2026-10-10 20:40:00,event_stage_date_window
+7311184,esl_pro_league_season_24_playoffs,ESL Pro League Season 24,2026-10-10 16:45:00,event_stage_date_window
+7311060,esl_pro_league_season_24_playoffs,ESL Pro League Season 24,2026-10-09 20:00:00,event_stage_date_window
+7311061,esl_pro_league_season_24_playoffs,ESL Pro League Season 24,2026-10-09 17:00:00,event_stage_date_window
+7311062,esl_pro_league_season_24_playoffs,ESL Pro League Season 24,2026-10-09 14:30:00,event_stage_date_window
+7311063,esl_pro_league_season_24_playoffs,ESL Pro League Season 24,2026-10-09 11:30:00,event_stage_date_window
+7311024,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-07 21:10:00,event_stage_date_window
+7311027,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-07 17:30:00,event_stage_date_window
+7311023,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-07 15:00:00,event_stage_date_window
+7310950,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-06 22:00:00,event_stage_date_window
+7310951,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-06 20:00:00,event_stage_date_window
+7310953,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-06 18:45:00,event_stage_date_window
+7310952,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-06 17:30:00,event_stage_date_window
+7310954,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-06 15:00:00,event_stage_date_window
+7310955,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-06 15:00:00,event_stage_date_window
+7310921,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-05 20:20:00,event_stage_date_window
+7310920,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-05 19:30:00,event_stage_date_window
+7310922,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-05 17:20:00,event_stage_date_window
+7310923,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-05 17:00:00,event_stage_date_window
+7310924,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-05 15:20:00,event_stage_date_window
+7310925,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-05 14:30:00,event_stage_date_window
+7310926,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-05 12:00:00,event_stage_date_window
+7310927,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-05 12:00:00,event_stage_date_window
+7310884,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-04 20:10:00,event_stage_date_window
+7310885,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-04 19:30:00,event_stage_date_window
+7310883,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-04 17:25:00,event_stage_date_window
+7310886,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-04 17:00:00,event_stage_date_window
+7310887,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-04 15:20:00,event_stage_date_window
+7310888,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-04 14:30:00,event_stage_date_window
+7310879,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-04 12:00:00,event_stage_date_window
+7310880,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-04 12:00:00,event_stage_date_window
+7309972,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-03 20:30:00,event_stage_date_window
+7310519,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-03 19:30:00,event_stage_date_window
+7309974,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-03 18:15:00,event_stage_date_window
+7309971,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-03 17:00:00,event_stage_date_window
+7309977,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-03 14:55:00,event_stage_date_window
+7309976,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-03 14:30:00,event_stage_date_window
+7309973,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-03 12:00:00,event_stage_date_window
+7309975,esl_pro_league_season_24_group_stage,ESL Pro League Season 24,2026-10-03 12:00:00,event_stage_date_window
+7308357,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-20 18:00:00,event_stage_date_window
+7308145,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-20 15:00:00,event_stage_date_window
+7308042,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-19 21:40:00,event_stage_date_window
+7307893,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-19 18:25:00,event_stage_date_window
+7307894,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-19 15:00:00,event_stage_date_window
+7307856,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-19 13:00:00,event_stage_date_window
+7307695,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-18 21:40:00,event_stage_date_window
+7307671,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-18 19:10:00,event_stage_date_window
+7307696,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-18 16:15:00,event_stage_date_window
+7307672,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-18 13:00:00,event_stage_date_window
+7306361,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-17 20:10:00,event_stage_date_window
+7306363,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-17 18:00:00,event_stage_date_window
+7306362,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-17 16:10:00,event_stage_date_window
+7306364,starladder_starseries_fall_2026_double_elimination_bracket,StarLadder StarSeries Fall 2026,2026-09-17 13:00:00,event_stage_date_window
+7306561,fissure_playground_3_playoffs,FISSURE Playground #3,2026-09-13 12:10:00,event_stage_date_window
+7306326,fissure_playground_3_playoffs,FISSURE Playground #3,2026-09-12 14:00:00,event_stage_date_window
+7306296,fissure_playground_3_playoffs,FISSURE Playground #3,2026-09-12 09:00:00,event_stage_date_window
+7306148,fissure_playground_3_playoffs,FISSURE Playground #3,2026-09-11 12:00:00,event_stage_date_window
+7306149,fissure_playground_3_playoffs,FISSURE Playground #3,2026-09-11 09:00:00,event_stage_date_window
+7306108,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-10 16:20:00,event_stage_date_window
+7306097,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-10 15:00:00,event_stage_date_window
+7305995,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-10 13:30:00,event_stage_date_window
+7305997,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-10 12:15:00,event_stage_date_window
+7305994,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-10 10:20:00,event_stage_date_window
+7305996,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-10 09:00:00,event_stage_date_window
+7305986,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-10 06:00:00,event_stage_date_window
+7305989,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-10 06:00:00,event_stage_date_window
+7305957,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-09 15:55:00,event_stage_date_window
+7305965,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-09 15:00:00,event_stage_date_window
+7305956,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-09 13:15:00,event_stage_date_window
+7305964,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-09 11:10:00,event_stage_date_window
+7305943,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-09 10:35:00,event_stage_date_window
+7305941,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-09 08:50:00,event_stage_date_window
+7305940,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-09 06:00:00,event_stage_date_window
+7305942,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-09 06:00:00,event_stage_date_window
+7305420,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-08 16:30:00,event_stage_date_window
+7305414,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-08 15:00:00,event_stage_date_window
+7305415,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-08 13:55:00,event_stage_date_window
+7305419,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-08 12:25:00,event_stage_date_window
+7305416,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-08 10:45:00,event_stage_date_window
+7305421,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-08 08:30:00,event_stage_date_window
+7305417,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-08 06:00:00,event_stage_date_window
+7305678,fissure_playground_3_group_stage,FISSURE Playground #3,2026-09-08 06:00:00,event_stage_date_window
+7305785,blast_open_fall_2026_playoffs,BLAST Open Fall 2026,2026-09-06 17:00:00,event_stage_date_window
+7305733,blast_open_fall_2026_playoffs,BLAST Open Fall 2026,2026-09-05 19:45:00,event_stage_date_window
+7305724,blast_open_fall_2026_playoffs,BLAST Open Fall 2026,2026-09-05 17:00:00,event_stage_date_window
+7305533,blast_open_fall_2026_playoffs,BLAST Open Fall 2026,2026-09-04 19:50:00,event_stage_date_window
+7305534,blast_open_fall_2026_playoffs,BLAST Open Fall 2026,2026-09-04 17:00:00,event_stage_date_window
+7305369,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-31 18:35:00,event_stage_date_window
+7305431,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-31 14:30:00,event_stage_date_window
+7305284,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-31 12:00:00,event_stage_date_window
+7305368,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-30 20:10:00,event_stage_date_window
+7305356,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-30 17:40:00,event_stage_date_window
+7305283,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-30 15:20:00,event_stage_date_window
+7305270,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-30 12:00:00,event_stage_date_window
+7305238,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-29 19:45:00,event_stage_date_window
+7305237,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-29 16:30:00,event_stage_date_window
+7305227,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-29 14:30:00,event_stage_date_window
+7305226,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-29 12:00:00,event_stage_date_window
+7305134,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-28 20:10:00,event_stage_date_window
+7305133,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-28 17:30:00,event_stage_date_window
+7305119,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-28 14:30:00,event_stage_date_window
+7305118,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-28 12:00:00,event_stage_date_window
+7304686,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-27 20:10:00,event_stage_date_window
+7304687,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-27 17:30:00,event_stage_date_window
+7304688,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-27 14:30:00,event_stage_date_window
+7304689,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-27 12:00:00,event_stage_date_window
+7304690,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-26 21:00:00,event_stage_date_window
+7304691,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-26 17:20:00,event_stage_date_window
+7304692,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-26 14:55:00,event_stage_date_window
+7304693,blast_open_fall_2026_group_stage,BLAST Open Fall 2026,2026-08-26 12:00:00,event_stage_date_window
+7304921,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-23 15:00:00,event_stage_date_window
+7304922,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-23 11:00:00,event_stage_date_window
+7304890,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-22 20:50:00,event_stage_date_window
+7304878,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-22 17:00:00,event_stage_date_window
+7304840,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-21 19:30:00,event_stage_date_window
+7304839,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-21 16:50:00,event_stage_date_window
+7304809,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-21 14:00:00,event_stage_date_window
+7304806,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-20 19:10:00,event_stage_date_window
+7304642,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-20 16:40:00,event_stage_date_window
+7304641,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-20 16:30:00,event_stage_date_window
+7304643,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-20 14:00:00,event_stage_date_window
+7304644,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-20 14:00:00,event_stage_date_window
+7304645,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-19 20:55:00,event_stage_date_window
+7304647,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-19 20:40:00,event_stage_date_window
+7304646,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-19 17:00:00,event_stage_date_window
+7304648,esports_world_cup_2026_cs2_playoffs,Esports World Cup 2026 по CS2,2026-08-19 17:00:00,event_stage_date_window
+7304572,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-16 20:45:00,event_stage_date_window
+7304555,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-16 19:00:00,event_stage_date_window
+7304609,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-16 16:25:00,event_stage_date_window
+7304574,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-16 16:15:00,event_stage_date_window
+7304568,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-16 14:00:00,event_stage_date_window
+7304601,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-16 14:00:00,event_stage_date_window
+7304528,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-15 21:10:00,event_stage_date_window
+7304527,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-15 19:50:00,event_stage_date_window
+7304476,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-15 17:15:00,event_stage_date_window
+7304481,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-15 17:10:00,event_stage_date_window
+7304477,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-15 14:00:00,event_stage_date_window
+7304480,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-15 14:00:00,event_stage_date_window
+7304474,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-14 20:05:00,event_stage_date_window
+7304478,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-14 20:05:00,event_stage_date_window
+7304479,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-14 16:30:00,event_stage_date_window
+7304483,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-14 16:30:00,event_stage_date_window
+7304472,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-14 14:00:00,event_stage_date_window
+7304482,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-14 14:00:00,event_stage_date_window
+7304473,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-13 19:50:00,event_stage_date_window
+7304475,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-13 19:50:00,event_stage_date_window
+7304468,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-13 16:55:00,event_stage_date_window
+7304469,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-13 16:20:00,event_stage_date_window
+7304464,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-13 14:00:00,event_stage_date_window
+7304465,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-13 14:00:00,event_stage_date_window
+7304374,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 22:50:00,event_stage_date_window
+7304377,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 22:30:00,event_stage_date_window
+7304380,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 21:20:00,event_stage_date_window
+7304376,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 19:45:00,event_stage_date_window
+7304367,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 19:25:00,event_stage_date_window
+7304366,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 18:10:00,event_stage_date_window
+7304379,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 17:45:00,event_stage_date_window
+7304368,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 16:30:00,event_stage_date_window
+7304365,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 16:20:00,event_stage_date_window
+7304370,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 15:00:00,event_stage_date_window
+7304375,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 15:00:00,event_stage_date_window
+7304372,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 13:35:00,event_stage_date_window
+7304378,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 13:20:00,event_stage_date_window
+7304369,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 12:00:00,event_stage_date_window
+7304371,esports_world_cup_2026_cs2_group_stage,Esports World Cup 2026 по CS2,2026-08-12 12:00:00,event_stage_date_window
+7304024,blast_bounty_summer_2026_finals,BLAST Bounty Summer 2026,2026-08-02 13:30:00,event_stage_date_window
+7303983,blast_bounty_summer_2026_finals,BLAST Bounty Summer 2026,2026-08-01 17:10:00,event_stage_date_window
+7303984,blast_bounty_summer_2026_finals,BLAST Bounty Summer 2026,2026-08-01 13:30:00,event_stage_date_window
+7303888,blast_bounty_summer_2026_finals,BLAST Bounty Summer 2026,2026-07-31 19:10:00,event_stage_date_window
+7303887,blast_bounty_summer_2026_finals,BLAST Bounty Summer 2026,2026-07-31 15:30:00,event_stage_date_window
+7303890,blast_bounty_summer_2026_finals,BLAST Bounty Summer 2026,2026-07-30 18:20:00,event_stage_date_window
+7303889,blast_bounty_summer_2026_finals,BLAST Bounty Summer 2026,2026-07-30 16:00:00,event_stage_date_window
+7303278,xse_pro_league_2026_playoffs,XSE Pro League 2026,2026-07-12 12:00:00,event_stage_date_window
+7303249,xse_pro_league_2026_playoffs,XSE Pro League 2026,2026-07-11 15:45:00,event_stage_date_window
+7303150,xse_pro_league_2026_playoffs,XSE Pro League 2026,2026-07-10 15:45:00,event_stage_date_window
+7303151,xse_pro_league_2026_playoffs,XSE Pro League 2026,2026-07-10 11:00:00,event_stage_date_window
+7303153,xse_pro_league_2026_playoffs,XSE Pro League 2026,2026-07-09 11:00:00,event_stage_date_window
+7303140,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-05 16:20:00,event_stage_date_window
+7303141,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-05 13:00:00,event_stage_date_window
+7303142,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-05 09:15:00,event_stage_date_window
+7303123,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-04 16:20:00,event_stage_date_window
+7303125,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-04 11:00:00,event_stage_date_window
+7303127,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-04 08:00:00,event_stage_date_window
+7303128,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-04 08:00:00,event_stage_date_window
+7303089,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-03 16:00:00,event_stage_date_window
+7303093,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-03 13:20:00,event_stage_date_window
+7303091,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-03 13:00:00,event_stage_date_window
+7303094,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-03 11:25:00,event_stage_date_window
+7303088,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-03 08:00:00,event_stage_date_window
+7303095,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-03 08:00:00,event_stage_date_window
+7303079,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-02 16:15:00,event_stage_date_window
+7303074,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-02 15:00:00,event_stage_date_window
+7303075,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-02 13:00:00,event_stage_date_window
+7303081,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-02 12:30:00,event_stage_date_window
+7303077,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-02 10:30:00,event_stage_date_window
+7302573,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-01 20:50:00,event_stage_date_window
+7302574,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-01 19:20:00,event_stage_date_window
+7302571,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-01 12:25:00,event_stage_date_window
+7302572,xse_pro_league_2026_group_stage,XSE Pro League 2026,2026-07-01 11:45:00,event_stage_date_window
+7302876,iem_cologne_major_2026_playoffs,IEM Cologne Major 2026,2026-06-21 18:00:00,event_stage_date_window
+7302865,iem_cologne_major_2026_playoffs,IEM Cologne Major 2026,2026-06-20 20:00:00,event_stage_date_window
+7302850,iem_cologne_major_2026_playoffs,IEM Cologne Major 2026,2026-06-20 16:45:00,event_stage_date_window
+7302776,iem_cologne_major_2026_playoffs,IEM Cologne Major 2026,2026-06-19 22:25:00,event_stage_date_window
+7302777,iem_cologne_major_2026_playoffs,IEM Cologne Major 2026,2026-06-19 16:45:00,event_stage_date_window
+7302778,iem_cologne_major_2026_playoffs,IEM Cologne Major 2026,2026-06-18 20:00:00,event_stage_date_window
+7302779,iem_cologne_major_2026_playoffs,IEM Cologne Major 2026,2026-06-18 16:45:00,event_stage_date_window
+7302759,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-15 20:00:00,event_stage_date_window
+7302760,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-15 17:30:00,event_stage_date_window
+7302761,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-15 15:00:00,event_stage_date_window
+7302732,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-14 20:40:00,event_stage_date_window
+7302731,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-14 20:00:00,event_stage_date_window
+7302733,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-14 18:20:00,event_stage_date_window
+7302734,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-14 18:20:00,event_stage_date_window
+7302735,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-14 15:00:00,event_stage_date_window
+7302736,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-14 15:00:00,event_stage_date_window
+7302662,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-13 21:55:00,event_stage_date_window
+7302663,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-13 20:40:00,event_stage_date_window
+7302664,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-13 18:45:00,event_stage_date_window
+7302665,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-13 17:35:00,event_stage_date_window
+7302667,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-13 15:20:00,event_stage_date_window
+7302666,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-13 15:15:00,event_stage_date_window
+7302668,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-13 12:00:00,event_stage_date_window
+7302669,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-13 12:00:00,event_stage_date_window
+7302613,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-12 20:25:00,event_stage_date_window
+7302612,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-12 19:45:00,event_stage_date_window
+7302614,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-12 18:10:00,event_stage_date_window
+7302615,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-12 17:40:00,event_stage_date_window
+7302617,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-12 15:00:00,event_stage_date_window
+7302616,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-12 14:30:00,event_stage_date_window
+7302611,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-12 12:00:00,event_stage_date_window
+7302618,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-12 12:00:00,event_stage_date_window
+7302566,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-11 21:45:00,event_stage_date_window
+7302564,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-11 19:30:00,event_stage_date_window
+7302567,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-11 18:00:00,event_stage_date_window
+7302565,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-11 17:10:00,event_stage_date_window
+7302561,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-11 15:10:00,event_stage_date_window
+7302568,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-11 15:00:00,event_stage_date_window
+7302562,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-11 12:00:00,event_stage_date_window
+7302563,iem_cologne_major_2026_stage_3,IEM Cologne Major 2026,2026-06-11 12:00:00,event_stage_date_window
+7302540,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-09 20:00:00,event_stage_date_window
+7302541,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-09 17:30:00,event_stage_date_window
+7302542,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-09 15:00:00,event_stage_date_window
+7302526,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-08 20:25:00,event_stage_date_window
+7302525,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-08 20:15:00,event_stage_date_window
+7302527,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-08 18:00:00,event_stage_date_window
+7302528,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-08 17:30:00,event_stage_date_window
+7302529,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-08 15:00:00,event_stage_date_window
+7302530,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-08 15:00:00,event_stage_date_window
+7302507,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-07 21:45:00,event_stage_date_window
+7302506,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-07 20:00:00,event_stage_date_window
+7302509,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-07 18:20:00,event_stage_date_window
+7302508,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-07 17:40:00,event_stage_date_window
+7302511,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-07 17:25:00,event_stage_date_window
+7302512,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-07 15:30:00,event_stage_date_window
+7302513,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-07 15:30:00,event_stage_date_window
+7302478,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 22:40:00,event_stage_date_window
+7302479,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 21:30:00,event_stage_date_window
+7302482,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 21:10:00,event_stage_date_window
+7302480,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 19:55:00,event_stage_date_window
+7302483,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 19:40:00,event_stage_date_window
+7302485,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 18:30:00,event_stage_date_window
+7302466,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 16:50:00,event_stage_date_window
+7302464,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 15:30:00,event_stage_date_window
+7302468,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 15:30:00,event_stage_date_window
+7302463,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 14:30:00,event_stage_date_window
+7302469,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 14:30:00,event_stage_date_window
+7302465,iem_cologne_major_2026_stage_2,IEM Cologne Major 2026,2026-06-06 13:30:00,event_stage_date_window
+7302425,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-05 20:00:00,event_stage_date_window
+7302426,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-05 17:30:00,event_stage_date_window
+7302427,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-05 15:00:00,event_stage_date_window
+7302398,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-04 20:00:00,event_stage_date_window
+7302399,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-04 20:00:00,event_stage_date_window
+7302400,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-04 18:00:00,event_stage_date_window
+7302401,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-04 17:30:00,event_stage_date_window
+7302403,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-04 15:00:00,event_stage_date_window
+7302372,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-03 20:00:00,event_stage_date_window
+7302373,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-03 20:00:00,event_stage_date_window
+7302375,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-03 17:50:00,event_stage_date_window
+7302374,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-03 17:40:00,event_stage_date_window
+7302377,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-03 16:30:00,event_stage_date_window
+7302378,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-03 15:30:00,event_stage_date_window
+7302379,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-03 15:30:00,event_stage_date_window
+7302345,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 22:25:00,event_stage_date_window
+7302344,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 21:50:00,event_stage_date_window
+7302350,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 21:10:00,event_stage_date_window
+7302346,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 20:45:00,event_stage_date_window
+7302347,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 19:45:00,event_stage_date_window
+7301547,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 17:25:00,event_stage_date_window
+7301548,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 17:00:00,event_stage_date_window
+7301550,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 16:05:00,event_stage_date_window
+7301543,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 15:50:00,event_stage_date_window
+7301549,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 15:00:00,event_stage_date_window
+7301545,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 13:30:00,event_stage_date_window
+7301546,iem_cologne_major_2026_stage_1,IEM Cologne Major 2026,2026-06-02 13:30:00,event_stage_date_window
+7301931,cs_asia_championships_2026_playoffs,CS Asia Championships 2026,2026-05-24 09:00:00,event_stage_date_window
+7301930,cs_asia_championships_2026_playoffs,CS Asia Championships 2026,2026-05-24 06:00:00,event_stage_date_window
+7301900,cs_asia_championships_2026_playoffs,CS Asia Championships 2026,2026-05-23 12:25:00,event_stage_date_window
+7301891,cs_asia_championships_2026_playoffs,CS Asia Championships 2026,2026-05-23 08:00:00,event_stage_date_window
+7301862,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-22 12:00:00,event_stage_date_window
+7301853,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-22 11:45:00,event_stage_date_window
+7301811,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-22 09:00:00,event_stage_date_window
+7301812,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-22 08:15:00,event_stage_date_window
+7301753,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-22 06:00:00,event_stage_date_window
+7301777,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-22 06:00:00,event_stage_date_window
+7301802,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-21 15:50:00,event_stage_date_window
+7301803,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-21 15:30:00,event_stage_date_window
+7301796,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-21 12:35:00,event_stage_date_window
+7301801,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-21 12:25:00,event_stage_date_window
+7301751,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-21 09:55:00,event_stage_date_window
+7301747,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-21 09:10:00,event_stage_date_window
+7301745,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-21 06:00:00,event_stage_date_window
+7301749,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-21 06:00:00,event_stage_date_window
+7301750,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 14:20:00,event_stage_date_window
+7301752,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 13:45:00,event_stage_date_window
+7301746,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 11:00:00,event_stage_date_window
+7301748,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 11:00:00,event_stage_date_window
+7301019,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 09:30:00,event_stage_date_window
+7301017,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 08:30:00,event_stage_date_window
+7301016,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 08:15:00,event_stage_date_window
+7301022,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 07:20:00,event_stage_date_window
+7301023,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 07:20:00,event_stage_date_window
+7301020,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 06:15:00,event_stage_date_window
+7301021,cs_asia_championships_2026_group_stage,CS Asia Championships 2026,2026-05-20 06:15:00,event_stage_date_window
+7301584,iem_atlanta_2026_playoffs,IEM Atlanta 2026,2026-05-17 21:25:00,event_stage_date_window
+7301585,iem_atlanta_2026_playoffs,IEM Atlanta 2026,2026-05-17 17:55:00,event_stage_date_window
+7301563,pgl_astana_2026_playoffs,PGL Astana 2026,2026-05-17 14:00:00,event_stage_date_window
+7301564,pgl_astana_2026_playoffs,PGL Astana 2026,2026-05-17 11:00:00,event_stage_date_window
+7301527,iem_atlanta_2026_playoffs,IEM Atlanta 2026,2026-05-17 00:05:00,event_stage_date_window
+7301532,iem_atlanta_2026_playoffs,IEM Atlanta 2026,2026-05-16 20:15:00,event_stage_date_window
+7301526,pgl_astana_2026_playoffs,PGL Astana 2026,2026-05-16 16:00:00,event_stage_date_window
+7301519,pgl_astana_2026_playoffs,PGL Astana 2026,2026-05-16 13:00:00,event_stage_date_window
+7301371,iem_atlanta_2026_playoffs,IEM Atlanta 2026,2026-05-16 00:30:00,event_stage_date_window
+7301329,pgl_astana_2026_playoffs,PGL Astana 2026,2026-05-15 18:40:00,event_stage_date_window
+7301330,pgl_astana_2026_playoffs,PGL Astana 2026,2026-05-15 14:25:00,event_stage_date_window
+7301331,pgl_astana_2026_playoffs,PGL Astana 2026,2026-05-15 11:00:00,event_stage_date_window
+7301332,pgl_astana_2026_playoffs,PGL Astana 2026,2026-05-15 08:00:00,event_stage_date_window
+7301286,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-14 02:30:00,event_stage_date_window
+7301338,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-14 02:00:00,event_stage_date_window
+7301284,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 23:30:00,event_stage_date_window
+7301287,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 21:00:00,event_stage_date_window
+7301315,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 21:00:00,event_stage_date_window
+7301282,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 18:30:00,event_stage_date_window
+7301285,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 18:30:00,event_stage_date_window
+7301277,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-13 13:00:00,event_stage_date_window
+7301278,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-13 10:30:00,event_stage_date_window
+7301279,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-13 08:00:00,event_stage_date_window
+7301249,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 04:15:00,event_stage_date_window
+7301250,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 03:00:00,event_stage_date_window
+7301239,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 01:05:00,event_stage_date_window
+7301240,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-13 00:09:00,event_stage_date_window
+7301234,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-12 21:00:00,event_stage_date_window
+7301238,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-12 21:00:00,event_stage_date_window
+7301233,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-12 18:30:00,event_stage_date_window
+7301237,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-12 18:30:00,event_stage_date_window
+7301210,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-12 14:30:00,event_stage_date_window
+7301211,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-12 14:30:00,event_stage_date_window
+7301212,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-12 11:00:00,event_stage_date_window
+7301213,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-12 10:50:00,event_stage_date_window
+7301214,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-12 08:00:00,event_stage_date_window
+7301215,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-12 08:00:00,event_stage_date_window
+7300792,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-12 03:25:00,event_stage_date_window
+7300791,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-12 02:00:00,event_stage_date_window
+7300793,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-12 00:10:00,event_stage_date_window
+7300794,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-11 23:30:00,event_stage_date_window
+7300796,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-11 21:40:00,event_stage_date_window
+7300798,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-11 21:00:00,event_stage_date_window
+7300795,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-11 18:30:00,event_stage_date_window
+7300797,iem_atlanta_2026_group_stage,IEM Atlanta 2026,2026-05-11 18:30:00,event_stage_date_window
+7301163,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-11 16:10:00,event_stage_date_window
+7301164,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-11 13:00:00,event_stage_date_window
+7301165,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-11 13:00:00,event_stage_date_window
+7301167,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-11 10:25:00,event_stage_date_window
+7301166,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-11 09:50:00,event_stage_date_window
+7301168,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-11 08:00:00,event_stage_date_window
+7301169,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-11 08:00:00,event_stage_date_window
+7301101,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-10 16:10:00,event_stage_date_window
+7301100,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-10 14:50:00,event_stage_date_window
+7301103,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-10 14:20:00,event_stage_date_window
+7301102,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-10 13:05:00,event_stage_date_window
+7301105,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-10 11:40:00,event_stage_date_window
+7301104,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-10 11:15:00,event_stage_date_window
+7301098,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-10 08:00:00,event_stage_date_window
+7301099,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-10 08:00:00,event_stage_date_window
+7300888,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-09 15:35:00,event_stage_date_window
+7300889,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-09 15:00:00,event_stage_date_window
+7300883,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-09 13:30:00,event_stage_date_window
+7300890,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-09 13:00:00,event_stage_date_window
+7300885,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-09 10:10:00,event_stage_date_window
+7300884,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-09 10:00:00,event_stage_date_window
+7300886,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-09 08:00:00,event_stage_date_window
+7300887,pgl_astana_2026_group_stage,PGL Astana 2026,2026-05-09 08:00:00,event_stage_date_window
+7300825,blast_rivals_spring_2026_playoffs,BLAST Rivals Spring 2026,2026-05-03 20:30:00,event_stage_date_window
+7300789,blast_rivals_spring_2026_playoffs,BLAST Rivals Spring 2026,2026-05-02 23:05:00,event_stage_date_window
+7300769,blast_rivals_spring_2026_playoffs,BLAST Rivals Spring 2026,2026-05-02 20:30:00,event_stage_date_window
+7300742,blast_rivals_spring_2026_playoffs,BLAST Rivals Spring 2026,2026-05-02 02:40:00,event_stage_date_window
+7300606,blast_rivals_spring_2026_playoffs,BLAST Rivals Spring 2026,2026-05-01 02:30:00,event_stage_date_window
+7300605,blast_rivals_spring_2026_group_stage,BLAST Rivals Spring 2026,2026-04-30 23:30:00,event_stage_date_window
+7300568,blast_rivals_spring_2026_group_stage,BLAST Rivals Spring 2026,2026-04-30 19:55:00,event_stage_date_window
+7299580,blast_rivals_spring_2026_group_stage,BLAST Rivals Spring 2026,2026-04-30 01:30:00,event_stage_date_window
+7299581,blast_rivals_spring_2026_group_stage,BLAST Rivals Spring 2026,2026-04-29 23:15:00,event_stage_date_window
+7299578,blast_rivals_spring_2026_group_stage,BLAST Rivals Spring 2026,2026-04-29 21:05:00,event_stage_date_window
+7299579,blast_rivals_spring_2026_group_stage,BLAST Rivals Spring 2026,2026-04-29 18:00:00,event_stage_date_window
+7299911,iem_rio_2026_playoffs,IEM Rio 2026,2026-04-19 20:00:00,event_stage_date_window
+7299912,iem_rio_2026_playoffs,IEM Rio 2026,2026-04-19 16:30:00,event_stage_date_window
+7299894,iem_rio_2026_playoffs,IEM Rio 2026,2026-04-18 21:15:00,event_stage_date_window
+7299888,iem_rio_2026_playoffs,IEM Rio 2026,2026-04-18 18:00:00,event_stage_date_window
+7299794,iem_rio_2026_playoffs,IEM Rio 2026,2026-04-17 21:15:00,event_stage_date_window
+7299795,iem_rio_2026_playoffs,IEM Rio 2026,2026-04-17 18:00:00,event_stage_date_window
+7299752,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-16 00:30:00,event_stage_date_window
+7299785,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-15 23:30:00,event_stage_date_window
+7299748,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-15 21:00:00,event_stage_date_window
+7299784,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-15 21:00:00,event_stage_date_window
+7299753,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-15 19:00:00,event_stage_date_window
+7299751,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-15 18:30:00,event_stage_date_window
+7299749,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-15 16:00:00,event_stage_date_window
+7299750,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-15 16:00:00,event_stage_date_window
+7299736,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-15 00:35:00,event_stage_date_window
+7299735,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-14 23:30:00,event_stage_date_window
+7299733,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-14 21:25:00,event_stage_date_window
+7299734,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-14 21:25:00,event_stage_date_window
+7299712,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-14 19:45:00,event_stage_date_window
+7299711,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-14 19:10:00,event_stage_date_window
+7299709,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-14 16:00:00,event_stage_date_window
+7299710,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-14 16:00:00,event_stage_date_window
+7299090,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-14 00:30:00,event_stage_date_window
+7299092,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-13 23:45:00,event_stage_date_window
+7299089,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-13 21:30:00,event_stage_date_window
+7299091,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-13 21:00:00,event_stage_date_window
+7299087,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-13 19:15:00,event_stage_date_window
+7299086,iem_rio_2026_group_stage,IEM Rio 2026,2026-04-13 16:00:00,event_stage_date_window
+7299632,pgl_bucharest_2026_playoffs,PGL Bucharest 2026,2026-04-11 17:00:00,event_stage_date_window
+7299631,pgl_bucharest_2026_playoffs,PGL Bucharest 2026,2026-04-11 15:00:00,event_stage_date_window
+7299594,pgl_bucharest_2026_playoffs,PGL Bucharest 2026,2026-04-10 19:50:00,event_stage_date_window
+7299577,pgl_bucharest_2026_playoffs,PGL Bucharest 2026,2026-04-10 17:00:00,event_stage_date_window
+7299415,pgl_bucharest_2026_playoffs,PGL Bucharest 2026,2026-04-09 19:15:00,event_stage_date_window
+7299568,pgl_bucharest_2026_playoffs,PGL Bucharest 2026,2026-04-09 16:00:00,event_stage_date_window
+7299417,pgl_bucharest_2026_playoffs,PGL Bucharest 2026,2026-04-09 13:30:00,event_stage_date_window
+7299418,pgl_bucharest_2026_playoffs,PGL Bucharest 2026,2026-04-09 10:00:00,event_stage_date_window
+7299344,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-08 15:30:00,event_stage_date_window
+7299345,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-08 13:20:00,event_stage_date_window
+7299346,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-08 10:00:00,event_stage_date_window
+7299318,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-07 14:20:00,event_stage_date_window
+7299319,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-07 14:00:00,event_stage_date_window
+7299321,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-07 12:05:00,event_stage_date_window
+7299320,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-07 12:00:00,event_stage_date_window
+7299322,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-07 10:00:00,event_stage_date_window
+7299323,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-07 10:00:00,event_stage_date_window
+7299257,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-06 18:05:00,event_stage_date_window
+7299256,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-06 17:50:00,event_stage_date_window
+7299259,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-06 16:00:00,event_stage_date_window
+7299258,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-06 15:40:00,event_stage_date_window
+7299260,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-06 13:15:00,event_stage_date_window
+7299261,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-06 13:15:00,event_stage_date_window
+7299262,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-06 10:00:00,event_stage_date_window
+7299263,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-06 10:00:00,event_stage_date_window
+7299192,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-05 17:25:00,event_stage_date_window
+7299195,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-05 17:05:00,event_stage_date_window
+7299194,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-05 14:45:00,event_stage_date_window
+7299197,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-05 13:40:00,event_stage_date_window
+7299196,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-05 11:40:00,event_stage_date_window
+7299198,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-05 10:00:00,event_stage_date_window
+7299199,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-05 10:00:00,event_stage_date_window
+7298924,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-04 17:00:00,event_stage_date_window
+7298926,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-04 14:55:00,event_stage_date_window
+7298925,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-04 14:50:00,event_stage_date_window
+7298927,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-04 13:00:00,event_stage_date_window
+7298928,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-04 13:00:00,event_stage_date_window
+7298929,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-04 10:00:00,event_stage_date_window
+7298930,pgl_bucharest_2026_group_stage,PGL Bucharest 2026,2026-04-04 10:00:00,event_stage_date_window
+7255854,blast_open_spring_2026_playoffs,BLAST Open Spring 2026,2026-03-29 13:30:00,event_stage_date_window
+7230540,blast_open_spring_2026_playoffs,BLAST Open Spring 2026,2026-03-28 19:40:00,event_stage_date_window
+7227693,blast_open_spring_2026_playoffs,BLAST Open Spring 2026,2026-03-28 17:00:00,event_stage_date_window
+7148751,blast_open_spring_2026_playoffs,BLAST Open Spring 2026,2026-03-27 19:35:00,event_stage_date_window
+7148752,blast_open_spring_2026_playoffs,BLAST Open Spring 2026,2026-03-27 17:00:00,event_stage_date_window
+7124116,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-23 23:45:00,event_stage_date_window
+7101083,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-23 20:50:00,event_stage_date_window
+7119182,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-23 16:30:00,event_stage_date_window
+7076650,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-23 14:00:00,event_stage_date_window
+7098612,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-22 23:20:00,event_stage_date_window
+7101081,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-22 20:40:00,event_stage_date_window
+7076648,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-22 17:25:00,event_stage_date_window
+7073663,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-22 14:00:00,event_stage_date_window
+7048403,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-22 00:10:00,event_stage_date_window
+7042617,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-21 21:35:00,event_stage_date_window
+7048401,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-21 17:45:00,event_stage_date_window
+7042616,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-21 14:00:00,event_stage_date_window
+7024961,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-20 23:30:00,event_stage_date_window
+7016954,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-20 20:15:00,event_stage_date_window
+7024959,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-20 16:30:00,event_stage_date_window
+7016953,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-20 14:00:00,event_stage_date_window
+6495923,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-19 22:35:00,event_stage_date_window
+6495924,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-19 19:50:00,event_stage_date_window
+6495925,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-19 17:00:00,event_stage_date_window
+6495926,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-19 13:00:00,event_stage_date_window
+6495927,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-19 00:50:00,event_stage_date_window
+6495928,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-18 20:30:00,event_stage_date_window
+6495929,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-18 15:50:00,event_stage_date_window
+6495930,blast_open_spring_2026_group_stage,BLAST Open Spring 2026,2026-03-18 13:00:00,event_stage_date_window
+6928141,esl_pro_league_season_23_playoffs,ESL Pro League Season 23,2026-03-15 19:15:00,event_stage_date_window
+6928140,esl_pro_league_season_23_playoffs,ESL Pro League Season 23,2026-03-15 15:30:00,event_stage_date_window
+6909892,esl_pro_league_season_23_playoffs,ESL Pro League Season 23,2026-03-14 21:30:00,event_stage_date_window
+6908080,esl_pro_league_season_23_playoffs,ESL Pro League Season 23,2026-03-14 17:45:00,event_stage_date_window
+6846773,esl_pro_league_season_23_playoffs,ESL Pro League Season 23,2026-03-13 23:30:00,event_stage_date_window
+6846774,esl_pro_league_season_23_playoffs,ESL Pro League Season 23,2026-03-13 19:00:00,event_stage_date_window
+6846775,esl_pro_league_season_23_playoffs,ESL Pro League Season 23,2026-03-13 15:15:00,event_stage_date_window
+6846776,esl_pro_league_season_23_playoffs,ESL Pro League Season 23,2026-03-13 12:00:00,event_stage_date_window
+6820855,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-10 22:00:00,event_stage_date_window
+6820856,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-10 18:45:00,event_stage_date_window
+6820857,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-10 15:30:00,event_stage_date_window
+6796582,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-09 22:30:00,event_stage_date_window
+6796580,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-09 20:30:00,event_stage_date_window
+6796581,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-09 18:45:00,event_stage_date_window
+6796583,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-09 18:00:00,event_stage_date_window
+6796584,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-09 15:30:00,event_stage_date_window
+6796585,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-09 15:30:00,event_stage_date_window
+6771004,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-08 21:30:00,event_stage_date_window
+6771005,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-08 21:00:00,event_stage_date_window
+6771006,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-08 19:40:00,event_stage_date_window
+6771007,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-08 18:30:00,event_stage_date_window
+6771008,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-08 17:00:00,event_stage_date_window
+6771009,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-08 16:00:00,event_stage_date_window
+6771010,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-08 13:30:00,event_stage_date_window
+6771011,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-08 13:30:00,event_stage_date_window
+6748632,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 22:25:00,event_stage_date_window
+6748805,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 22:05:00,event_stage_date_window
+6748634,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 19:20:00,event_stage_date_window
+6748633,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 19:15:00,event_stage_date_window
+6748635,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 17:10:00,event_stage_date_window
+6748636,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 16:00:00,event_stage_date_window
+6748637,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 13:30:00,event_stage_date_window
+6748638,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 13:30:00,event_stage_date_window
+6723212,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-07 00:00:00,event_stage_date_window
+6723211,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-06 21:10:00,event_stage_date_window
+6723213,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-06 21:10:00,event_stage_date_window
+6723214,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-06 19:00:00,event_stage_date_window
+6723215,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-06 16:30:00,event_stage_date_window
+6723216,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-06 16:00:00,event_stage_date_window
+6723217,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-06 13:30:00,event_stage_date_window
+6723218,esl_pro_league_season_23_stage_2,ESL Pro League Season 23,2026-03-06 13:30:00,event_stage_date_window
+6699406,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-05 21:00:00,event_stage_date_window
+6699407,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-05 18:00:00,event_stage_date_window
+6699408,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-05 15:30:00,event_stage_date_window
+6681033,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-04 22:00:00,event_stage_date_window
+6681034,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-04 20:30:00,event_stage_date_window
+6681035,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-04 19:50:00,event_stage_date_window
+6681036,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-04 18:00:00,event_stage_date_window
+6681037,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-04 15:30:00,event_stage_date_window
+6681038,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-04 15:30:00,event_stage_date_window
+6662744,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-03 23:45:00,event_stage_date_window
+6662745,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-03 21:05:00,event_stage_date_window
+6662747,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-03 18:35:00,event_stage_date_window
+6662748,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-03 16:40:00,event_stage_date_window
+6662749,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-03 16:00:00,event_stage_date_window
+6662750,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-03 13:30:00,event_stage_date_window
+6662751,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-03 13:30:00,event_stage_date_window
+6650154,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-02 22:55:00,event_stage_date_window
+6650153,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-02 21:50:00,event_stage_date_window
+6650155,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-02 19:30:00,event_stage_date_window
+6650156,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-02 18:30:00,event_stage_date_window
+6650157,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-02 16:45:00,event_stage_date_window
+6650158,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-02 16:15:00,event_stage_date_window
+6650159,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-02 13:30:00,event_stage_date_window
+6650160,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-02 13:30:00,event_stage_date_window
+6583939,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-01 22:45:00,event_stage_date_window
+6583938,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-01 22:00:00,event_stage_date_window
+6583941,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-01 18:50:00,event_stage_date_window
+6583937,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-01 18:45:00,event_stage_date_window
+6583942,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-01 16:15:00,event_stage_date_window
+6583940,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-01 16:00:00,event_stage_date_window
+6583936,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-01 13:30:00,event_stage_date_window
+6583943,esl_pro_league_season_23_stage_1,ESL Pro League Season 23,2026-03-01 13:30:00,event_stage_date_window
+6501758,pgl_cluj_napoca_2026_playoffs,PGL Cluj-Napoca 2026,2026-02-22 19:00:00,event_stage_date_window
+6501759,pgl_cluj_napoca_2026_playoffs,PGL Cluj-Napoca 2026,2026-02-22 15:00:00,event_stage_date_window
+6480560,pgl_cluj_napoca_2026_playoffs,PGL Cluj-Napoca 2026,2026-02-21 21:00:00,event_stage_date_window
+6474130,pgl_cluj_napoca_2026_playoffs,PGL Cluj-Napoca 2026,2026-02-21 18:00:00,event_stage_date_window
+6423316,pgl_cluj_napoca_2026_playoffs,PGL Cluj-Napoca 2026,2026-02-20 21:50:00,event_stage_date_window
+6423317,pgl_cluj_napoca_2026_playoffs,PGL Cluj-Napoca 2026,2026-02-20 18:55:00,event_stage_date_window
+6423318,pgl_cluj_napoca_2026_playoffs,PGL Cluj-Napoca 2026,2026-02-20 15:10:00,event_stage_date_window
+6423319,pgl_cluj_napoca_2026_playoffs,PGL Cluj-Napoca 2026,2026-02-20 11:00:00,event_stage_date_window
+6401000,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-18 19:05:00,event_stage_date_window
+6401001,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-18 15:20:00,event_stage_date_window
+6401002,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-18 13:00:00,event_stage_date_window
+6379240,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-17 18:25:00,event_stage_date_window
+6379239,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-17 17:25:00,event_stage_date_window
+6379242,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-17 15:35:00,event_stage_date_window
+6379241,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-17 15:05:00,event_stage_date_window
+6379243,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-17 13:00:00,event_stage_date_window
+6379244,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-17 13:00:00,event_stage_date_window
+6363775,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-16 20:10:00,event_stage_date_window
+6363774,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-16 19:10:00,event_stage_date_window
+6363777,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-16 18:10:00,event_stage_date_window
+6363776,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-16 16:15:00,event_stage_date_window
+6363778,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-16 14:45:00,event_stage_date_window
+6363779,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-16 14:05:00,event_stage_date_window
+6363780,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-16 11:00:00,event_stage_date_window
+6363781,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-16 11:00:00,event_stage_date_window
+6349670,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-15 20:40:00,event_stage_date_window
+6349669,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-15 19:30:00,event_stage_date_window
+6349672,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-15 17:00:00,event_stage_date_window
+6349671,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-15 16:30:00,event_stage_date_window
+6349674,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-15 13:35:00,event_stage_date_window
+6349673,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-15 13:25:00,event_stage_date_window
+6349582,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-15 11:15:00,event_stage_date_window
+6349583,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-15 11:00:00,event_stage_date_window
+6242503,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-14 21:30:00,event_stage_date_window
+6242502,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-14 19:55:00,event_stage_date_window
+6242505,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-14 17:40:00,event_stage_date_window
+6242504,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-14 17:35:00,event_stage_date_window
+6242506,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-14 14:50:00,event_stage_date_window
+6242507,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-14 14:00:00,event_stage_date_window
+6242508,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-14 11:30:00,event_stage_date_window
+6242509,pgl_cluj_napoca_2026_group_stage,PGL Cluj-Napoca 2026,2026-02-14 11:30:00,event_stage_date_window
+6258175,iem_krakow_2026_playoffs,IEM Krakow 2026,2026-02-08 19:00:00,event_stage_date_window
+6258176,iem_krakow_2026_playoffs,IEM Krakow 2026,2026-02-08 15:30:00,event_stage_date_window
+6248502,iem_krakow_2026_playoffs,IEM Krakow 2026,2026-02-07 22:10:00,event_stage_date_window
+6246926,iem_krakow_2026_playoffs,IEM Krakow 2026,2026-02-07 17:45:00,event_stage_date_window
+6218295,iem_krakow_2026_playoffs,IEM Krakow 2026,2026-02-06 21:00:00,event_stage_date_window
+6218296,iem_krakow_2026_playoffs,IEM Krakow 2026,2026-02-06 17:45:00,event_stage_date_window
+6215558,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-03 22:10:00,event_stage_date_window
+6204833,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-03 21:40:00,event_stage_date_window
+6196157,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-03 18:30:00,event_stage_date_window
+6207684,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-03 18:30:00,event_stage_date_window
+6206315,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-03 16:00:00,event_stage_date_window
+6206465,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-03 16:00:00,event_stage_date_window
+6196374,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-02 21:30:00,event_stage_date_window
+6196158,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-02 21:20:00,event_stage_date_window
+6186573,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-02 18:30:00,event_stage_date_window
+6193806,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-02 18:30:00,event_stage_date_window
+6186574,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-02 16:00:00,event_stage_date_window
+6193807,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-02 16:00:00,event_stage_date_window
+6185837,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-01 22:30:00,event_stage_date_window
+6185835,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-01 21:45:00,event_stage_date_window
+6185230,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-01 19:15:00,event_stage_date_window
+6185231,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-01 18:30:00,event_stage_date_window
+6176200,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-01 16:00:00,event_stage_date_window
+6176380,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-02-01 16:00:00,event_stage_date_window
+6176382,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-01-31 22:15:00,event_stage_date_window
+6176201,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-01-31 21:00:00,event_stage_date_window
+6176383,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-01-31 19:45:00,event_stage_date_window
+6176385,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-01-31 18:30:00,event_stage_date_window
+6176202,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-01-31 16:00:00,event_stage_date_window
+6176203,iem_krakow_2026_group_stage,IEM Krakow 2026,2026-01-31 16:00:00,event_stage_date_window
+6164918,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-30 19:10:00,event_stage_date_window
+6166073,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-30 18:30:00,event_stage_date_window
+6153847,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-30 16:00:00,event_stage_date_window
+6155132,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-30 16:00:00,event_stage_date_window
+6156559,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-29 21:25:00,event_stage_date_window
+6157398,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-29 21:00:00,event_stage_date_window
+6156556,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-29 18:45:00,event_stage_date_window
+6157399,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-29 18:30:00,event_stage_date_window
+6153846,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-29 16:00:00,event_stage_date_window
+6155134,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-29 16:00:00,event_stage_date_window
+6029744,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-28 22:20:00,event_stage_date_window
+6029637,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-28 20:30:00,event_stage_date_window
+6029742,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-28 18:55:00,event_stage_date_window
+6029743,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-28 18:00:00,event_stage_date_window
+6029740,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-28 16:05:00,event_stage_date_window
+6029741,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-28 15:30:00,event_stage_date_window
+6029638,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-28 13:00:00,event_stage_date_window
+6029639,iem_krakow_2026_stage_1,IEM Krakow 2026,2026-01-28 13:00:00,event_stage_date_window
+6121896,blast_bounty_winter_2026_finals,BLAST Bounty Winter 2026,2026-01-25 18:00:00,event_stage_date_window
+6113972,blast_bounty_winter_2026_finals,BLAST Bounty Winter 2026,2026-01-24 21:30:00,event_stage_date_window
+6102910,blast_bounty_winter_2026_finals,BLAST Bounty Winter 2026,2026-01-24 18:00:00,event_stage_date_window
+6089300,blast_bounty_winter_2026_finals,BLAST Bounty Winter 2026,2026-01-23 20:50:00,event_stage_date_window
+6089301,blast_bounty_winter_2026_finals,BLAST Bounty Winter 2026,2026-01-23 18:00:00,event_stage_date_window
+6089302,blast_bounty_winter_2026_finals,BLAST Bounty Winter 2026,2026-01-22 21:00:00,event_stage_date_window
+6089303,blast_bounty_winter_2026_finals,BLAST Bounty Winter 2026,2026-01-22 18:00:00,event_stage_date_window
+5796473,starladder_budapest_major_2025_playoffs,StarLadder Budapest Major 2025,2025-12-14 20:00:00,event_stage_date_window
+5790721,starladder_budapest_major_2025_playoffs,StarLadder Budapest Major 2025,2025-12-13 23:00:00,event_stage_date_window
+5783570,starladder_budapest_major_2025_playoffs,StarLadder Budapest Major 2025,2025-12-13 19:00:00,event_stage_date_window
+5763119,starladder_budapest_major_2025_playoffs,StarLadder Budapest Major 2025,2025-12-12 22:00:00,event_stage_date_window
+5763118,starladder_budapest_major_2025_playoffs,StarLadder Budapest Major 2025,2025-12-12 19:00:00,event_stage_date_window
+5763120,starladder_budapest_major_2025_playoffs,StarLadder Budapest Major 2025,2025-12-11 22:05:00,event_stage_date_window
+5763121,starladder_budapest_major_2025_playoffs,StarLadder Budapest Major 2025,2025-12-11 19:00:00,event_stage_date_window
+5757368,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-07 22:00:00,event_stage_date_window
+5757369,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-07 19:30:00,event_stage_date_window
+5757370,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-07 17:00:00,event_stage_date_window
+5751129,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-06 23:05:00,event_stage_date_window
+5751128,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-06 22:15:00,event_stage_date_window
+5751130,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-06 19:55:00,event_stage_date_window
+5751131,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-06 19:35:00,event_stage_date_window
+5751087,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-06 17:00:00,event_stage_date_window
+5751088,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-06 17:00:00,event_stage_date_window
+5744436,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-05 22:50:00,event_stage_date_window
+5744435,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-05 21:05:00,event_stage_date_window
+5744438,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-05 19:15:00,event_stage_date_window
+5744437,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-05 18:55:00,event_stage_date_window
+5743098,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-05 00:00:00,event_stage_date_window
+5743099,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-05 00:00:00,event_stage_date_window
+5743100,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 22:45:00,event_stage_date_window
+5743101,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 22:45:00,event_stage_date_window
+5743102,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 21:50:00,event_stage_date_window
+5743103,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 21:50:00,event_stage_date_window
+5743104,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 21:00:00,event_stage_date_window
+5743105,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 20:40:00,event_stage_date_window
+5731270,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 19:00:00,event_stage_date_window
+5731269,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 18:45:00,event_stage_date_window
+5731271,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 17:50:00,event_stage_date_window
+5731273,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 16:30:00,event_stage_date_window
+5731274,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 16:30:00,event_stage_date_window
+5731275,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 15:00:00,event_stage_date_window
+5731276,starladder_budapest_major_2025_stage_3,StarLadder Budapest Major 2025,2025-12-04 15:00:00,event_stage_date_window
+5725244,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-02 22:20:00,event_stage_date_window
+5725245,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-02 20:10:00,event_stage_date_window
+5725246,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-02 17:00:00,event_stage_date_window
+5718843,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-01 23:30:00,event_stage_date_window
+5718842,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-01 22:45:00,event_stage_date_window
+5718845,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-01 20:15:00,event_stage_date_window
+5718844,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-01 19:20:00,event_stage_date_window
+5718847,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-01 17:15:00,event_stage_date_window
+5718846,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-12-01 17:00:00,event_stage_date_window
+5713293,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-30 22:00:00,event_stage_date_window
+5713294,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-30 21:30:00,event_stage_date_window
+5713292,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-30 19:15:00,event_stage_date_window
+5713295,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-30 19:15:00,event_stage_date_window
+5713296,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-30 18:00:00,event_stage_date_window
+5713297,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-30 18:00:00,event_stage_date_window
+5713298,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-30 17:00:00,event_stage_date_window
+5713299,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-30 17:00:00,event_stage_date_window
+5711839,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 23:30:00,event_stage_date_window
+5711840,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 23:25:00,event_stage_date_window
+5711841,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 22:20:00,event_stage_date_window
+5711842,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 22:15:00,event_stage_date_window
+5711843,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 21:10:00,event_stage_date_window
+5711844,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 21:05:00,event_stage_date_window
+5711845,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 20:05:00,event_stage_date_window
+5711846,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 20:00:00,event_stage_date_window
+5699555,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 18:15:00,event_stage_date_window
+5699556,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 18:05:00,event_stage_date_window
+5699557,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 17:20:00,event_stage_date_window
+5699558,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 17:05:00,event_stage_date_window
+5699559,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 16:10:00,event_stage_date_window
+5699560,starladder_budapest_major_2025_stage_2,StarLadder Budapest Major 2025,2025-11-29 16:10:00,event_stage_date_window
+5692350,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-27 22:15:00,event_stage_date_window
+5692351,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-27 20:00:00,event_stage_date_window
+5692352,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-27 17:00:00,event_stage_date_window
+5685029,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-26 22:30:00,event_stage_date_window
+5685030,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-26 22:30:00,event_stage_date_window
+5684982,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-26 19:15:00,event_stage_date_window
+5684981,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-26 19:00:00,event_stage_date_window
+5684936,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-26 17:00:00,event_stage_date_window
+5684983,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-26 17:00:00,event_stage_date_window
+5678915,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 21:30:00,event_stage_date_window
+5678916,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 21:05:00,event_stage_date_window
+5678918,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 19:20:00,event_stage_date_window
+5678917,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 19:05:00,event_stage_date_window
+5678919,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 18:10:00,event_stage_date_window
+5678920,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 18:10:00,event_stage_date_window
+5678921,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 17:00:00,event_stage_date_window
+5678922,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 17:00:00,event_stage_date_window
+5677079,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 02:30:00,event_stage_date_window
+5677080,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 01:25:00,event_stage_date_window
+5677078,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 01:15:00,event_stage_date_window
+5677082,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-25 00:05:00,event_stage_date_window
+5677083,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 23:35:00,event_stage_date_window
+5677081,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 23:05:00,event_stage_date_window
+5677085,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 22:15:00,event_stage_date_window
+5677084,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 22:00:00,event_stage_date_window
+5462200,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 18:25:00,event_stage_date_window
+5462199,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 18:20:00,event_stage_date_window
+5462195,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 17:20:00,event_stage_date_window
+5462196,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 17:15:00,event_stage_date_window
+5462198,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 16:15:00,event_stage_date_window
+5462201,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 16:15:00,event_stage_date_window
+5462194,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 15:00:00,event_stage_date_window
+5462197,starladder_budapest_major_2025_stage_1,StarLadder Budapest Major 2025,2025-11-24 15:00:00,event_stage_date_window
+5594624,blast_rivals_fall_2025_playoffs,BLAST Rivals Fall 2025,2025-11-16 11:00:00,event_stage_date_window
+5585218,blast_rivals_fall_2025_playoffs,BLAST Rivals Fall 2025,2025-11-15 13:15:00,event_stage_date_window
+5583021,blast_rivals_fall_2025_playoffs,BLAST Rivals Fall 2025,2025-11-15 10:30:00,event_stage_date_window
+5574452,blast_rivals_fall_2025_playoffs,BLAST Rivals Fall 2025,2025-11-14 13:30:00,event_stage_date_window
+5572641,blast_rivals_fall_2025_playoffs,BLAST Rivals Fall 2025,2025-11-14 11:00:00,event_stage_date_window
+5563915,blast_rivals_fall_2025_group_stage,BLAST Rivals Fall 2025,2025-11-13 13:05:00,event_stage_date_window
+5563916,blast_rivals_fall_2025_group_stage,BLAST Rivals Fall 2025,2025-11-13 09:30:00,event_stage_date_window
+5560860,blast_rivals_fall_2025_group_stage,BLAST Rivals Fall 2025,2025-11-13 07:10:00,event_stage_date_window
+5560861,blast_rivals_fall_2025_group_stage,BLAST Rivals Fall 2025,2025-11-13 05:00:00,event_stage_date_window
+5297025,blast_rivals_fall_2025_group_stage,BLAST Rivals Fall 2025,2025-11-12 14:45:00,event_stage_date_window
+5297026,blast_rivals_fall_2025_group_stage,BLAST Rivals Fall 2025,2025-11-12 11:30:00,event_stage_date_window
+5297027,blast_rivals_fall_2025_group_stage,BLAST Rivals Fall 2025,2025-11-12 08:45:00,event_stage_date_window
+5297028,blast_rivals_fall_2025_group_stage,BLAST Rivals Fall 2025,2025-11-12 05:00:00,event_stage_date_window
+5513454,iem_chengdu_2025_playoffs,IEM Chengdu 2025,2025-11-09 11:00:00,event_stage_date_window
+5513453,iem_chengdu_2025_playoffs,IEM Chengdu 2025,2025-11-09 07:00:00,event_stage_date_window
+5498371,iem_chengdu_2025_playoffs,IEM Chengdu 2025,2025-11-08 13:45:00,event_stage_date_window
+5496051,iem_chengdu_2025_playoffs,IEM Chengdu 2025,2025-11-08 09:30:00,event_stage_date_window
+5457835,iem_chengdu_2025_playoffs,IEM Chengdu 2025,2025-11-07 13:10:00,event_stage_date_window
+5457836,iem_chengdu_2025_playoffs,IEM Chengdu 2025,2025-11-07 09:30:00,event_stage_date_window
+5454241,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-05 14:20:00,event_stage_date_window
+5442307,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-05 14:10:00,event_stage_date_window
+5452092,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-05 11:45:00,event_stage_date_window
+5440006,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-05 11:00:00,event_stage_date_window
+5442305,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-05 08:40:00,event_stage_date_window
+5442306,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-05 07:30:00,event_stage_date_window
+5439104,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-05 05:00:00,event_stage_date_window
+5440005,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-05 05:00:00,event_stage_date_window
+5427389,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-04 14:00:00,event_stage_date_window
+5427388,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-04 13:30:00,event_stage_date_window
+5428254,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-04 12:00:00,event_stage_date_window
+5428253,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-04 10:30:00,event_stage_date_window
+5424396,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-04 08:30:00,event_stage_date_window
+5424395,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-04 07:30:00,event_stage_date_window
+5423465,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-04 05:00:00,event_stage_date_window
+5423466,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-04 05:00:00,event_stage_date_window
+5167057,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-03 13:00:00,event_stage_date_window
+5166826,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-03 12:45:00,event_stage_date_window
+5167053,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-03 10:55:00,event_stage_date_window
+5166827,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-03 10:00:00,event_stage_date_window
+5167054,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-03 07:30:00,event_stage_date_window
+5167055,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-03 07:30:00,event_stage_date_window
+5166828,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-03 05:00:00,event_stage_date_window
+5167056,iem_chengdu_2025_group_stage,IEM Chengdu 2025,2025-11-03 05:00:00,event_stage_date_window
+5382945,pgl_masters_bucharest_2025_playoffs,PGL Masters Bucharest 2025,2025-11-01 15:25:00,event_stage_date_window
+5382946,pgl_masters_bucharest_2025_playoffs,PGL Masters Bucharest 2025,2025-11-01 12:00:00,event_stage_date_window
+5379732,pgl_masters_bucharest_2025_playoffs,PGL Masters Bucharest 2025,2025-10-31 20:00:00,event_stage_date_window
+5361524,pgl_masters_bucharest_2025_playoffs,PGL Masters Bucharest 2025,2025-10-31 14:00:00,event_stage_date_window
+5361525,pgl_masters_bucharest_2025_playoffs,PGL Masters Bucharest 2025,2025-10-31 14:00:00,event_stage_date_window
+5361526,pgl_masters_bucharest_2025_playoffs,PGL Masters Bucharest 2025,2025-10-31 11:00:00,event_stage_date_window
+5361527,pgl_masters_bucharest_2025_playoffs,PGL Masters Bucharest 2025,2025-10-31 11:00:00,event_stage_date_window
+5341924,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-30 15:20:00,event_stage_date_window
+5341925,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-30 13:05:00,event_stage_date_window
+5341926,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-30 11:00:00,event_stage_date_window
+5321154,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-29 17:00:00,event_stage_date_window
+5321153,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-29 16:20:00,event_stage_date_window
+5321156,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-29 14:35:00,event_stage_date_window
+5321155,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-29 13:05:00,event_stage_date_window
+5321157,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-29 11:00:00,event_stage_date_window
+5321158,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-29 11:00:00,event_stage_date_window
+5295966,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-28 21:30:00,event_stage_date_window
+5295968,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-28 18:10:00,event_stage_date_window
+5295965,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-28 18:00:00,event_stage_date_window
+5295967,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-28 16:00:00,event_stage_date_window
+5295969,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-28 15:05:00,event_stage_date_window
+5295970,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-28 13:35:00,event_stage_date_window
+5295971,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-28 11:00:00,event_stage_date_window
+5295972,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-28 11:00:00,event_stage_date_window
+5267224,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-27 20:05:00,event_stage_date_window
+5267223,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-27 18:45:00,event_stage_date_window
+5267225,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-27 17:00:00,event_stage_date_window
+5267226,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-27 17:00:00,event_stage_date_window
+5267064,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-27 14:15:00,event_stage_date_window
+5267063,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-27 14:00:00,event_stage_date_window
+5080985,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-26 19:20:00,event_stage_date_window
+5080984,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-26 19:05:00,event_stage_date_window
+5080986,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-26 15:55:00,event_stage_date_window
+5080989,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-26 14:15:00,event_stage_date_window
+5080988,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-26 14:00:00,event_stage_date_window
+5080990,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-26 11:00:00,event_stage_date_window
+5080991,pgl_masters_bucharest_2025_group_stage,PGL Masters Bucharest 2025,2025-10-26 11:00:00,event_stage_date_window
+5047220,thunderpick_world_championship_2025_playoffs,Thunderpick World Championship 2025,2025-10-19 18:55:00,event_stage_date_window
+5047221,thunderpick_world_championship_2025_playoffs,Thunderpick World Championship 2025,2025-10-19 14:30:00,event_stage_date_window
+5039905,cs2_asia_championships_2025_playoffs,CS2 Asia Championships 2025,2025-10-19 10:00:00,event_stage_date_window
+5039904,cs2_asia_championships_2025_playoffs,CS2 Asia Championships 2025,2025-10-19 06:00:00,event_stage_date_window
+5025358,thunderpick_world_championship_2025_playoffs,Thunderpick World Championship 2025,2025-10-18 20:30:00,event_stage_date_window
+5025359,thunderpick_world_championship_2025_playoffs,Thunderpick World Championship 2025,2025-10-18 17:00:00,event_stage_date_window
+5019360,cs2_asia_championships_2025_playoffs,CS2 Asia Championships 2025,2025-10-18 12:00:00,event_stage_date_window
+5014614,cs2_asia_championships_2025_playoffs,CS2 Asia Championships 2025,2025-10-18 08:00:00,event_stage_date_window
+4998157,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-17 16:00:00,event_stage_date_window
+4996780,cs2_asia_championships_2025_playoffs,CS2 Asia Championships 2025,2025-10-17 12:00:00,event_stage_date_window
+4996781,cs2_asia_championships_2025_playoffs,CS2 Asia Championships 2025,2025-10-17 08:00:00,event_stage_date_window
+4978660,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-16 22:30:00,event_stage_date_window
+4978661,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-16 18:45:00,event_stage_date_window
+4971452,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-16 14:30:00,event_stage_date_window
+4971480,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-16 12:45:00,event_stage_date_window
+4988843,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-16 12:45:00,event_stage_date_window
+4971453,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-16 11:30:00,event_stage_date_window
+4949146,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-16 09:00:00,event_stage_date_window
+4968727,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-16 09:00:00,event_stage_date_window
+4966775,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-16 06:00:00,event_stage_date_window
+4968725,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-16 06:00:00,event_stage_date_window
+4835373,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-15 21:10:00,event_stage_date_window
+4835374,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-15 17:30:00,event_stage_date_window
+4835375,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-15 14:30:00,event_stage_date_window
+4949144,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-15 13:50:00,event_stage_date_window
+4948828,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-15 12:00:00,event_stage_date_window
+4835376,thunderpick_world_championship_2025_group_stage,Thunderpick World Championship 2025,2025-10-15 11:30:00,event_stage_date_window
+4941821,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-15 10:40:00,event_stage_date_window
+4943312,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-15 09:40:00,event_stage_date_window
+4941820,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-15 06:00:00,event_stage_date_window
+4943310,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-15 06:00:00,event_stage_date_window
+4940521,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 16:05:00,event_stage_date_window
+4939281,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 15:10:00,event_stage_date_window
+4939280,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 12:30:00,event_stage_date_window
+4940519,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 12:05:00,event_stage_date_window
+4602083,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 10:55:00,event_stage_date_window
+4602082,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 10:45:00,event_stage_date_window
+4602084,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 08:00:00,event_stage_date_window
+4602085,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 08:00:00,event_stage_date_window
+4602086,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 07:00:00,event_stage_date_window
+4602087,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 07:00:00,event_stage_date_window
+4602088,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 06:00:00,event_stage_date_window
+4602089,cs2_asia_championships_2025_group_stage,CS2 Asia Championships 2025,2025-10-14 06:00:00,event_stage_date_window
+4882088,esl_pro_league_season_22_playoffs,ESL Pro League Season 22,2025-10-12 18:00:00,event_stage_date_window
+4882087,esl_pro_league_season_22_playoffs,ESL Pro League Season 22,2025-10-12 14:30:00,event_stage_date_window
+4860065,esl_pro_league_season_22_playoffs,ESL Pro League Season 22,2025-10-11 20:00:00,event_stage_date_window
+4855476,esl_pro_league_season_22_playoffs,ESL Pro League Season 22,2025-10-11 16:45:00,event_stage_date_window
+4810793,esl_pro_league_season_22_playoffs,ESL Pro League Season 22,2025-10-10 20:35:00,event_stage_date_window
+4810794,esl_pro_league_season_22_playoffs,ESL Pro League Season 22,2025-10-10 18:30:00,event_stage_date_window
+4810795,esl_pro_league_season_22_playoffs,ESL Pro League Season 22,2025-10-10 15:00:00,event_stage_date_window
+4810796,esl_pro_league_season_22_playoffs,ESL Pro League Season 22,2025-10-10 11:30:00,event_stage_date_window
+4784808,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-08 19:30:00,event_stage_date_window
+4784809,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-08 17:00:00,event_stage_date_window
+4784810,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-08 14:30:00,event_stage_date_window
+4758189,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-07 19:45:00,event_stage_date_window
+4758190,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-07 19:45:00,event_stage_date_window
+4758192,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-07 17:45:00,event_stage_date_window
+4758191,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-07 17:00:00,event_stage_date_window
+4758193,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-07 14:30:00,event_stage_date_window
+4758194,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-07 14:30:00,event_stage_date_window
+4723910,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-06 20:35:00,event_stage_date_window
+4723911,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-06 19:00:00,event_stage_date_window
+4723913,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-06 17:20:00,event_stage_date_window
+4723912,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-06 16:30:00,event_stage_date_window
+4723914,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-06 14:00:00,event_stage_date_window
+4723915,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-06 14:00:00,event_stage_date_window
+4723689,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-06 11:30:00,event_stage_date_window
+4723690,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-06 11:30:00,event_stage_date_window
+4695080,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-05 20:00:00,event_stage_date_window
+4695081,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-05 19:00:00,event_stage_date_window
+4695087,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-05 17:15:00,event_stage_date_window
+4694881,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-05 16:30:00,event_stage_date_window
+4694882,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-05 14:00:00,event_stage_date_window
+4695083,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-05 14:00:00,event_stage_date_window
+4694883,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-05 11:30:00,event_stage_date_window
+4695084,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-05 11:30:00,event_stage_date_window
+4669939,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-04 19:00:00,event_stage_date_window
+4669941,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-04 17:30:00,event_stage_date_window
+4669940,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-04 16:30:00,event_stage_date_window
+4669943,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-04 14:30:00,event_stage_date_window
+4669942,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-04 14:00:00,event_stage_date_window
+4669944,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-04 11:30:00,event_stage_date_window
+4669945,esl_pro_league_season_22_stage_2,ESL Pro League Season 22,2025-10-04 11:30:00,event_stage_date_window
+4639658,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-02 20:10:00,event_stage_date_window
+4639659,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-02 17:00:00,event_stage_date_window
+4639660,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-02 14:30:00,event_stage_date_window
+4613348,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-01 20:30:00,event_stage_date_window
+4613347,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-01 19:50:00,event_stage_date_window
+4613350,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-01 17:15:00,event_stage_date_window
+4613349,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-01 17:00:00,event_stage_date_window
+4613351,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-01 14:30:00,event_stage_date_window
+4613352,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-10-01 14:30:00,event_stage_date_window
+4588207,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-30 19:15:00,event_stage_date_window
+4588208,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-30 19:00:00,event_stage_date_window
+4588209,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-30 17:00:00,event_stage_date_window
+4588210,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-30 17:00:00,event_stage_date_window
+4588211,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-30 14:00:00,event_stage_date_window
+4588212,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-30 14:00:00,event_stage_date_window
+4588213,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-30 11:30:00,event_stage_date_window
+4588214,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-30 11:30:00,event_stage_date_window
+4564386,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-29 20:10:00,event_stage_date_window
+4564385,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-29 19:20:00,event_stage_date_window
+4564388,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-29 17:30:00,event_stage_date_window
+4564387,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-29 17:10:00,event_stage_date_window
+4564389,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-29 14:00:00,event_stage_date_window
+4564390,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-29 14:00:00,event_stage_date_window
+4564391,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-29 11:30:00,event_stage_date_window
+4564392,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-29 11:30:00,event_stage_date_window
+4533157,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-28 19:30:00,event_stage_date_window
+4527670,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-28 19:00:00,event_stage_date_window
+4412885,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-28 17:00:00,event_stage_date_window
+4412887,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-28 17:00:00,event_stage_date_window
+4412884,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-28 14:30:00,event_stage_date_window
+4412676,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-28 14:00:00,event_stage_date_window
+4412677,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-28 11:30:00,event_stage_date_window
+4412678,esl_pro_league_season_22_stage_1,ESL Pro League Season 22,2025-09-28 11:30:00,event_stage_date_window
+4364559,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-21 19:10:00,event_stage_date_window
+4340520,fissure_playground_2_cs_playoffs,FISSURE PLAYGROUND 2 — CS,2025-09-21 18:00:00,event_stage_date_window
+4341903,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-21 16:00:00,event_stage_date_window
+4337143,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-20 19:50:00,event_stage_date_window
+4320967,fissure_playground_2_cs_playoffs,FISSURE PLAYGROUND 2 — CS,2025-09-20 19:00:00,event_stage_date_window
+4318841,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-20 17:30:00,event_stage_date_window
+4318839,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-20 15:10:00,event_stage_date_window
+4315566,fissure_playground_2_cs_playoffs,FISSURE PLAYGROUND 2 — CS,2025-09-20 15:00:00,event_stage_date_window
+4316720,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-20 12:00:00,event_stage_date_window
+4271143,fissure_playground_2_cs_playoffs,FISSURE PLAYGROUND 2 — CS,2025-09-19 22:10:00,event_stage_date_window
+4299251,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-19 19:20:00,event_stage_date_window
+4271144,fissure_playground_2_cs_playoffs,FISSURE PLAYGROUND 2 — CS,2025-09-19 18:35:00,event_stage_date_window
+4291969,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-19 17:15:00,event_stage_date_window
+4271145,fissure_playground_2_cs_playoffs,FISSURE PLAYGROUND 2 — CS,2025-09-19 15:20:00,event_stage_date_window
+4299249,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-19 15:00:00,event_stage_date_window
+4291968,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-19 12:00:00,event_stage_date_window
+4271146,fissure_playground_2_cs_playoffs,FISSURE PLAYGROUND 2 — CS,2025-09-19 11:00:00,event_stage_date_window
+4000543,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-18 21:10:00,event_stage_date_window
+4000542,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-18 18:00:00,event_stage_date_window
+4000540,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-18 15:00:00,event_stage_date_window
+4000541,starladder_starseries_fall_2025_double_elimination_bracket,StarLadder StarSeries Fall 2025,2025-09-18 12:00:00,event_stage_date_window
+4247349,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-17 18:05:00,event_stage_date_window
+4247350,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-17 15:00:00,event_stage_date_window
+4247351,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-17 12:20:00,event_stage_date_window
+4223630,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-16 21:05:00,event_stage_date_window
+4223631,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-16 20:30:00,event_stage_date_window
+4223632,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-16 17:00:00,event_stage_date_window
+4223633,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-16 16:05:00,event_stage_date_window
+4223634,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-16 12:00:00,event_stage_date_window
+4223635,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-16 12:00:00,event_stage_date_window
+4197266,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-15 21:50:00,event_stage_date_window
+4197267,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-15 21:20:00,event_stage_date_window
+4197269,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-15 19:05:00,event_stage_date_window
+4197268,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-15 19:00:00,event_stage_date_window
+4197271,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-15 14:55:00,event_stage_date_window
+4197270,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-15 14:35:00,event_stage_date_window
+4197272,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-15 11:00:00,event_stage_date_window
+4197273,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-15 11:00:00,event_stage_date_window
+4172623,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-14 20:15:00,event_stage_date_window
+4172622,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-14 18:50:00,event_stage_date_window
+4172625,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-14 17:15:00,event_stage_date_window
+4172624,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-14 16:30:00,event_stage_date_window
+4172627,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-14 14:15:00,event_stage_date_window
+4172626,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-14 13:45:00,event_stage_date_window
+4172628,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-14 11:00:00,event_stage_date_window
+4172629,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-14 11:00:00,event_stage_date_window
+3993899,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-13 20:15:00,event_stage_date_window
+3993900,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-13 17:30:00,event_stage_date_window
+3993901,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-13 14:50:00,event_stage_date_window
+3997852,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-13 11:00:00,event_stage_date_window
+3993902,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-12 19:20:00,event_stage_date_window
+3993903,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-12 17:10:00,event_stage_date_window
+3993904,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-12 13:45:00,event_stage_date_window
+3993905,fissure_playground_2_cs_group_stage,FISSURE PLAYGROUND 2 — CS,2025-09-12 11:00:00,event_stage_date_window
+3978324,blast_open_london_2025_playoffs,BLAST Open London 2025,2025-09-07 17:30:00,event_stage_date_window
+3960292,blast_open_london_2025_playoffs,BLAST Open London 2025,2025-09-06 20:15:00,event_stage_date_window
+3958511,blast_open_london_2025_playoffs,BLAST Open London 2025,2025-09-06 17:30:00,event_stage_date_window
+3911419,blast_open_london_2025_playoffs,BLAST Open London 2025,2025-09-05 21:15:00,event_stage_date_window
+3778077,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-24 13:40:00,event_stage_date_window
+3778076,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-24 10:00:00,event_stage_date_window
+3760537,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-23 21:20:00,event_stage_date_window
+3744954,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-23 17:30:00,event_stage_date_window
+3741599,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-22 20:45:00,event_stage_date_window
+3730986,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-22 17:30:00,event_stage_date_window
+3729139,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-21 21:30:00,event_stage_date_window
+3727244,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-21 17:15:00,event_stage_date_window
+3518488,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-21 14:00:00,event_stage_date_window
+3518489,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-21 14:00:00,event_stage_date_window
+3518487,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-20 21:15:00,event_stage_date_window
+3518486,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-20 21:00:00,event_stage_date_window
+3518493,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-20 18:05:00,event_stage_date_window
+3518492,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-20 17:15:00,event_stage_date_window
+3518490,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-20 14:00:00,event_stage_date_window
+3518491,esports_world_cup_2025_cs2_playoffs,Esports World Cup 2025 по CS2,2025-08-20 14:00:00,event_stage_date_window
+3661345,blast_bounty_fall_2025_finals,BLAST Bounty Fall 2025,2025-08-17 17:00:00,event_stage_date_window
+3647997,blast_bounty_fall_2025_finals,BLAST Bounty Fall 2025,2025-08-16 19:35:00,event_stage_date_window
+3634220,blast_bounty_fall_2025_finals,BLAST Bounty Fall 2025,2025-08-16 17:00:00,event_stage_date_window
+3617669,blast_bounty_fall_2025_finals,BLAST Bounty Fall 2025,2025-08-15 20:20:00,event_stage_date_window
+3617670,blast_bounty_fall_2025_finals,BLAST Bounty Fall 2025,2025-08-15 17:00:00,event_stage_date_window
+3617671,blast_bounty_fall_2025_finals,BLAST Bounty Fall 2025,2025-08-14 19:20:00,event_stage_date_window
+3617672,blast_bounty_fall_2025_finals,BLAST Bounty Fall 2025,2025-08-14 17:00:00,event_stage_date_window
+3430045,iem_cologne_2025_playoffs,IEM Cologne 2025,2025-08-03 18:00:00,event_stage_date_window
+3415817,iem_cologne_2025_playoffs,IEM Cologne 2025,2025-08-02 20:45:00,event_stage_date_window
+3413147,iem_cologne_2025_playoffs,IEM Cologne 2025,2025-08-02 16:45:00,event_stage_date_window
+3372417,iem_cologne_2025_playoffs,IEM Cologne 2025,2025-08-01 20:10:00,event_stage_date_window
+3371840,iem_cologne_2025_playoffs,IEM Cologne 2025,2025-08-01 16:45:00,event_stage_date_window
+3356942,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-29 21:15:00,event_stage_date_window
+3368815,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-29 19:35:00,event_stage_date_window
+3342115,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-29 17:35:00,event_stage_date_window
+3355156,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-29 17:00:00,event_stage_date_window
+3353530,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-29 14:30:00,event_stage_date_window
+3355158,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-29 14:30:00,event_stage_date_window
+3342116,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-28 19:30:00,event_stage_date_window
+3342690,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-28 19:30:00,event_stage_date_window
+3339651,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-28 17:00:00,event_stage_date_window
+3339820,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-28 17:00:00,event_stage_date_window
+3339652,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-28 14:30:00,event_stage_date_window
+3339818,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-28 14:30:00,event_stage_date_window
+3332590,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-27 21:00:00,event_stage_date_window
+3332592,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-27 19:30:00,event_stage_date_window
+3332474,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-27 17:00:00,event_stage_date_window
+3332475,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-27 17:00:00,event_stage_date_window
+3326359,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-27 14:30:00,event_stage_date_window
+3326398,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-27 14:30:00,event_stage_date_window
+3326360,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-26 19:30:00,event_stage_date_window
+3326361,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-26 19:30:00,event_stage_date_window
+3326399,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-26 17:00:00,event_stage_date_window
+3326402,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-26 17:00:00,event_stage_date_window
+3326400,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-26 14:30:00,event_stage_date_window
+3326401,iem_cologne_2025_group_stage,IEM Cologne 2025,2025-07-26 14:30:00,event_stage_date_window
+3319459,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-25 19:50:00,event_stage_date_window
+3325279,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-25 19:50:00,event_stage_date_window
+3320168,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-25 17:35:00,event_stage_date_window
+3320304,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-25 17:00:00,event_stage_date_window
+3311601,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-25 14:30:00,event_stage_date_window
+3312758,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-25 14:30:00,event_stage_date_window
+3312708,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-24 20:45:00,event_stage_date_window
+3312756,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-24 20:00:00,event_stage_date_window
+3312707,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-24 18:00:00,event_stage_date_window
+3311603,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-24 17:00:00,event_stage_date_window
+3310146,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-24 14:30:00,event_stage_date_window
+3310147,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-24 14:30:00,event_stage_date_window
+3230308,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-23 20:45:00,event_stage_date_window
+3230306,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-23 19:30:00,event_stage_date_window
+3230309,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-23 18:30:00,event_stage_date_window
+3230307,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-23 17:30:00,event_stage_date_window
+3230302,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-23 14:00:00,event_stage_date_window
+3230303,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-23 14:00:00,event_stage_date_window
+3230304,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-23 11:30:00,event_stage_date_window
+3230305,iem_cologne_2025_stage_1,IEM Cologne 2025,2025-07-23 11:30:00,event_stage_date_window
+3283885,fissure_playground_1_cs_playoffs,FISSURE PLAYGROUND 1 — CS,2025-07-20 16:00:00,event_stage_date_window
+3277720,fissure_playground_1_cs_playoffs,FISSURE PLAYGROUND 1 — CS,2025-07-19 18:40:00,event_stage_date_window
+3276080,fissure_playground_1_cs_playoffs,FISSURE PLAYGROUND 1 — CS,2025-07-19 15:00:00,event_stage_date_window
+3272911,fissure_playground_1_cs_playoffs,FISSURE PLAYGROUND 1 — CS,2025-07-18 21:30:00,event_stage_date_window
+3272912,fissure_playground_1_cs_playoffs,FISSURE PLAYGROUND 1 — CS,2025-07-18 18:15:00,event_stage_date_window
+3272913,fissure_playground_1_cs_playoffs,FISSURE PLAYGROUND 1 — CS,2025-07-18 13:50:00,event_stage_date_window
+3272914,fissure_playground_1_cs_playoffs,FISSURE PLAYGROUND 1 — CS,2025-07-18 11:00:00,event_stage_date_window
+3268170,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-17 23:25:00,event_stage_date_window
+3267467,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-17 20:25:00,event_stage_date_window
+3265952,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-17 15:00:00,event_stage_date_window
+3266479,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-17 12:00:00,event_stage_date_window
+3260971,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-16 23:00:00,event_stage_date_window
+3260973,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-16 20:00:00,event_stage_date_window
+3260972,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-16 19:05:00,event_stage_date_window
+3260974,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-16 17:05:00,event_stage_date_window
+3259052,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-16 15:00:00,event_stage_date_window
+3259438,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-16 14:20:00,event_stage_date_window
+3259053,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-16 12:00:00,event_stage_date_window
+3259439,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-16 12:00:00,event_stage_date_window
+3189493,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-15 22:30:00,event_stage_date_window
+3189491,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-15 21:35:00,event_stage_date_window
+3189494,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-15 19:00:00,event_stage_date_window
+3189492,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-15 17:25:00,event_stage_date_window
+3189461,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-15 16:15:00,event_stage_date_window
+3189495,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-15 15:00:00,event_stage_date_window
+3189462,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-15 12:00:00,event_stage_date_window
+3189496,fissure_playground_1_cs_group_stage,FISSURE PLAYGROUND 1 — CS,2025-07-15 12:00:00,event_stage_date_window
+3127838,blast_tv_austin_major_2025_playoffs,BLAST.tv Austin Major 2025,2025-06-22 22:30:00,event_stage_date_window
+3122996,blast_tv_austin_major_2025_playoffs,BLAST.tv Austin Major 2025,2025-06-22 00:50:00,event_stage_date_window
+3122295,blast_tv_austin_major_2025_playoffs,BLAST.tv Austin Major 2025,2025-06-21 21:00:00,event_stage_date_window
+3099262,blast_tv_austin_major_2025_playoffs,BLAST.tv Austin Major 2025,2025-06-21 00:15:00,event_stage_date_window
+3099263,blast_tv_austin_major_2025_playoffs,BLAST.tv Austin Major 2025,2025-06-20 21:10:00,event_stage_date_window
+3099261,blast_tv_austin_major_2025_playoffs,BLAST.tv Austin Major 2025,2025-06-20 03:20:00,event_stage_date_window
+3099264,blast_tv_austin_major_2025_playoffs,BLAST.tv Austin Major 2025,2025-06-19 22:00:00,event_stage_date_window
+3093616,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-16 00:45:00,event_stage_date_window
+3093617,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-15 21:15:00,event_stage_date_window
+3093618,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-15 18:00:00,event_stage_date_window
+3085893,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-14 23:45:00,event_stage_date_window
+3085892,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-14 22:25:00,event_stage_date_window
+3085895,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-14 20:30:00,event_stage_date_window
+3085894,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-14 20:25:00,event_stage_date_window
+3085896,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-14 18:00:00,event_stage_date_window
+3085897,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-14 18:00:00,event_stage_date_window
+3080406,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 21:40:00,event_stage_date_window
+3080407,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 21:40:00,event_stage_date_window
+3080408,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 19:55:00,event_stage_date_window
+3080409,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 19:35:00,event_stage_date_window
+3080410,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 19:00:00,event_stage_date_window
+3080411,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 18:45:00,event_stage_date_window
+3080412,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 18:00:00,event_stage_date_window
+3080413,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 18:00:00,event_stage_date_window
+3079151,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 01:50:00,event_stage_date_window
+3079152,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 01:40:00,event_stage_date_window
+3079153,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-13 01:00:00,event_stage_date_window
+3079158,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 23:40:00,event_stage_date_window
+3079156,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 23:35:00,event_stage_date_window
+3079155,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 22:30:00,event_stage_date_window
+3079157,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 22:30:00,event_stage_date_window
+3067301,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 21:05:00,event_stage_date_window
+3067302,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 20:45:00,event_stage_date_window
+3067304,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 20:00:00,event_stage_date_window
+3067303,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 19:45:00,event_stage_date_window
+3067305,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 19:10:00,event_stage_date_window
+3067306,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 18:55:00,event_stage_date_window
+3067307,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 18:00:00,event_stage_date_window
+3067308,blast_tv_austin_major_2025_stage_3,BLAST.tv Austin Major 2025,2025-06-12 18:00:00,event_stage_date_window
+3062477,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-10 23:30:00,event_stage_date_window
+3062478,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-10 20:30:00,event_stage_date_window
+3062479,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-10 18:00:00,event_stage_date_window
+3058164,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-10 01:45:00,event_stage_date_window
+3058163,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-09 21:45:00,event_stage_date_window
+3058165,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-09 21:35:00,event_stage_date_window
+3058166,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-09 19:50:00,event_stage_date_window
+3058167,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-09 18:00:00,event_stage_date_window
+3058168,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-09 18:00:00,event_stage_date_window
+3055944,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 22:50:00,event_stage_date_window
+3055945,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 22:00:00,event_stage_date_window
+3055946,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 20:05:00,event_stage_date_window
+3055947,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 19:50:00,event_stage_date_window
+3055948,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 19:00:00,event_stage_date_window
+3055949,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 18:55:00,event_stage_date_window
+3055950,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 18:00:00,event_stage_date_window
+3055951,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 18:00:00,event_stage_date_window
+3055354,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 01:35:00,event_stage_date_window
+3055356,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 01:15:00,event_stage_date_window
+3055355,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 00:30:00,event_stage_date_window
+3055357,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-08 00:20:00,event_stage_date_window
+3055359,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 23:40:00,event_stage_date_window
+3055358,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 23:20:00,event_stage_date_window
+3055360,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 22:30:00,event_stage_date_window
+3055361,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 22:30:00,event_stage_date_window
+3051902,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 20:55:00,event_stage_date_window
+3051903,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 20:30:00,event_stage_date_window
+3051905,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 20:00:00,event_stage_date_window
+3051904,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 19:40:00,event_stage_date_window
+3051907,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 19:00:00,event_stage_date_window
+3051906,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 18:45:00,event_stage_date_window
+3051908,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 18:00:00,event_stage_date_window
+3051909,blast_tv_austin_major_2025_stage_2,BLAST.tv Austin Major 2025,2025-06-07 18:00:00,event_stage_date_window
+3047887,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-06 23:00:00,event_stage_date_window
+3047856,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-06 21:05:00,event_stage_date_window
+3047857,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-06 18:00:00,event_stage_date_window
+3042370,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-05 23:55:00,event_stage_date_window
+3042369,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-05 21:50:00,event_stage_date_window
+3042371,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-05 20:30:00,event_stage_date_window
+3042372,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-05 20:10:00,event_stage_date_window
+3042373,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-05 18:00:00,event_stage_date_window
+3042374,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-05 18:00:00,event_stage_date_window
+3037934,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 23:00:00,event_stage_date_window
+3037936,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 20:00:00,event_stage_date_window
+3037937,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 19:45:00,event_stage_date_window
+3037939,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 19:00:00,event_stage_date_window
+3037938,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 18:55:00,event_stage_date_window
+3037940,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 18:00:00,event_stage_date_window
+3037941,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 18:00:00,event_stage_date_window
+3036646,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 01:40:00,event_stage_date_window
+3036647,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 00:40:00,event_stage_date_window
+3036645,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-04 00:25:00,event_stage_date_window
+3036648,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 23:30:00,event_stage_date_window
+3036649,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 23:30:00,event_stage_date_window
+2942814,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 21:45:00,event_stage_date_window
+2731600,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 20:30:00,event_stage_date_window
+2942891,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 20:30:00,event_stage_date_window
+2731601,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 19:30:00,event_stage_date_window
+2731602,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 19:15:00,event_stage_date_window
+2731603,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 18:00:00,event_stage_date_window
+2731604,blast_tv_austin_major_2025_stage_1,BLAST.tv Austin Major 2025,2025-06-03 18:00:00,event_stage_date_window
+2965980,iem_dallas_2025_playoffs,IEM Dallas 2025,2025-05-25 22:30:00,event_stage_date_window
+2956206,iem_dallas_2025_playoffs,IEM Dallas 2025,2025-05-25 00:15:00,event_stage_date_window
+2954629,iem_dallas_2025_playoffs,IEM Dallas 2025,2025-05-24 21:15:00,event_stage_date_window
+2937174,iem_dallas_2025_playoffs,IEM Dallas 2025,2025-05-24 00:15:00,event_stage_date_window
+2937089,iem_dallas_2025_playoffs,IEM Dallas 2025,2025-05-23 21:15:00,event_stage_date_window
+2925735,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-22 03:00:00,event_stage_date_window
+2934857,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-22 03:00:00,event_stage_date_window
+2924941,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-22 00:50:00,event_stage_date_window
+2933834,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-22 00:00:00,event_stage_date_window
+2925734,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-21 22:00:00,event_stage_date_window
+2925529,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-21 21:00:00,event_stage_date_window
+2924691,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-21 18:30:00,event_stage_date_window
+2924940,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-21 18:30:00,event_stage_date_window
+2914198,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-21 03:00:00,event_stage_date_window
+2914196,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-21 02:15:00,event_stage_date_window
+2914788,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-21 00:15:00,event_stage_date_window
+2914790,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 23:30:00,event_stage_date_window
+2911510,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 22:00:00,event_stage_date_window
+2911877,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 21:00:00,event_stage_date_window
+2911509,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 18:30:00,event_stage_date_window
+2911876,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 18:30:00,event_stage_date_window
+2759438,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 03:10:00,event_stage_date_window
+2759320,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 03:00:00,event_stage_date_window
+2759319,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 01:00:00,event_stage_date_window
+2759437,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-20 00:30:00,event_stage_date_window
+2759440,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-19 23:00:00,event_stage_date_window
+2759322,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-19 22:00:00,event_stage_date_window
+2759321,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-19 19:30:00,event_stage_date_window
+2759439,iem_dallas_2025_group_stage,IEM Dallas 2025,2025-05-19 19:30:00,event_stage_date_window
+2886629,pgl_astana_2025_playoffs,PGL Astana 2025,2025-05-18 15:00:00,event_stage_date_window
+2886630,pgl_astana_2025_playoffs,PGL Astana 2025,2025-05-18 11:00:00,event_stage_date_window
+2875927,pgl_astana_2025_playoffs,PGL Astana 2025,2025-05-17 17:00:00,event_stage_date_window
+2872818,pgl_astana_2025_playoffs,PGL Astana 2025,2025-05-17 13:00:00,event_stage_date_window
+2845161,pgl_astana_2025_playoffs,PGL Astana 2025,2025-05-16 18:00:00,event_stage_date_window
+2845162,pgl_astana_2025_playoffs,PGL Astana 2025,2025-05-16 14:55:00,event_stage_date_window
+2845163,pgl_astana_2025_playoffs,PGL Astana 2025,2025-05-16 11:00:00,event_stage_date_window
+2845164,pgl_astana_2025_playoffs,PGL Astana 2025,2025-05-16 08:00:00,event_stage_date_window
+2831804,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-14 12:05:00,event_stage_date_window
+2831805,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-14 10:10:00,event_stage_date_window
+2831806,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-14 08:00:00,event_stage_date_window
+2819962,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-13 13:55:00,event_stage_date_window
+2819963,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-13 11:55:00,event_stage_date_window
+2819965,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-13 10:10:00,event_stage_date_window
+2819964,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-13 10:00:00,event_stage_date_window
+2819966,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-13 08:00:00,event_stage_date_window
+2819967,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-13 08:00:00,event_stage_date_window
+2806509,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-12 14:30:00,event_stage_date_window
+2806508,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-12 14:10:00,event_stage_date_window
+2806510,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-12 12:20:00,event_stage_date_window
+2806512,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-12 11:15:00,event_stage_date_window
+2806511,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-12 09:55:00,event_stage_date_window
+2806513,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-12 08:00:00,event_stage_date_window
+2806514,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-12 08:00:00,event_stage_date_window
+2792210,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-11 18:00:00,event_stage_date_window
+2792211,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-11 14:35:00,event_stage_date_window
+2792209,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-11 14:10:00,event_stage_date_window
+2792212,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-11 11:55:00,event_stage_date_window
+2792213,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-11 11:15:00,event_stage_date_window
+2792214,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-11 09:45:00,event_stage_date_window
+2792215,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-11 08:00:00,event_stage_date_window
+2792216,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-11 08:00:00,event_stage_date_window
+2675327,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-10 17:15:00,event_stage_date_window
+2675328,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-10 16:05:00,event_stage_date_window
+2675330,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-10 14:10:00,event_stage_date_window
+2675329,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-10 14:00:00,event_stage_date_window
+2675332,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-10 11:15:00,event_stage_date_window
+2675331,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-10 10:50:00,event_stage_date_window
+2675333,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-10 08:00:00,event_stage_date_window
+2675334,pgl_astana_2025_group_stage,PGL Astana 2025,2025-05-10 08:00:00,event_stage_date_window
+2691788,blast_rivals_spring_2025_playoffs,BLAST Rivals Spring 2025,2025-05-04 17:00:00,event_stage_date_window
+2675845,blast_rivals_spring_2025_playoffs,BLAST Rivals Spring 2025,2025-05-03 20:00:00,event_stage_date_window
+2674286,blast_rivals_spring_2025_playoffs,BLAST Rivals Spring 2025,2025-05-03 17:00:00,event_stage_date_window
+2662927,blast_rivals_spring_2025_playoffs,BLAST Rivals Spring 2025,2025-05-02 19:25:00,event_stage_date_window
+2662494,blast_rivals_spring_2025_playoffs,BLAST Rivals Spring 2025,2025-05-02 17:00:00,event_stage_date_window
+2644679,blast_rivals_spring_2025_group_stage,BLAST Rivals Spring 2025,2025-05-01 22:10:00,event_stage_date_window
+2644680,blast_rivals_spring_2025_group_stage,BLAST Rivals Spring 2025,2025-05-01 18:45:00,event_stage_date_window
+2642940,blast_rivals_spring_2025_group_stage,BLAST Rivals Spring 2025,2025-05-01 14:45:00,event_stage_date_window
+2642941,blast_rivals_spring_2025_group_stage,BLAST Rivals Spring 2025,2025-05-01 12:00:00,event_stage_date_window
+2520994,blast_rivals_spring_2025_group_stage,BLAST Rivals Spring 2025,2025-04-30 20:35:00,event_stage_date_window
+2520997,blast_rivals_spring_2025_group_stage,BLAST Rivals Spring 2025,2025-04-30 18:00:00,event_stage_date_window
+2520996,blast_rivals_spring_2025_group_stage,BLAST Rivals Spring 2025,2025-04-30 14:30:00,event_stage_date_window
+2520995,blast_rivals_spring_2025_group_stage,BLAST Rivals Spring 2025,2025-04-30 12:00:00,event_stage_date_window
+2566634,iem_melbourne_2025_playoffs,IEM Melbourne 2025,2025-04-27 09:30:00,event_stage_date_window
+2553312,iem_melbourne_2025_playoffs,IEM Melbourne 2025,2025-04-26 13:00:00,event_stage_date_window
+2551303,iem_melbourne_2025_playoffs,IEM Melbourne 2025,2025-04-26 10:00:00,event_stage_date_window
+2529865,iem_melbourne_2025_playoffs,IEM Melbourne 2025,2025-04-25 13:00:00,event_stage_date_window
+2529330,iem_melbourne_2025_playoffs,IEM Melbourne 2025,2025-04-25 10:00:00,event_stage_date_window
+2526996,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-23 12:15:00,event_stage_date_window
+2518780,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-23 12:00:00,event_stage_date_window
+2515470,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-23 09:55:00,event_stage_date_window
+2525892,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-23 09:30:00,event_stage_date_window
+2518869,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-23 07:15:00,event_stage_date_window
+2518779,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-23 06:45:00,event_stage_date_window
+2514153,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-23 04:15:00,event_stage_date_window
+2515659,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-23 04:15:00,event_stage_date_window
+2505825,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-22 12:00:00,event_stage_date_window
+2505826,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-22 11:45:00,event_stage_date_window
+2503736,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-22 09:30:00,event_stage_date_window
+2503737,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-22 09:15:00,event_stage_date_window
+2502480,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-22 07:00:00,event_stage_date_window
+2500221,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-22 06:45:00,event_stage_date_window
+2500220,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-22 04:15:00,event_stage_date_window
+2502481,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-22 04:15:00,event_stage_date_window
+2458843,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-21 13:00:00,event_stage_date_window
+2458842,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-21 12:45:00,event_stage_date_window
+2458845,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-21 11:10:00,event_stage_date_window
+2458844,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-21 09:30:00,event_stage_date_window
+2458849,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-21 08:05:00,event_stage_date_window
+2458848,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-21 07:00:00,event_stage_date_window
+2458846,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-21 04:15:00,event_stage_date_window
+2458847,iem_melbourne_2025_group_stage,IEM Melbourne 2025,2025-04-21 04:15:00,event_stage_date_window
+2446728,pgl_bucharest_2025_playoffs,PGL Bucharest 2025,2025-04-13 18:00:00,event_stage_date_window
+2446729,pgl_bucharest_2025_playoffs,PGL Bucharest 2025,2025-04-13 15:00:00,event_stage_date_window
+2443082,pgl_bucharest_2025_playoffs,PGL Bucharest 2025,2025-04-12 21:00:00,event_stage_date_window
+2442181,pgl_bucharest_2025_playoffs,PGL Bucharest 2025,2025-04-12 17:00:00,event_stage_date_window
+2439953,pgl_bucharest_2025_playoffs,PGL Bucharest 2025,2025-04-11 18:00:00,event_stage_date_window
+2439954,pgl_bucharest_2025_playoffs,PGL Bucharest 2025,2025-04-11 14:45:00,event_stage_date_window
+2439955,pgl_bucharest_2025_playoffs,PGL Bucharest 2025,2025-04-11 13:00:00,event_stage_date_window
+2439956,pgl_bucharest_2025_playoffs,PGL Bucharest 2025,2025-04-11 10:00:00,event_stage_date_window
+2437157,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-10 14:10:00,event_stage_date_window
+2437158,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-10 12:05:00,event_stage_date_window
+2437159,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-10 10:00:00,event_stage_date_window
+2434750,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-09 15:55:00,event_stage_date_window
+2434751,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-09 14:25:00,event_stage_date_window
+2434752,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-09 13:45:00,event_stage_date_window
+2434753,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-09 12:15:00,event_stage_date_window
+2434754,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-09 10:00:00,event_stage_date_window
+2434755,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-09 10:00:00,event_stage_date_window
+2431721,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-08 19:00:00,event_stage_date_window
+2431722,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-08 17:50:00,event_stage_date_window
+2431723,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-08 15:40:00,event_stage_date_window
+2431724,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-08 14:30:00,event_stage_date_window
+2431726,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-08 13:45:00,event_stage_date_window
+2431725,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-08 12:05:00,event_stage_date_window
+2431727,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-08 10:00:00,event_stage_date_window
+2431728,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-08 10:00:00,event_stage_date_window
+2428691,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-07 17:05:00,event_stage_date_window
+2428690,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-07 16:25:00,event_stage_date_window
+2428692,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-07 14:15:00,event_stage_date_window
+2428693,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-07 14:15:00,event_stage_date_window
+2428694,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-07 11:50:00,event_stage_date_window
+2428695,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-07 11:50:00,event_stage_date_window
+2428696,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-07 10:00:00,event_stage_date_window
+2428697,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-07 10:00:00,event_stage_date_window
+2406990,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-06 18:35:00,event_stage_date_window
+2406991,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-06 17:00:00,event_stage_date_window
+2406992,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-06 15:00:00,event_stage_date_window
+2406993,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-06 14:30:00,event_stage_date_window
+2406995,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-06 13:00:00,event_stage_date_window
+2406994,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-06 12:00:00,event_stage_date_window
+2406996,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-06 10:00:00,event_stage_date_window
+2406997,pgl_bucharest_2025_group_stage,PGL Bucharest 2025,2025-04-06 10:00:00,event_stage_date_window
+2402796,blast_open_lisbon_2025_playoffs,BLAST Open Lisbon 2025,2025-03-30 18:30:00,event_stage_date_window
+2398193,blast_open_lisbon_2025_playoffs,BLAST Open Lisbon 2025,2025-03-29 23:20:00,event_stage_date_window
+2397657,blast_open_lisbon_2025_playoffs,BLAST Open Lisbon 2025,2025-03-29 19:30:00,event_stage_date_window
+2375857,blast_open_lisbon_2025_playoffs,BLAST Open Lisbon 2025,2025-03-28 22:30:00,event_stage_date_window
+2376687,blast_open_lisbon_2025_playoffs,BLAST Open Lisbon 2025,2025-03-28 19:30:00,event_stage_date_window
+2370595,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-24 21:05:00,event_stage_date_window
+2364263,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-24 18:35:00,event_stage_date_window
+2369235,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-24 15:45:00,event_stage_date_window
+2357023,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-24 13:00:00,event_stage_date_window
+2363434,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-23 23:20:00,event_stage_date_window
+2364262,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-23 20:55:00,event_stage_date_window
+2356481,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-23 18:10:00,event_stage_date_window
+2357022,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-23 13:00:00,event_stage_date_window
+2350955,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-22 23:30:00,event_stage_date_window
+2349137,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-22 20:40:00,event_stage_date_window
+2350954,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-22 16:20:00,event_stage_date_window
+2349136,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-22 13:00:00,event_stage_date_window
+2344399,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-21 22:50:00,event_stage_date_window
+2342627,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-21 18:15:00,event_stage_date_window
+2344398,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-21 15:50:00,event_stage_date_window
+2342626,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-21 13:00:00,event_stage_date_window
+2179832,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-20 22:45:00,event_stage_date_window
+2236875,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-20 19:10:00,event_stage_date_window
+2179833,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-20 16:45:00,event_stage_date_window
+2179834,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-20 14:00:00,event_stage_date_window
+2179836,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-19 21:20:00,event_stage_date_window
+2179835,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-19 19:15:00,event_stage_date_window
+2179837,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-19 16:15:00,event_stage_date_window
+2179838,blast_open_lisbon_2025_group_stage,BLAST Open Lisbon 2025,2025-03-19 14:00:00,event_stage_date_window
+2310106,esl_pro_league_season_21_playoffs,ESL Pro League Season 21,2025-03-16 19:00:00,event_stage_date_window
+2300556,esl_pro_league_season_21_playoffs,ESL Pro League Season 21,2025-03-15 22:00:00,event_stage_date_window
+2292973,esl_pro_league_season_21_playoffs,ESL Pro League Season 21,2025-03-15 17:45:00,event_stage_date_window
+2278778,esl_pro_league_season_21_playoffs,ESL Pro League Season 21,2025-03-14 20:30:00,event_stage_date_window
+2278779,esl_pro_league_season_21_playoffs,ESL Pro League Season 21,2025-03-14 17:45:00,event_stage_date_window
+2278781,esl_pro_league_season_21_playoffs,ESL Pro League Season 21,2025-03-13 22:15:00,event_stage_date_window
+2278780,esl_pro_league_season_21_playoffs,ESL Pro League Season 21,2025-03-13 17:45:00,event_stage_date_window
+2269368,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-11 21:45:00,event_stage_date_window
+2269369,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-11 18:20:00,event_stage_date_window
+2269370,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-11 15:30:00,event_stage_date_window
+2260555,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-10 21:00:00,event_stage_date_window
+2260556,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-10 20:30:00,event_stage_date_window
+2260557,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-10 18:45:00,event_stage_date_window
+2260558,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-10 18:00:00,event_stage_date_window
+2260559,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-10 15:30:00,event_stage_date_window
+2260560,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-10 15:30:00,event_stage_date_window
+2253482,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-09 20:00:00,event_stage_date_window
+2253485,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-09 18:15:00,event_stage_date_window
+2253484,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-09 17:30:00,event_stage_date_window
+2253486,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-09 16:00:00,event_stage_date_window
+2253487,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-09 15:30:00,event_stage_date_window
+2253488,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-09 12:30:00,event_stage_date_window
+2253489,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-09 12:30:00,event_stage_date_window
+2246378,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-08 20:45:00,event_stage_date_window
+2246888,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-08 20:20:00,event_stage_date_window
+2246380,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-08 19:00:00,event_stage_date_window
+2246382,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-08 15:30:00,event_stage_date_window
+2246381,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-08 15:00:00,event_stage_date_window
+2246383,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-08 12:30:00,event_stage_date_window
+2246384,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-08 12:30:00,event_stage_date_window
+2235722,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-07 21:30:00,event_stage_date_window
+2235725,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-07 20:15:00,event_stage_date_window
+2235727,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-07 17:45:00,event_stage_date_window
+2235726,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-07 17:30:00,event_stage_date_window
+2235723,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-07 15:30:00,event_stage_date_window
+2235724,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-07 15:00:00,event_stage_date_window
+2235728,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-07 12:30:00,event_stage_date_window
+2235729,esl_pro_league_season_21_stage_2,ESL Pro League Season 21,2025-03-07 12:30:00,event_stage_date_window
+2222691,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-05 22:45:00,event_stage_date_window
+2222692,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-05 19:30:00,event_stage_date_window
+2222693,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-05 15:30:00,event_stage_date_window
+2215048,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-04 22:25:00,event_stage_date_window
+2215049,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-04 20:30:00,event_stage_date_window
+2215050,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-04 18:55:00,event_stage_date_window
+2215051,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-04 18:00:00,event_stage_date_window
+2215052,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-04 15:30:00,event_stage_date_window
+2215053,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-04 15:30:00,event_stage_date_window
+2208079,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-03 20:35:00,event_stage_date_window
+2208078,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-03 20:30:00,event_stage_date_window
+2208080,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-03 18:20:00,event_stage_date_window
+2208081,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-03 17:30:00,event_stage_date_window
+2208082,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-03 15:10:00,event_stage_date_window
+2208083,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-03 15:00:00,event_stage_date_window
+2208084,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-03 12:30:00,event_stage_date_window
+2208085,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-03 12:30:00,event_stage_date_window
+2201522,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-02 20:55:00,event_stage_date_window
+2201523,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-02 20:00:00,event_stage_date_window
+2201524,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-02 17:30:00,event_stage_date_window
+2201525,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-02 17:30:00,event_stage_date_window
+2201526,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-02 15:00:00,event_stage_date_window
+2201527,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-02 15:00:00,event_stage_date_window
+2201528,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-02 12:30:00,event_stage_date_window
+2201529,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-02 12:30:00,event_stage_date_window
+2179839,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-01 20:45:00,event_stage_date_window
+2179840,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-01 20:15:00,event_stage_date_window
+2179842,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-01 18:10:00,event_stage_date_window
+2179841,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-01 17:30:00,event_stage_date_window
+2179843,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-01 15:00:00,event_stage_date_window
+2179844,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-01 15:00:00,event_stage_date_window
+2179845,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-01 12:30:00,event_stage_date_window
+2179846,esl_pro_league_season_21_stage_1,ESL Pro League Season 21,2025-03-01 12:30:00,event_stage_date_window
+2150394,pgl_cluj_napoca_2025_playoffs,PGL Cluj-Napoca 2025,2025-02-23 20:50:00,event_stage_date_window
+2150393,pgl_cluj_napoca_2025_playoffs,PGL Cluj-Napoca 2025,2025-02-23 16:00:00,event_stage_date_window
+2143059,pgl_cluj_napoca_2025_playoffs,PGL Cluj-Napoca 2025,2025-02-22 22:00:00,event_stage_date_window
+2141260,pgl_cluj_napoca_2025_playoffs,PGL Cluj-Napoca 2025,2025-02-22 18:00:00,event_stage_date_window
+2117424,pgl_cluj_napoca_2025_playoffs,PGL Cluj-Napoca 2025,2025-02-21 20:40:00,event_stage_date_window
+2117425,pgl_cluj_napoca_2025_playoffs,PGL Cluj-Napoca 2025,2025-02-21 16:55:00,event_stage_date_window
+2117426,pgl_cluj_napoca_2025_playoffs,PGL Cluj-Napoca 2025,2025-02-21 14:00:00,event_stage_date_window
+2117427,pgl_cluj_napoca_2025_playoffs,PGL Cluj-Napoca 2025,2025-02-21 11:00:00,event_stage_date_window
+2109455,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-18 15:55:00,event_stage_date_window
+2109454,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-18 13:15:00,event_stage_date_window
+2109456,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-18 11:00:00,event_stage_date_window
+2099065,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-17 21:30:00,event_stage_date_window
+2099066,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-17 20:35:00,event_stage_date_window
+2099067,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-17 17:15:00,event_stage_date_window
+2099068,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-17 17:00:00,event_stage_date_window
+2099069,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-17 14:00:00,event_stage_date_window
+2099070,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-17 14:00:00,event_stage_date_window
+2091949,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-16 18:40:00,event_stage_date_window
+2091948,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-16 17:10:00,event_stage_date_window
+2091950,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-16 16:25:00,event_stage_date_window
+2091947,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-16 15:30:00,event_stage_date_window
+2091951,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-16 13:15:00,event_stage_date_window
+2091946,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-16 13:10:00,event_stage_date_window
+2091952,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-16 11:00:00,event_stage_date_window
+2091953,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-16 11:00:00,event_stage_date_window
+2084953,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-15 19:15:00,event_stage_date_window
+2084954,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-15 18:00:00,event_stage_date_window
+2084956,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-15 16:15:00,event_stage_date_window
+2084955,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-15 16:05:00,event_stage_date_window
+2084957,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-15 13:45:00,event_stage_date_window
+2084959,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-15 11:00:00,event_stage_date_window
+2084960,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-15 11:00:00,event_stage_date_window
+2054268,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-14 19:50:00,event_stage_date_window
+2053952,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-14 17:20:00,event_stage_date_window
+2053951,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-14 17:15:00,event_stage_date_window
+2053953,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-14 15:15:00,event_stage_date_window
+2053954,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-14 15:10:00,event_stage_date_window
+2053955,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-14 13:20:00,event_stage_date_window
+2053956,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-14 11:45:00,event_stage_date_window
+2053957,pgl_cluj_napoca_2025_group_stage,PGL Cluj-Napoca 2025,2025-02-14 11:00:00,event_stage_date_window
+2043075,iem_katowice_2025_playoffs,IEM Katowice 2025,2025-02-09 19:00:00,event_stage_date_window
+2036148,iem_katowice_2025_playoffs,IEM Katowice 2025,2025-02-08 21:00:00,event_stage_date_window
+2035615,iem_katowice_2025_playoffs,IEM Katowice 2025,2025-02-08 17:45:00,event_stage_date_window
+2016476,iem_katowice_2025_playoffs,IEM Katowice 2025,2025-02-07 21:20:00,event_stage_date_window
+2016186,iem_katowice_2025_playoffs,IEM Katowice 2025,2025-02-07 17:45:00,event_stage_date_window
+2014571,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-04 20:45:00,event_stage_date_window
+2009095,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-04 20:30:00,event_stage_date_window
+2002555,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-04 18:00:00,event_stage_date_window
+2009960,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-04 18:00:00,event_stage_date_window
+2009093,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-04 15:30:00,event_stage_date_window
+2009094,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-04 15:30:00,event_stage_date_window
+2002557,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-03 21:45:00,event_stage_date_window
+2002556,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-03 21:40:00,event_stage_date_window
+2000377,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-03 18:00:00,event_stage_date_window
+2000378,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-03 18:00:00,event_stage_date_window
+2000919,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-03 15:30:00,event_stage_date_window
+2000920,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-03 15:30:00,event_stage_date_window
+1994812,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-02 22:30:00,event_stage_date_window
+1994814,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-02 21:10:00,event_stage_date_window
+1994815,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-02 18:45:00,event_stage_date_window
+1994813,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-02 18:00:00,event_stage_date_window
+1988983,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-02 15:30:00,event_stage_date_window
+1988986,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-02 15:30:00,event_stage_date_window
+1988985,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-01 21:00:00,event_stage_date_window
+1988984,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-01 20:40:00,event_stage_date_window
+1988987,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-01 18:00:00,event_stage_date_window
+1988990,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-01 18:00:00,event_stage_date_window
+1988988,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-01 15:30:00,event_stage_date_window
+1988989,iem_katowice_2025_group_stage,IEM Katowice 2025,2025-02-01 15:30:00,event_stage_date_window
+1981583,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-31 20:45:00,event_stage_date_window
+1987643,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-31 20:30:00,event_stage_date_window
+1981582,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-31 18:45:00,event_stage_date_window
+1982394,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-31 18:00:00,event_stage_date_window
+1975230,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-31 15:30:00,event_stage_date_window
+1976201,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-31 15:30:00,event_stage_date_window
+1976200,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-30 21:10:00,event_stage_date_window
+1975231,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-30 20:30:00,event_stage_date_window
+1974306,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-30 18:00:00,event_stage_date_window
+1974308,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-30 18:00:00,event_stage_date_window
+1974305,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-30 15:30:00,event_stage_date_window
+1974307,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-30 15:30:00,event_stage_date_window
+1882256,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-29 20:55:00,event_stage_date_window
+1882255,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-29 20:00:00,event_stage_date_window
+1882249,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-29 18:15:00,event_stage_date_window
+1882250,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-29 17:35:00,event_stage_date_window
+1882251,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-29 15:00:00,event_stage_date_window
+1882253,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-29 15:00:00,event_stage_date_window
+1882252,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-29 12:30:00,event_stage_date_window
+1882254,iem_katowice_2025_stage_1,IEM Katowice 2025,2025-01-29 12:30:00,event_stage_date_window
+1945134,blast_bounty_spring_2025_finals,BLAST Bounty Spring 2025,2025-01-26 18:00:00,event_stage_date_window
+1938218,blast_bounty_spring_2025_finals,BLAST Bounty Spring 2025,2025-01-25 22:00:00,event_stage_date_window
+1938219,blast_bounty_spring_2025_finals,BLAST Bounty Spring 2025,2025-01-25 18:00:00,event_stage_date_window
+1920854,blast_bounty_spring_2025_finals,BLAST Bounty Spring 2025,2025-01-24 21:15:00,event_stage_date_window
+1920855,blast_bounty_spring_2025_finals,BLAST Bounty Spring 2025,2025-01-24 18:00:00,event_stage_date_window
+1920856,blast_bounty_spring_2025_finals,BLAST Bounty Spring 2025,2025-01-23 21:00:00,event_stage_date_window
+1920857,blast_bounty_spring_2025_finals,BLAST Bounty Spring 2025,2025-01-23 18:00:00,event_stage_date_window
