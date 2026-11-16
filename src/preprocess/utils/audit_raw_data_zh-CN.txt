@@ -1,0 +1,965 @@
+
+=== cs2_all_tiers_games.csv: 24,001 行 × 98 列 ===
+字段: match_id, game_id, tournament, team1_id, team1, team2_id, team2, score1_match, score2_match, is_total, bestOf, score1_game, score2_game, map_id, map_name, datetime, team1_win, games_played, team1_player1_id, team1_player2_id, team1_player3_id, team1_player4_id, team1_player5_id, team2_player1_id, team2_player2_id, team2_player3_id, team2_player4_id, team2_player5_id, team1_player1, team1_player2, team1_player3, team1_player4, team1_player5, team2_player1, team2_player2, team2_player3, team2_player4, team2_player5, team1_player1_kills, team1_player1_deaths, team1_player1_assists, team1_player1_adr, team1_player1_kast, team1_player1_kddiff, team1_player2_kills, team1_player2_deaths, team1_player2_assists, team1_player2_adr, team1_player2_kast, team1_player2_kddiff, team1_player3_kills, team1_player3_deaths, team1_player3_assists, team1_player3_adr, team1_player3_kast, team1_player3_kddiff, team1_player4_kills, team1_player4_deaths, team1_player4_assists, team1_player4_adr, team1_player4_kast, team1_player4_kddiff, team1_player5_kills, team1_player5_deaths, team1_player5_assists, team1_player5_adr, team1_player5_kast, team1_player5_kddiff, team2_player1_kills, team2_player1_deaths, team2_player1_assists, team2_player1_adr, team2_player1_kast, team2_player1_kddiff, team2_player2_kills, team2_player2_deaths, team2_player2_assists, team2_player2_adr, team2_player2_kast, team2_player2_kddiff, team2_player3_kills, team2_player3_deaths, team2_player3_assists, team2_player3_adr, team2_player3_kast, team2_player3_kddiff, team2_player4_kills, team2_player4_deaths, team2_player4_assists, team2_player4_adr, team2_player4_kast, team2_player4_kddiff, team2_player5_kills, team2_player5_deaths, team2_player5_assists, team2_player5_adr, team2_player5_kast, team2_player5_kddiff
+完全重复的行: 0
+缺失值标记: {'': 490314}
+is_total 分组计数: {'False': 12569, 'True': 11432}
+
+is_total=False: 12,569 行, 2,419 行受影响, 41,714 个缺失单元格
+各字段缺失单元格数（含零值计数）:
+match_id                   0
+game_id                    0
+tournament                 0
+team1_id                   0
+team1                      0
+team2_id                   0
+team2                      0
+score1_match               0
+score2_match               0
+is_total                   0
+bestOf                    21
+score1_game               35
+score2_game               35
+map_id                    90
+map_name                  90
+datetime                   0
+team1_win                  0
+games_played               0
+team1_player1_id         179
+team1_player2_id         304
+team1_player3_id         240
+team1_player4_id         234
+team1_player5_id         395
+team2_player1_id         397
+team2_player2_id         496
+team2_player3_id         514
+team2_player4_id         508
+team2_player5_id         614
+team1_player1            293
+team1_player2            423
+team1_player3            379
+team1_player4            376
+team1_player5            594
+team2_player1            544
+team2_player2            603
+team2_player3            633
+team2_player4            667
+team2_player5            854
+team1_player1_kills      293
+team1_player1_deaths     293
+team1_player1_assists    293
+team1_player1_adr        293
+team1_player1_kast       293
+team1_player1_kddiff     293
+team1_player2_kills      423
+team1_player2_deaths     423
+team1_player2_assists    423
+team1_player2_adr        423
+team1_player2_kast       423
+team1_player2_kddiff     423
+team1_player3_kills      379
+team1_player3_deaths     379
+team1_player3_assists    379
+team1_player3_adr        379
+team1_player3_kast       379
+team1_player3_kddiff     379
+team1_player4_kills      376
+team1_player4_deaths     376
+team1_player4_assists    376
+team1_player4_adr        376
+team1_player4_kast       376
+team1_player4_kddiff     376
+team1_player5_kills      594
+team1_player5_deaths     594
+team1_player5_assists    594
+team1_player5_adr        594
+team1_player5_kast       594
+team1_player5_kddiff     594
+team2_player1_kills      544
+team2_player1_deaths     544
+team2_player1_assists    544
+team2_player1_adr        544
+team2_player1_kast       544
+team2_player1_kddiff     544
+team2_player2_kills      603
+team2_player2_deaths     603
+team2_player2_assists    603
+team2_player2_adr        603
+team2_player2_kast       603
+team2_player2_kddiff     603
+team2_player3_kills      633
+team2_player3_deaths     633
+team2_player3_assists    633
+team2_player3_adr        633
+team2_player3_kast       633
+team2_player3_kddiff     633
+team2_player4_kills      667
+team2_player4_deaths     667
+team2_player4_assists    667
+team2_player4_adr        667
+team2_player4_kast       667
+team2_player4_kddiff     667
+team2_player5_kills      854
+team2_player5_deaths     854
+team2_player5_assists    854
+team2_player5_adr        854
+team2_player5_kast       854
+team2_player5_kddiff     854
+十个选手槽位的字段统计:
+  name: 5,366 个单元格, 2,344 行
+  id: 3,881 个单元格, 1,551 行
+  kills: 5,366 个单元格, 2,344 行
+  deaths: 5,366 个单元格, 2,344 行
+  assists: 5,366 个单元格, 2,344 行
+  adr: 5,366 个单元格, 2,344 行
+  kast: 5,366 个单元格, 2,344 行
+  kddiff: 5,366 个单元格, 2,344 行
+
+is_total=True: 11,432 行, 9,149 行受影响, 448,600 个缺失单元格
+各字段缺失单元格数（含零值计数）:
+match_id                    0
+game_id                  5374
+tournament                  0
+team1_id                    0
+team1                       1
+team2_id                    0
+team2                       1
+score1_match                2
+score2_match                2
+is_total                    0
+bestOf                    119
+score1_game              8547
+score2_game              8547
+map_id                   8557
+map_name                 8557
+datetime                    0
+team1_win                   1
+games_played                2
+team1_player1_id          848
+team1_player2_id          909
+team1_player3_id         1000
+team1_player4_id         1090
+team1_player5_id         1359
+team2_player1_id         1326
+team2_player2_id         1438
+team2_player3_id         1465
+team2_player4_id         1585
+team2_player5_id         1824
+team1_player1            5528
+team1_player2            5594
+team1_player3            5576
+team1_player4            5571
+team1_player5            5676
+team2_player1            5664
+team2_player2            5703
+team2_player3            5709
+team2_player4            5728
+team2_player5            5829
+team1_player1_kills      5528
+team1_player1_deaths     5528
+team1_player1_assists    5528
+team1_player1_adr        5528
+team1_player1_kast       5528
+team1_player1_kddiff     5528
+team1_player2_kills      5594
+team1_player2_deaths     5594
+team1_player2_assists    5594
+team1_player2_adr        5594
+team1_player2_kast       5594
+team1_player2_kddiff     5594
+team1_player3_kills      5576
+team1_player3_deaths     5576
+team1_player3_assists    5576
+team1_player3_adr        5576
+team1_player3_kast       5576
+team1_player3_kddiff     5576
+team1_player4_kills      5571
+team1_player4_deaths     5571
+team1_player4_assists    5571
+team1_player4_adr        5571
+team1_player4_kast       5571
+team1_player4_kddiff     5571
+team1_player5_kills      5676
+team1_player5_deaths     5676
+team1_player5_assists    5676
+team1_player5_adr        5676
+team1_player5_kast       5676
+team1_player5_kddiff     5676
+team2_player1_kills      5664
+team2_player1_deaths     5664
+team2_player1_assists    5664
+team2_player1_adr        5664
+team2_player1_kast       5664
+team2_player1_kddiff     5664
+team2_player2_kills      5703
+team2_player2_deaths     5703
+team2_player2_assists    5703
+team2_player2_adr        5703
+team2_player2_kast       5703
+team2_player2_kddiff     5703
+team2_player3_kills      5709
+team2_player3_deaths     5709
+team2_player3_assists    5709
+team2_player3_adr        5709
+team2_player3_kast       5709
+team2_player3_kddiff     5709
+team2_player4_kills      5728
+team2_player4_deaths     5728
+team2_player4_assists    5728
+team2_player4_adr        5728
+team2_player4_kast       5728
+team2_player4_kddiff     5728
+team2_player5_kills      5829
+team2_player5_deaths     5829
+team2_player5_assists    5829
+team2_player5_adr        5829
+team2_player5_kast       5829
+team2_player5_kddiff     5829
+十个选手槽位的字段统计:
+  name: 56,578 个单元格, 6,567 行
+  id: 12,844 个单元格, 3,576 行
+  kills: 56,578 个单元格, 6,567 行
+  deaths: 56,578 个单元格, 6,567 行
+  assists: 56,578 个单元格, 6,567 行
+  adr: 56,578 个单元格, 6,567 行
+  kast: 56,578 个单元格, 6,567 行
+  kddiff: 56,578 个单元格, 6,567 行
+
+=== cs2_tier1_games.csv: 12,962 行 × 98 列 ===
+字段: match_id, game_id, tournament, team1_id, team1, team2_id, team2, score1_match, score2_match, is_total, bestOf, score1_game, score2_game, map_id, map_name, datetime, team1_win, games_played, team1_player1_id, team1_player2_id, team1_player3_id, team1_player4_id, team1_player5_id, team2_player1_id, team2_player2_id, team2_player3_id, team2_player4_id, team2_player5_id, team1_player1, team1_player2, team1_player3, team1_player4, team1_player5, team2_player1, team2_player2, team2_player3, team2_player4, team2_player5, team1_player1_kills, team1_player1_deaths, team1_player1_assists, team1_player1_adr, team1_player1_kast, team1_player1_kddiff, team1_player2_kills, team1_player2_deaths, team1_player2_assists, team1_player2_adr, team1_player2_kast, team1_player2_kddiff, team1_player3_kills, team1_player3_deaths, team1_player3_assists, team1_player3_adr, team1_player3_kast, team1_player3_kddiff, team1_player4_kills, team1_player4_deaths, team1_player4_assists, team1_player4_adr, team1_player4_kast, team1_player4_kddiff, team1_player5_kills, team1_player5_deaths, team1_player5_assists, team1_player5_adr, team1_player5_kast, team1_player5_kddiff, team2_player1_kills, team2_player1_deaths, team2_player1_assists, team2_player1_adr, team2_player1_kast, team2_player1_kddiff, team2_player2_kills, team2_player2_deaths, team2_player2_assists, team2_player2_adr, team2_player2_kast, team2_player2_kddiff, team2_player3_kills, team2_player3_deaths, team2_player3_assists, team2_player3_adr, team2_player3_kast, team2_player3_kddiff, team2_player4_kills, team2_player4_deaths, team2_player4_assists, team2_player4_adr, team2_player4_kast, team2_player4_kddiff, team2_player5_kills, team2_player5_deaths, team2_player5_assists, team2_player5_adr, team2_player5_kast, team2_player5_kddiff
+完全重复的行: 0
+缺失值标记: {'': 141975}
+is_total 分组计数: {'False': 7796, 'True': 5166}
+
+is_total=False: 7,796 行, 720 行受影响, 15,631 个缺失单元格
+各字段缺失单元格数（含零值计数）:
+match_id                   0
+game_id                    0
+tournament                 0
+team1_id                   0
+team1                      0
+team2_id                   0
+team2                      0
+score1_match               0
+score2_match               0
+is_total                   0
+bestOf                     7
+score1_game               25
+score2_game               25
+map_id                    44
+map_name                  44
+datetime                   0
+team1_win                  0
+games_played               0
+team1_player1_id         116
+team1_player2_id         122
+team1_player3_id         124
+team1_player4_id         116
+team1_player5_id         161
+team2_player1_id         185
+team2_player2_id         198
+team2_player3_id         222
+team2_player4_id         215
+team2_player5_id         230
+team1_player1            129
+team1_player2            154
+team1_player3            136
+team1_player4            152
+team1_player5            209
+team2_player1            205
+team2_player2            229
+team2_player3            237
+team2_player4            237
+team2_player5            283
+team1_player1_kills      129
+team1_player1_deaths     129
+team1_player1_assists    129
+team1_player1_adr        129
+team1_player1_kast       129
+team1_player1_kddiff     129
+team1_player2_kills      154
+team1_player2_deaths     154
+team1_player2_assists    154
+team1_player2_adr        154
+team1_player2_kast       154
+team1_player2_kddiff     154
+team1_player3_kills      136
+team1_player3_deaths     136
+team1_player3_assists    136
+team1_player3_adr        136
+team1_player3_kast       136
+team1_player3_kddiff     136
+team1_player4_kills      152
+team1_player4_deaths     152
+team1_player4_assists    152
+team1_player4_adr        152
+team1_player4_kast       152
+team1_player4_kddiff     152
+team1_player5_kills      209
+team1_player5_deaths     209
+team1_player5_assists    209
+team1_player5_adr        209
+team1_player5_kast       209
+team1_player5_kddiff     209
+team2_player1_kills      205
+team2_player1_deaths     205
+team2_player1_assists    205
+team2_player1_adr        205
+team2_player1_kast       205
+team2_player1_kddiff     205
+team2_player2_kills      229
+team2_player2_deaths     229
+team2_player2_assists    229
+team2_player2_adr        229
+team2_player2_kast       229
+team2_player2_kddiff     229
+team2_player3_kills      237
+team2_player3_deaths     237
+team2_player3_assists    237
+team2_player3_adr        237
+team2_player3_kast       237
+team2_player3_kddiff     237
+team2_player4_kills      237
+team2_player4_deaths     237
+team2_player4_assists    237
+team2_player4_adr        237
+team2_player4_kast       237
+team2_player4_kddiff     237
+team2_player5_kills      283
+team2_player5_deaths     283
+team2_player5_assists    283
+team2_player5_adr        283
+team2_player5_kast       283
+team2_player5_kddiff     283
+十个选手槽位的字段统计:
+  name: 1,971 个单元格, 682 行
+  id: 1,689 个单元格, 515 行
+  kills: 1,971 个单元格, 682 行
+  deaths: 1,971 个单元格, 682 行
+  assists: 1,971 个单元格, 682 行
+  adr: 1,971 个单元格, 682 行
+  kast: 1,971 个单元格, 682 行
+  kddiff: 1,971 个单元格, 682 行
+
+is_total=True: 5,166 行, 3,614 行受影响, 126,344 个缺失单元格
+各字段缺失单元格数（含零值计数）:
+match_id                    0
+game_id                  1424
+tournament                  0
+team1_id                    0
+team1                       0
+team2_id                    0
+team2                       0
+score1_match                1
+score2_match                1
+is_total                    0
+bestOf                     80
+score1_game              3462
+score2_game              3462
+map_id                   3466
+map_name                 3466
+datetime                    0
+team1_win                   1
+games_played                1
+team1_player1_id          248
+team1_player2_id          250
+team1_player3_id          268
+team1_player4_id          284
+team1_player5_id          332
+team2_player1_id          398
+team2_player2_id          405
+team2_player3_id          415
+team2_player4_id          430
+team2_player5_id          486
+team1_player1            1498
+team1_player2            1507
+team1_player3            1504
+team1_player4            1510
+team1_player5            1539
+team2_player1            1543
+team2_player2            1555
+team2_player3            1556
+team2_player4            1557
+team2_player5            1583
+team1_player1_kills      1498
+team1_player1_deaths     1498
+team1_player1_assists    1498
+team1_player1_adr        1498
+team1_player1_kast       1498
+team1_player1_kddiff     1498
+team1_player2_kills      1507
+team1_player2_deaths     1507
+team1_player2_assists    1507
+team1_player2_adr        1507
+team1_player2_kast       1507
+team1_player2_kddiff     1507
+team1_player3_kills      1504
+team1_player3_deaths     1504
+team1_player3_assists    1504
+team1_player3_adr        1504
+team1_player3_kast       1504
+team1_player3_kddiff     1504
+team1_player4_kills      1510
+team1_player4_deaths     1510
+team1_player4_assists    1510
+team1_player4_adr        1510
+team1_player4_kast       1510
+team1_player4_kddiff     1510
+team1_player5_kills      1539
+team1_player5_deaths     1539
+team1_player5_assists    1539
+team1_player5_adr        1539
+team1_player5_kast       1539
+team1_player5_kddiff     1539
+team2_player1_kills      1543
+team2_player1_deaths     1543
+team2_player1_assists    1543
+team2_player1_adr        1543
+team2_player1_kast       1543
+team2_player1_kddiff     1543
+team2_player2_kills      1555
+team2_player2_deaths     1555
+team2_player2_assists    1555
+team2_player2_adr        1555
+team2_player2_kast       1555
+team2_player2_kddiff     1555
+team2_player3_kills      1556
+team2_player3_deaths     1556
+team2_player3_assists    1556
+team2_player3_adr        1556
+team2_player3_kast       1556
+team2_player3_kddiff     1556
+team2_player4_kills      1557
+team2_player4_deaths     1557
+team2_player4_assists    1557
+team2_player4_adr        1557
+team2_player4_kast       1557
+team2_player4_kddiff     1557
+team2_player5_kills      1583
+team2_player5_deaths     1583
+team2_player5_assists    1583
+team2_player5_adr        1583
+team2_player5_kast       1583
+team2_player5_kddiff     1583
+十个选手槽位的字段统计:
+  name: 15,352 个单元格, 1,797 行
+  id: 3,516 个单元格, 960 行
+  kills: 15,352 个单元格, 1,797 行
+  deaths: 15,352 个单元格, 1,797 行
+  assists: 15,352 个单元格, 1,797 行
+  adr: 15,352 个单元格, 1,797 行
+  kast: 15,352 个单元格, 1,797 行
+  kddiff: 15,352 个单元格, 1,797 行
+
+=== cs2_tier2_games.csv: 9,635 行 × 98 列 ===
+字段: match_id, game_id, tournament, team1_id, team1, team2_id, team2, score1_match, score2_match, is_total, bestOf, score1_game, score2_game, map_id, map_name, datetime, team1_win, games_played, team1_player1_id, team1_player2_id, team1_player3_id, team1_player4_id, team1_player5_id, team2_player1_id, team2_player2_id, team2_player3_id, team2_player4_id, team2_player5_id, team1_player1, team1_player2, team1_player3, team1_player4, team1_player5, team2_player1, team2_player2, team2_player3, team2_player4, team2_player5, team1_player1_kills, team1_player1_deaths, team1_player1_assists, team1_player1_adr, team1_player1_kast, team1_player1_kddiff, team1_player2_kills, team1_player2_deaths, team1_player2_assists, team1_player2_adr, team1_player2_kast, team1_player2_kddiff, team1_player3_kills, team1_player3_deaths, team1_player3_assists, team1_player3_adr, team1_player3_kast, team1_player3_kddiff, team1_player4_kills, team1_player4_deaths, team1_player4_assists, team1_player4_adr, team1_player4_kast, team1_player4_kddiff, team1_player5_kills, team1_player5_deaths, team1_player5_assists, team1_player5_adr, team1_player5_kast, team1_player5_kddiff, team2_player1_kills, team2_player1_deaths, team2_player1_assists, team2_player1_adr, team2_player1_kast, team2_player1_kddiff, team2_player2_kills, team2_player2_deaths, team2_player2_assists, team2_player2_adr, team2_player2_kast, team2_player2_kddiff, team2_player3_kills, team2_player3_deaths, team2_player3_assists, team2_player3_adr, team2_player3_kast, team2_player3_kddiff, team2_player4_kills, team2_player4_deaths, team2_player4_assists, team2_player4_adr, team2_player4_kast, team2_player4_kddiff, team2_player5_kills, team2_player5_deaths, team2_player5_assists, team2_player5_adr, team2_player5_kast, team2_player5_kddiff
+完全重复的行: 0
+缺失值标记: {'': 289425}
+is_total 分组计数: {'True': 5358, 'False': 4277}
+
+is_total=False: 4,277 行, 1,529 行受影响, 22,530 个缺失单元格
+各字段缺失单元格数（含零值计数）:
+match_id                   0
+game_id                    0
+tournament                 0
+team1_id                   0
+team1                      0
+team2_id                   0
+team2                      0
+score1_match               0
+score2_match               0
+is_total                   0
+bestOf                    14
+score1_game                9
+score2_game                9
+map_id                    40
+map_name                  40
+datetime                   0
+team1_win                  0
+games_played               0
+team1_player1_id          52
+team1_player2_id         162
+team1_player3_id         104
+team1_player4_id          96
+team1_player5_id         209
+team2_player1_id         179
+team2_player2_id         253
+team2_player3_id         257
+team2_player4_id         236
+team2_player5_id         325
+team1_player1            143
+team1_player2            241
+team1_player3            215
+team1_player4            190
+team1_player5            344
+team2_player1            296
+team2_player2            315
+team2_player3            347
+team2_player4            351
+team2_player5            493
+team1_player1_kills      143
+team1_player1_deaths     143
+team1_player1_assists    143
+team1_player1_adr        143
+team1_player1_kast       143
+team1_player1_kddiff     143
+team1_player2_kills      241
+team1_player2_deaths     241
+team1_player2_assists    241
+team1_player2_adr        241
+team1_player2_kast       241
+team1_player2_kddiff     241
+team1_player3_kills      215
+team1_player3_deaths     215
+team1_player3_assists    215
+team1_player3_adr        215
+team1_player3_kast       215
+team1_player3_kddiff     215
+team1_player4_kills      190
+team1_player4_deaths     190
+team1_player4_assists    190
+team1_player4_adr        190
+team1_player4_kast       190
+team1_player4_kddiff     190
+team1_player5_kills      344
+team1_player5_deaths     344
+team1_player5_assists    344
+team1_player5_adr        344
+team1_player5_kast       344
+team1_player5_kddiff     344
+team2_player1_kills      296
+team2_player1_deaths     296
+team2_player1_assists    296
+team2_player1_adr        296
+team2_player1_kast       296
+team2_player1_kddiff     296
+team2_player2_kills      315
+team2_player2_deaths     315
+team2_player2_assists    315
+team2_player2_adr        315
+team2_player2_kast       315
+team2_player2_kddiff     315
+team2_player3_kills      347
+team2_player3_deaths     347
+team2_player3_assists    347
+team2_player3_adr        347
+team2_player3_kast       347
+team2_player3_kddiff     347
+team2_player4_kills      351
+team2_player4_deaths     351
+team2_player4_assists    351
+team2_player4_adr        351
+team2_player4_kast       351
+team2_player4_kddiff     351
+team2_player5_kills      493
+team2_player5_deaths     493
+team2_player5_assists    493
+team2_player5_adr        493
+team2_player5_kast       493
+team2_player5_kddiff     493
+十个选手槽位的字段统计:
+  name: 2,935 个单元格, 1,496 行
+  id: 1,873 个单元格, 931 行
+  kills: 2,935 个单元格, 1,496 行
+  deaths: 2,935 个单元格, 1,496 行
+  assists: 2,935 个单元格, 1,496 行
+  adr: 2,935 个单元格, 1,496 行
+  kast: 2,935 个单元格, 1,496 行
+  kddiff: 2,935 个单元格, 1,496 行
+
+is_total=True: 5,358 行, 4,720 行受影响, 266,895 个缺失单元格
+各字段缺失单元格数（含零值计数）:
+match_id                    0
+game_id                  3273
+tournament                  0
+team1_id                    0
+team1                       1
+team2_id                    0
+team2                       1
+score1_match                1
+score2_match                1
+is_total                    0
+bestOf                     38
+score1_game              4323
+score2_game              4323
+map_id                   4328
+map_name                 4328
+datetime                    0
+team1_win                   0
+games_played                1
+team1_player1_id          363
+team1_player2_id          451
+team1_player3_id          498
+team1_player4_id          542
+team1_player5_id          746
+team2_player1_id          643
+team2_player2_id          751
+team2_player3_id          773
+team2_player4_id          839
+team2_player5_id          977
+team1_player1            3343
+team1_player2            3396
+team1_player3            3382
+team1_player4            3367
+team1_player5            3442
+team2_player1            3424
+team2_player2            3443
+team2_player3            3453
+team2_player4            3459
+team2_player5            3533
+team1_player1_kills      3343
+team1_player1_deaths     3343
+team1_player1_assists    3343
+team1_player1_adr        3343
+team1_player1_kast       3343
+team1_player1_kddiff     3343
+team1_player2_kills      3396
+team1_player2_deaths     3396
+team1_player2_assists    3396
+team1_player2_adr        3396
+team1_player2_kast       3396
+team1_player2_kddiff     3396
+team1_player3_kills      3382
+team1_player3_deaths     3382
+team1_player3_assists    3382
+team1_player3_adr        3382
+team1_player3_kast       3382
+team1_player3_kddiff     3382
+team1_player4_kills      3367
+team1_player4_deaths     3367
+team1_player4_assists    3367
+team1_player4_adr        3367
+team1_player4_kast       3367
+team1_player4_kddiff     3367
+team1_player5_kills      3442
+team1_player5_deaths     3442
+team1_player5_assists    3442
+team1_player5_adr        3442
+team1_player5_kast       3442
+team1_player5_kddiff     3442
+team2_player1_kills      3424
+team2_player1_deaths     3424
+team2_player1_assists    3424
+team2_player1_adr        3424
+team2_player1_kast       3424
+team2_player1_kddiff     3424
+team2_player2_kills      3443
+team2_player2_deaths     3443
+team2_player2_assists    3443
+team2_player2_adr        3443
+team2_player2_kast       3443
+team2_player2_kddiff     3443
+team2_player3_kills      3453
+team2_player3_deaths     3453
+team2_player3_assists    3453
+team2_player3_adr        3453
+team2_player3_kast       3453
+team2_player3_kddiff     3453
+team2_player4_kills      3459
+team2_player4_deaths     3459
+team2_player4_assists    3459
+team2_player4_adr        3459
+team2_player4_kast       3459
+team2_player4_kddiff     3459
+team2_player5_kills      3533
+team2_player5_deaths     3533
+team2_player5_assists    3533
+team2_player5_adr        3533
+team2_player5_kast       3533
+team2_player5_kddiff     3533
+十个选手槽位的字段统计:
+  name: 34,242 个单元格, 4,015 行
+  id: 6,583 个单元格, 2,111 行
+  kills: 34,242 个单元格, 4,015 行
+  deaths: 34,242 个单元格, 4,015 行
+  assists: 34,242 个单元格, 4,015 行
+  adr: 34,242 个单元格, 4,015 行
+  kast: 34,242 个单元格, 4,015 行
+  kddiff: 34,242 个单元格, 4,015 行
+
+=== cs2_tier3_games.csv: 1,404 行 × 98 列 ===
+字段: match_id, game_id, tournament, team1_id, team1, team2_id, team2, score1_match, score2_match, is_total, bestOf, score1_game, score2_game, map_id, map_name, datetime, team1_win, games_played, team1_player1_id, team1_player2_id, team1_player3_id, team1_player4_id, team1_player5_id, team2_player1_id, team2_player2_id, team2_player3_id, team2_player4_id, team2_player5_id, team1_player1, team1_player2, team1_player3, team1_player4, team1_player5, team2_player1, team2_player2, team2_player3, team2_player4, team2_player5, team1_player1_kills, team1_player1_deaths, team1_player1_assists, team1_player1_adr, team1_player1_kast, team1_player1_kddiff, team1_player2_kills, team1_player2_deaths, team1_player2_assists, team1_player2_adr, team1_player2_kast, team1_player2_kddiff, team1_player3_kills, team1_player3_deaths, team1_player3_assists, team1_player3_adr, team1_player3_kast, team1_player3_kddiff, team1_player4_kills, team1_player4_deaths, team1_player4_assists, team1_player4_adr, team1_player4_kast, team1_player4_kddiff, team1_player5_kills, team1_player5_deaths, team1_player5_assists, team1_player5_adr, team1_player5_kast, team1_player5_kddiff, team2_player1_kills, team2_player1_deaths, team2_player1_assists, team2_player1_adr, team2_player1_kast, team2_player1_kddiff, team2_player2_kills, team2_player2_deaths, team2_player2_assists, team2_player2_adr, team2_player2_kast, team2_player2_kddiff, team2_player3_kills, team2_player3_deaths, team2_player3_assists, team2_player3_adr, team2_player3_kast, team2_player3_kddiff, team2_player4_kills, team2_player4_deaths, team2_player4_assists, team2_player4_adr, team2_player4_kast, team2_player4_kddiff, team2_player5_kills, team2_player5_deaths, team2_player5_assists, team2_player5_adr, team2_player5_kast, team2_player5_kddiff
+完全重复的行: 0
+缺失值标记: {'': 58914}
+is_total 分组计数: {'True': 908, 'False': 496}
+
+is_total=False: 496 行, 170 行受影响, 3,553 个缺失单元格
+各字段缺失单元格数（含零值计数）:
+match_id                  0
+game_id                   0
+tournament                0
+team1_id                  0
+team1                     0
+team2_id                  0
+team2                     0
+score1_match              0
+score2_match              0
+is_total                  0
+bestOf                    0
+score1_game               1
+score2_game               1
+map_id                    6
+map_name                  6
+datetime                  0
+team1_win                 0
+games_played              0
+team1_player1_id         11
+team1_player2_id         20
+team1_player3_id         12
+team1_player4_id         22
+team1_player5_id         25
+team2_player1_id         33
+team2_player2_id         45
+team2_player3_id         35
+team2_player4_id         57
+team2_player5_id         59
+team1_player1            21
+team1_player2            28
+team1_player3            28
+team1_player4            34
+team1_player5            41
+team2_player1            43
+team2_player2            59
+team2_player3            49
+team2_player4            79
+team2_player5            78
+team1_player1_kills      21
+team1_player1_deaths     21
+team1_player1_assists    21
+team1_player1_adr        21
+team1_player1_kast       21
+team1_player1_kddiff     21
+team1_player2_kills      28
+team1_player2_deaths     28
+team1_player2_assists    28
+team1_player2_adr        28
+team1_player2_kast       28
+team1_player2_kddiff     28
+team1_player3_kills      28
+team1_player3_deaths     28
+team1_player3_assists    28
+team1_player3_adr        28
+team1_player3_kast       28
+team1_player3_kddiff     28
+team1_player4_kills      34
+team1_player4_deaths     34
+team1_player4_assists    34
+team1_player4_adr        34
+team1_player4_kast       34
+team1_player4_kddiff     34
+team1_player5_kills      41
+team1_player5_deaths     41
+team1_player5_assists    41
+team1_player5_adr        41
+team1_player5_kast       41
+team1_player5_kddiff     41
+team2_player1_kills      43
+team2_player1_deaths     43
+team2_player1_assists    43
+team2_player1_adr        43
+team2_player1_kast       43
+team2_player1_kddiff     43
+team2_player2_kills      59
+team2_player2_deaths     59
+team2_player2_assists    59
+team2_player2_adr        59
+team2_player2_kast       59
+team2_player2_kddiff     59
+team2_player3_kills      49
+team2_player3_deaths     49
+team2_player3_assists    49
+team2_player3_adr        49
+team2_player3_kast       49
+team2_player3_kddiff     49
+team2_player4_kills      79
+team2_player4_deaths     79
+team2_player4_assists    79
+team2_player4_adr        79
+team2_player4_kast       79
+team2_player4_kddiff     79
+team2_player5_kills      78
+team2_player5_deaths     78
+team2_player5_assists    78
+team2_player5_adr        78
+team2_player5_kast       78
+team2_player5_kddiff     78
+十个选手槽位的字段统计:
+  name: 460 个单元格, 166 行
+  id: 319 个单元格, 105 行
+  kills: 460 个单元格, 166 行
+  deaths: 460 个单元格, 166 行
+  assists: 460 个单元格, 166 行
+  adr: 460 个单元格, 166 行
+  kast: 460 个单元格, 166 行
+  kddiff: 460 个单元格, 166 行
+
+is_total=True: 908 行, 815 行受影响, 55,361 个缺失单元格
+各字段缺失单元格数（含零值计数）:
+match_id                   0
+game_id                  677
+tournament                 0
+team1_id                   0
+team1                      0
+team2_id                   0
+team2                      0
+score1_match               0
+score2_match               0
+is_total                   0
+bestOf                     1
+score1_game              762
+score2_game              762
+map_id                   763
+map_name                 763
+datetime                   0
+team1_win                  0
+games_played               0
+team1_player1_id         237
+team1_player2_id         208
+team1_player3_id         234
+team1_player4_id         264
+team1_player5_id         281
+team2_player1_id         285
+team2_player2_id         282
+team2_player3_id         277
+team2_player4_id         316
+team2_player5_id         361
+team1_player1            687
+team1_player2            691
+team1_player3            690
+team1_player4            694
+team1_player5            695
+team2_player1            697
+team2_player2            705
+team2_player3            700
+team2_player4            712
+team2_player5            713
+team1_player1_kills      687
+team1_player1_deaths     687
+team1_player1_assists    687
+team1_player1_adr        687
+team1_player1_kast       687
+team1_player1_kddiff     687
+team1_player2_kills      691
+team1_player2_deaths     691
+team1_player2_assists    691
+team1_player2_adr        691
+team1_player2_kast       691
+team1_player2_kddiff     691
+team1_player3_kills      690
+team1_player3_deaths     690
+team1_player3_assists    690
+team1_player3_adr        690
+team1_player3_kast       690
+team1_player3_kddiff     690
+team1_player4_kills      694
+team1_player4_deaths     694
+team1_player4_assists    694
+team1_player4_adr        694
+team1_player4_kast       694
+team1_player4_kddiff     694
+team1_player5_kills      695
+team1_player5_deaths     695
+team1_player5_assists    695
+team1_player5_adr        695
+team1_player5_kast       695
+team1_player5_kddiff     695
+team2_player1_kills      697
+team2_player1_deaths     697
+team2_player1_assists    697
+team2_player1_adr        697
+team2_player1_kast       697
+team2_player1_kddiff     697
+team2_player2_kills      705
+team2_player2_deaths     705
+team2_player2_assists    705
+team2_player2_adr        705
+team2_player2_kast       705
+team2_player2_kddiff     705
+team2_player3_kills      700
+team2_player3_deaths     700
+team2_player3_assists    700
+team2_player3_adr        700
+team2_player3_kast       700
+team2_player3_kddiff     700
+team2_player4_kills      712
+team2_player4_deaths     712
+team2_player4_assists    712
+team2_player4_adr        712
+team2_player4_kast       712
+team2_player4_kddiff     712
+team2_player5_kills      713
+team2_player5_deaths     713
+team2_player5_assists    713
+team2_player5_adr        713
+team2_player5_kast       713
+team2_player5_kddiff     713
+十个选手槽位的字段统计:
+  name: 6,984 个单元格, 755 行
+  id: 2,745 个单元格, 505 行
+  kills: 6,984 个单元格, 755 行
+  deaths: 6,984 个单元格, 755 行
+  assists: 6,984 个单元格, 755 行
+  adr: 6,984 个单元格, 755 行
+  kast: 6,984 个单元格, 755 行
+  kddiff: 6,984 个单元格, 755 行
+
+=== players.csv: 1,569 行 × 2 列 ===
+字段: player_id, player_name
+完全重复的行: 0
+缺失值标记: {'': 226}
+重复的非空键: 0
+各字段缺失单元格数: {'player_id': 0, 'player_name': 226}
+受影响的键（最多 10 个）: ['10', '1005', '1035', '105', '1097', '1101', '1117', '121', '1295', '1299']
+
+=== teams.csv: 22,856 行 × 2 列 ===
+字段: team_id, team_name
+完全重复的行: 0
+缺失值标记: {'': 2}
+重复的非空键: 0
+各字段缺失单元格数: {'team_id': 0, 'team_name': 2}
+受影响的键（最多 10 个）: ['234049', '234050']
+
+=== tournaments.csv: 402 行 × 1 列 ===
+字段: tournament
+完全重复的行: 0
+缺失值标记: {}
+重复的非空键: 0
+各字段缺失单元格数: {'tournament': 0}
+
+四个比赛文件的字段及顺序一致: True
+全档位文件等于三个档位文件合并（计入重复行次数）: True
+
+=== Tier 1 地图检查 ===
+重复的非空 game_id: 0
+日期范围: 2023-10-27 11:00:00 至 2026-11-07 12:45:00
+缺失或无法解析的时间戳: 0
+地图间共享时间戳的系列赛: 2868
+bestOf 值分布: {'3.0': 5409, '3': 1534, '1.0': 536, '5.0': 161, '5': 78, '1': 71, nan: 7}
+比分无效或缺失的地图: 25
+缺少地图 ID 或名称的地图: 44
+地图标识和至少一方比分缺失的地图: 25
+map_id 和 map_name 仅缺一项的行: 0
+只有一方地图比分缺失的行: 0
+team1_win 与有效地图比分不一致的行: 296
+标识和比分可用的地图: 7752
+选手 ID 和五项表现均齐全的可用地图: 7082
+按年份统计选手数据覆盖情况（incomplete 为不完整，complete 为完整）:
+col_0     incomplete  complete
+datetime
+2023              10       242
+2024             421      2259
+2025             124      2445
+2026             127      2168
+显示名与六项表现是否在同一批槽位缺失: True
+有选手 ID 但缺击杀数的槽位: 282
+有击杀数但缺选手 ID 的槽位: 0
+id: 0 个观测零值, 0 个无效数值单元格, 范围 [1.0, 29604.0]
+kills: 6 个观测零值, 0 个无效数值单元格, 范围 [0.0, 58.0]
+deaths: 0 个观测零值, 0 个无效数值单元格, 范围 [1.0, 53.0]
+assists: 1,316 个观测零值, 0 个无效数值单元格, 范围 [0.0, 28.0]
+adr: 0 个观测零值, 0 个无效数值单元格, 范围 [12.1, 177.3]
+kast: 0 个观测零值, 0 个无效数值单元格, 范围 [13.3, 100.0]
+kddiff: 4,717 个观测零值, 0 个无效数值单元格, 范围 [-22.0, 27.0]
+players.csv: 0 个未匹配的 Tier 1 非空键
+teams.csv: 0 个未匹配的 Tier 1 非空键
+tournaments.csv: 0 个未匹配的 Tier 1 非空键
