@@ -340,6 +340,9 @@ source = { virtual = "." }
 dependencies = [
     { name = "kagglehub", version = "1.0.2", source = { registry = "https://pypi.org/simple" }, extra = ["pandas-datasets"], marker = "python_full_version < '3.11'" },
     { name = "kagglehub", version = "1.0.3", source = { registry = "https://pypi.org/simple" }, extra = ["pandas-datasets"], marker = "python_full_version >= '3.11'" },
+    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
+    { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "pandas", version = "2.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "pandas", version = "3.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
 ]
@@ -353,6 +356,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "kagglehub", extras = ["pandas-datasets"] },
+    { name = "numpy" },
     { name = "pandas" },
 ]
 
