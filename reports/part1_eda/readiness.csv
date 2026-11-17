@@ -1,0 +1,10 @@
+question,topic,readiness,limitation
+E1,BO3 sweep / full length,ready_with_status_proxy,Final score and format; no independently verified default/forfeit status.
+E2,Map round margins,ready_for_exploration,Recorded-pool comparisons; all-available patch versions remain unknown.
+E3,Overtime rate and length,partial,OT blocks and rounds are available; elapsed minutes and phase timestamps are absent.
+E4,Map occurrence / picks,partial,Occurrence and complete-series exposure are available; active picks require veto records.
+E5,Five-role performance,provisional_labels,Plan roles are derived without treating AWPer as a duty profile. Labels remain retrospective team-period estimates.
+E6,Player profiles / radar,ready_with_participation_assumption,Fixed-window counts and CIs; per-player participation rounds are inferred from full-map rounds.
+E7,Stage performance,partial,Broad stage comparisons and within-player/event pairs; Swiss formats and QF/SF/final rounds are not verified.
+E8,Role diversity and KDA,provisional_labels,Observed duty-label entropy can be described; actual per-map role changes are unverified.
+E9,Same-role opposing performance,provisional_labels,Same-map comparisons use period labels; no direct duel records or stable-skill conclusions.

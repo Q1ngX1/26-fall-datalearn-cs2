@@ -1,0 +1,11 @@
+family,test,estimate,p_raw,n,events,status,ci_low,ci_high,p_holm
+map_margin,global,,0.6589502694213816,2409,37,exploratory_conditional_on_pool_metadata,,,1.0
+map_margin,Dust2 vs Ancient,0.18970422252781094,0.3588851345466275,2409,37,exploratory_conditional_on_pool_metadata,-0.22427086884293307,0.603679313898555,1.0
+map_margin,Inferno vs Ancient,0.11219364597051952,0.5930096619046269,2409,37,exploratory_conditional_on_pool_metadata,-0.30973344716692397,0.534120739107963,1.0
+map_margin,Mirage vs Ancient,-0.0022333976386531146,0.9885432153159673,2409,37,exploratory_conditional_on_pool_metadata,-0.3154900794363225,0.3110232841590163,1.0
+map_margin,Nuke vs Ancient,0.2697323526751636,0.3490732995856012,2409,37,exploratory_conditional_on_pool_metadata,-0.30686019651552054,0.8463249018658477,1.0
+map_overtime,global,,0.8509732355972419,2409,37,exploratory_conditional_on_pool_metadata,,,1.0
+map_overtime,Dust2 vs Ancient,-0.09209617490358807,0.6863659946412162,2409,37,exploratory_conditional_on_pool_metadata,-0.5391218150408423,0.35492946523366614,1.0
+map_overtime,Inferno vs Ancient,0.05576724080310849,0.8000506676456653,2409,37,exploratory_conditional_on_pool_metadata,-0.3757754121610799,0.48730989376729694,1.0
+map_overtime,Mirage vs Ancient,0.00819230965259806,0.964280223556032,2409,37,exploratory_conditional_on_pool_metadata,-0.35035018391804806,0.36673480322324414,1.0
+map_overtime,Nuke vs Ancient,-0.16258268486408334,0.503629821800305,2409,37,exploratory_conditional_on_pool_metadata,-0.6390498674365392,0.3138844977083725,1.0

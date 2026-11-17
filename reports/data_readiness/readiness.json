@@ -1,0 +1,110 @@
+{
+  "source_release_commit": "4194a27b74a53309275aee6dd0ca6b5251b037c5",
+  "development_end_exclusive": "2026-07-01 00:00:00+00:00",
+  "status": "core_tables_passed_metadata_partially_ready",
+  "checks": {
+    "map_keys_and_repaired_scores_match_frozen_features": true,
+    "canonical_map_targets_match_current_scores": true,
+    "one_player_row_per_map_identity": true,
+    "all_maps_have_ten_player_slots": true,
+    "all_target_scores_follow_MR12_MR3": true,
+    "one_stage_mapping_per_map_observed_series": true,
+    "historical_roles_remain_outside_predictor_matrix": true
+  },
+  "coverage": {
+    "development_maps": 2946,
+    "development_series_with_maps": 1368,
+    "development_selected_series_including_summaries": 1409,
+    "player_maps": 29460,
+    "distinct_players": 404,
+    "events": 37,
+    "player_maps_all_four_metrics_valid": 29447,
+    "zero_death_ratios_undefined": 0,
+    "plan_primary_role_counts": {
+      "Rifler": 10422,
+      "IGL": 5816,
+      "unknown": 5269,
+      "Lurker": 3737,
+      "Support": 2467,
+      "Entry": 1749
+    },
+    "role_map_verified": 0,
+    "maps_stage_dates_source_checked": 536,
+    "maps_stage_dates_inferred": 2410,
+    "stage_records_all_periods": 98,
+    "stage_records_provisional": 98
+  },
+  "input_sha256": {
+    "src/align_match/output/tier1_games_aligned.csv": "69a39b25b864fa2f8b3972d84dd30ebd4653929bb0f0d65c6f64626bcc6e93a3",
+    "src/preprocess/output/tier1_games_cleaned.csv": "d6f0d0f9997da5154c7f551da8da7c1390e4c86cebe3ec312e1668c095873e34",
+    "src/preprocess/output/tier1_series_cleaned.csv": "ef2e583742a97342c9cab0c2f582b7df7c2c5fb8620e768b47855f56eea2af9f",
+    "data/prepared/eda_maps.csv": "ce8b74138b500eecf1074c83b5f5e4dc0c8db54524275fbf3bf2f269774de490",
+    "data/prepared/eda_series.csv": "e692ee406c4b2b57cdb76ade1e41cb21dea00a968876687d069b445c8f42a6fa",
+    "data/prepared/eda_player_map.csv.gz": "12bbb08245d6043535acf34933653ba6d195f8cd9613d2b184a1922c0cacc8e1",
+    "data/prepared/feature_snapshots.csv": "cb581d776503f5a079b40f17821b3aa3cb994bcea62ae91628cb841593e2615f",
+    "Ellie/event_stage_metadata.csv": "41d0963ef1dfe6cf1cc46cdb036ea4c9d63cb1f0c8a5aeaa72f13b646142fcdb",
+    "Ellie/match_stage_mapping.csv": "8e4d2dd09ade2ed73d3cf0b4df748f05db46c95074fce7a1e79b14f64df82549"
+  },
+  "scope_notes": [
+    "wanted is a retrospective appearance-selected cohort, not all Tier 1 competition",
+    "source timezone and real result publication times remain unverified",
+    "played map and recorded lineup are assumed available at prediction time",
+    "no reserved-test outcomes are summarized in this release"
+  ],
+  "questions": [
+    {
+      "question": "E1",
+      "topic": "BO3 sweep / full length",
+      "readiness": "ready_with_status_proxy",
+      "limitation": "Final score and format; no independently verified default/forfeit status."
+    },
+    {
+      "question": "E2",
+      "topic": "Map round margins",
+      "readiness": "ready_for_exploration",
+      "limitation": "Recorded-pool comparisons; all-available patch versions remain unknown."
+    },
+    {
+      "question": "E3",
+      "topic": "Overtime rate and length",
+      "readiness": "partial",
+      "limitation": "OT blocks and rounds are available; elapsed minutes and phase timestamps are absent."
+    },
+    {
+      "question": "E4",
+      "topic": "Map occurrence / picks",
+      "readiness": "partial",
+      "limitation": "Occurrence and complete-series exposure are available; active picks require veto records."
+    },
+    {
+      "question": "E5",
+      "topic": "Five-role performance",
+      "readiness": "provisional_labels",
+      "limitation": "Plan roles are derived without treating AWPer as a duty profile. Labels remain retrospective team-period estimates."
+    },
+    {
+      "question": "E6",
+      "topic": "Player profiles / radar",
+      "readiness": "ready_with_participation_assumption",
+      "limitation": "Fixed-window counts and CIs; per-player participation rounds are inferred from full-map rounds."
+    },
+    {
+      "question": "E7",
+      "topic": "Stage performance",
+      "readiness": "partial",
+      "limitation": "Broad stage comparisons and within-player/event pairs; Swiss formats and QF/SF/final rounds are not verified."
+    },
+    {
+      "question": "E8",
+      "topic": "Role diversity and KDA",
+      "readiness": "provisional_labels",
+      "limitation": "Observed duty-label entropy can be described; actual per-map role changes are unverified."
+    },
+    {
+      "question": "E9",
+      "topic": "Same-role opposing performance",
+      "readiness": "provisional_labels",
+      "limitation": "Same-map comparisons use period labels; no direct duel records or stable-skill conclusions."
+    }
+  ]
+}

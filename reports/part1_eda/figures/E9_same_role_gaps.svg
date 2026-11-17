@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1112.505pt" height="461.742359pt" viewBox="0 0 1112.505 461.742359" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 461.742359 
+L 1112.505 461.742359 
+L 1112.505 0 
+L 0 0 
+z
+" style="fill: #101820"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 371.265 411.9015 
+L 1096.665 411.9015 
+L 1096.665 45.9975 
+L 371.265 45.9975 
+z
+" style="fill: #151f29"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 484.404765 411.9015 
+L 484.404765 45.9975 
+" clip-path="url(#pad322d0353)" style="fill: none; stroke: #2c3b48; stroke-opacity: 0.8; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a7b3c0" x="484.404765" y="428.258922" transform="rotate(-0 484.404765 428.258922)">−100</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 608.502346 411.9015 
+L 608.502346 45.9975 
+" clip-path="url(#pad322d0353)" style="fill: none; stroke: #2c3b48; stroke-opacity: 0.8; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a7b3c0" x="608.502346" y="428.258922" transform="rotate(-0 608.502346 428.258922)">−50</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 732.599927 411.9015 
+L 732.599927 45.9975 
+" clip-path="url(#pad322d0353)" style="fill: none; stroke: #2c3b48; stroke-opacity: 0.8; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a7b3c0" x="732.599927" y="428.258922" transform="rotate(-0 732.599927 428.258922)">0</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 856.697508 411.9015 
+L 856.697508 45.9975 
+" clip-path="url(#pad322d0353)" style="fill: none; stroke: #2c3b48; stroke-opacity: 0.8; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a7b3c0" x="856.697508" y="428.258922" transform="rotate(-0 856.697508 428.258922)">50</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 980.795089 411.9015 
+L 980.795089 45.9975 
+" clip-path="url(#pad322d0353)" style="fill: none; stroke: #2c3b48; stroke-opacity: 0.8; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a7b3c0" x="980.795089" y="428.258922" transform="rotate(-0 980.795089 428.258922)">100</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ecf0f4" x="733.965" y="443.259781" transform="rotate(-0 733.965 443.259781)">ADR difference: source Team 1 − Team 2</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(90.125938 380.841507)">Nertz (Guy Iluz) vs blameF (Benjamin Bremer)  ·  Rifler</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(251.865 392.844242)">Inferno  ·  08 Jun 2026</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(15.84 336.957602)">BELCHONOKK (Andrey Yasinskiy) vs luchov (Luciano Herrera)  ·  Rifler</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(246.815 348.960337)">Inferno  ·  09 May 2026</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(91.50875 293.073697)">xertioN (Dorian Berman) vs LNZ (Linus Holtäng)  ·  IGL</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(244.3025 305.076432)">Ancient  ·  24 May 2026</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(53.861875 249.189792)">blameF (Benjamin Bremer) vs JOTA (Jhonatan Willian)  ·  Rifler</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(261.811875 261.192527)">Nuke  ·  02 Jun 2026</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(44.788438 205.505887)">aragornN (António Barbosa) vs Lucky (Lucas Chastang)  ·  Rifler</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(253.575938 217.508622)">Anubis  ·  29 Jan 2026</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(82.847813 161.421982)">Westmelon (Niu Zhe) vs insani (Felipe Kuratani)  ·  Rifler</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(251.865 173.424717)">Inferno  ·  04 Jun 2026</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(70.965 117.538077)">EmiliaQAQ (Junjie Tang) vs insani (Felipe Kuratani)  ·  Rifler</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(251.865 129.540812)">Inferno  ·  04 Jun 2026</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(73.666563 73.654172)">insani (Felipe Kuratani) vs xiELO (Vladislav Lysov)  ·  Rifler</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #a7b3c0" transform="translate(244.3025 85.656907)">Ancient  ·  20 May 2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 732.599927 395.2695 
+L 1013.308655 395.2695 
+L 1013.308655 369.816835 
+L 732.599927 369.816835 
+z
+" clip-path="url(#pad322d0353)" style="fill: #f0a23a"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 732.599927 351.385595 
+L 449.409247 351.385595 
+L 449.409247 325.93293 
+L 732.599927 325.93293 
+z
+" clip-path="url(#pad322d0353)" style="fill: #69acd6"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 732.599927 307.50169 
+L 1020.506315 307.50169 
+L 1020.506315 282.049025 
+L 732.599927 282.049025 
+z
+" clip-path="url(#pad322d0353)" style="fill: #f0a23a"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 732.599927 263.617785 
+L 1024.229242 263.617785 
+L 1024.229242 238.16512 
+L 732.599927 238.16512 
+z
+" clip-path="url(#pad322d0353)" style="fill: #f0a23a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 732.599927 219.73388 
+L 435.758513 219.73388 
+L 435.758513 194.281215 
+L 732.599927 194.281215 
+z
+" clip-path="url(#pad322d0353)" style="fill: #69acd6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 732.599927 175.849975 
+L 407.960655 175.849975 
+L 407.960655 150.39731 
+L 732.599927 150.39731 
+z
+" clip-path="url(#pad322d0353)" style="fill: #69acd6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 732.599927 131.96607 
+L 404.237727 131.96607 
+L 404.237727 106.513405 
+L 732.599927 106.513405 
+z
+" clip-path="url(#pad322d0353)" style="fill: #69acd6"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 732.599927 88.082165 
+L 1063.692273 88.082165 
+L 1063.692273 62.6295 
+L 732.599927 62.6295 
+z
+" clip-path="url(#pad322d0353)" style="fill: #f0a23a"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 732.599927 411.9015 
+L 732.599927 45.9975 
+" clip-path="url(#pad322d0353)" style="fill: none; stroke: #a7b3c0; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 371.265 411.9015 
+L 1096.665 411.9015 
+" style="fill: none; stroke: #2c3b48; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ecf0f4" x="371.265" y="27.9975" transform="rotate(-0 371.265 27.9975)">Largest observed same-role ADR gaps</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pad322d0353">
+   <rect x="371.265" y="45.9975" width="725.4" height="365.904"/>
+  </clipPath>
+ </defs>
+</svg>

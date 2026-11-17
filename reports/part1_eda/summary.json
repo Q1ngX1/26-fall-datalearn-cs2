@@ -1,0 +1,108 @@
+{
+  "source_release_commit": "4194a27b74a53309275aee6dd0ca6b5251b037c5",
+  "development_end_exclusive": "2026-07-01 00:00:00+00:00",
+  "maps": 2946,
+  "series": 1409,
+  "map_observed_series": 1368,
+  "player_maps": 29460,
+  "bo3": {
+    "eligible": 1200,
+    "sweeps": 713,
+    "full": 487,
+    "full_share": 0.4058333333333333,
+    "ci_low": 0.380717255256533,
+    "ci_high": 0.4295373929830451,
+    "incomplete_selected_map_series_retained": 177,
+    "excluded_non_bo3": 206,
+    "excluded_uncertain_bo3": 3
+  },
+  "largest_recorded_pool": "pool_ancient_anubis_dust2_inferno_mirage_nuke_train",
+  "common_support_maps_for_tests": [
+    "Ancient",
+    "Dust2",
+    "Inferno",
+    "Mirage",
+    "Nuke"
+  ],
+  "map_margin_min": {
+    "map": "Ancient",
+    "mean": 5.020979020979021
+  },
+  "map_margin_max": {
+    "map": "Train",
+    "mean": 5.9868421052631575
+  },
+  "ot_rate_min": {
+    "map": "Anubis",
+    "rate": 0.088
+  },
+  "ot_rate_max": {
+    "map": "Inferno",
+    "rate": 0.14673913043478262
+  },
+  "ot": {
+    "maps": 374,
+    "share": 0.12695179904955872,
+    "mean_extra_rounds": 7.778074866310161,
+    "median_extra_rounds": 6.0,
+    "p90_extra_rounds": 16.0,
+    "first_block_share": 0.7112299465240641,
+    "max_blocks": 5,
+    "real_minutes_available": false
+  },
+  "roles": {
+    "counts": {
+      "Rifler": 10422,
+      "IGL": 5816,
+      "unknown": 5269,
+      "Lurker": 3737,
+      "Support": 2467,
+      "Entry": 1749
+    },
+    "map_verified": 0,
+    "highest_group_ADR": "Entry",
+    "lowest_group_ADR": "IGL"
+  },
+  "radar": {
+    "eligible_players": 110,
+    "excluded_players": 140,
+    "window_start": "2026-04-02 00:00:00+00:00",
+    "window_end_exclusive": "2026-07-01 00:00:00+00:00",
+    "reference": "fixed eligible-player P90",
+    "selected_player_ids": [
+      "4710",
+      "28"
+    ]
+  },
+  "stage": {
+    "source_checked_date_player_maps": 5360,
+    "paired_player_events": 239,
+    "paired_players": 115,
+    "paired_events": 8,
+    "mean_ADR_difference": -2.2709709174293415,
+    "confirmatory_test_available": false
+  },
+  "diversity": {
+    "rho": 0.03210327761857195,
+    "ci_low": null,
+    "ci_high": null,
+    "valid_replicates": 1321,
+    "status": "descriptive_label_association_no_confirmatory_p_value",
+    "team_clusters": 22,
+    "inference_support": "insufficient",
+    "players": 91,
+    "players_with_multiple_labels": 1
+  },
+  "selection": {
+    "same_period_source_maps": 3757,
+    "selected_maps": 2946,
+    "same_period_retention": 0.7841362789459675,
+    "selected_event_source_maps": 2954,
+    "within_selected_events_retention": 0.997291807718348
+  },
+  "replicates": 2000,
+  "seed": 20261116,
+  "reserved_test_outcomes_examined": false,
+  "elapsed_seconds": 2.96,
+  "python": "3.12.14"
+}

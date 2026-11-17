@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "input_release_hashes_match": true,
+  "windows_style_git_checkout_hash_checks": 9,
+  "independent_EDA_denominators_and_formulas": true,
+  "same_map_cohort_for_all_models": true,
+  "independent_probability_losses": true,
+  "model_fit_states_checked": 15,
+  "independent_model_preprocessing_parameter_checks": 240,
+  "whole_series_and_label_availability_checked": true,
+  "reserved_test_scores_examined": false,
+  "notebooks": {
+    "01_eda_report.ipynb": {
+      "executed_code_cells": 17,
+      "errors": 0
+    },
+    "02_model_training.ipynb": {
+      "executed_code_cells": 8,
+      "errors": 0
+    }
+  }
+}

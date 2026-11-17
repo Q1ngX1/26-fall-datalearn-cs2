@@ -1,0 +1,103 @@
+fold,horizon,block,method,candidate_id,parameters,inner_log_loss,inner_validation_maps,inner_prefixes
+A,18m,A_core,ridge,0,"{""lambda"": 0.0001}",0.6653936253315099,561,3
+A,18m,A_core,ridge,1,"{""lambda"": 0.001}",0.6650455339127717,561,3
+A,18m,A_core,ridge,2,"{""lambda"": 0.01}",0.6637984169073212,561,3
+A,18m,A_core,ridge,3,"{""lambda"": 0.1}",0.6660920624058412,561,3
+A,18m,A_core,ridge,4,"{""lambda"": 1}",0.6778907731620308,561,3
+A,18m,A_core,ridge,5,"{""lambda"": 10}",0.6903149291722924,561,3
+B,18m,A_core,ridge,0,"{""lambda"": 0.0001}",0.6866418107213286,458,3
+B,18m,A_core,ridge,1,"{""lambda"": 0.001}",0.6862709583504363,458,3
+B,18m,A_core,ridge,2,"{""lambda"": 0.01}",0.6839314330907749,458,3
+B,18m,A_core,ridge,3,"{""lambda"": 0.1}",0.6779986634199225,458,3
+B,18m,A_core,ridge,4,"{""lambda"": 1}",0.679985707318361,458,3
+B,18m,A_core,ridge,5,"{""lambda"": 10}",0.6904502981874696,458,3
+A,18m,B_roster_form,ridge,0,"{""lambda"": 0.0001}",0.6650999585287217,561,3
+A,18m,B_roster_form,ridge,1,"{""lambda"": 0.001}",0.6645673449110668,561,3
+A,18m,B_roster_form,ridge,2,"{""lambda"": 0.01}",0.6618746574965398,561,3
+A,18m,B_roster_form,ridge,3,"{""lambda"": 0.1}",0.6600265133678923,561,3
+A,18m,B_roster_form,ridge,4,"{""lambda"": 1}",0.6715721462149493,561,3
+A,18m,B_roster_form,ridge,5,"{""lambda"": 10}",0.6887160424834347,561,3
+B,18m,B_roster_form,ridge,0,"{""lambda"": 0.0001}",0.6803155064030217,458,3
+B,18m,B_roster_form,ridge,1,"{""lambda"": 0.001}",0.6799552954181676,458,3
+B,18m,B_roster_form,ridge,2,"{""lambda"": 0.01}",0.6776820677976879,458,3
+B,18m,B_roster_form,ridge,3,"{""lambda"": 0.1}",0.6722352029834116,458,3
+B,18m,B_roster_form,ridge,4,"{""lambda"": 1}",0.6749378342773796,458,3
+B,18m,B_roster_form,ridge,5,"{""lambda"": 10}",0.6890205948981204,458,3
+A,18m,C_map,ridge,0,"{""lambda"": 0.0001}",0.6645385948304239,561,3
+A,18m,C_map,ridge,1,"{""lambda"": 0.001}",0.6640787203785833,561,3
+A,18m,C_map,ridge,2,"{""lambda"": 0.01}",0.661548837493951,561,3
+A,18m,C_map,ridge,3,"{""lambda"": 0.1}",0.6580134648027829,561,3
+A,18m,C_map,ridge,4,"{""lambda"": 1}",0.6679391786426616,561,3
+A,18m,C_map,ridge,5,"{""lambda"": 10}",0.6875852881932961,561,3
+B,18m,C_map,ridge,0,"{""lambda"": 0.0001}",0.6814590798341953,458,3
+B,18m,C_map,ridge,1,"{""lambda"": 0.001}",0.6811401181339432,458,3
+B,18m,C_map,ridge,2,"{""lambda"": 0.01}",0.6791540631159879,458,3
+B,18m,C_map,ridge,3,"{""lambda"": 0.1}",0.6739247499465639,458,3
+B,18m,C_map,ridge,4,"{""lambda"": 1}",0.6746914982706742,458,3
+B,18m,C_map,ridge,5,"{""lambda"": 10}",0.6886059812135866,458,3
+A,18m,D_available,ridge,0,"{""lambda"": 0.0001}",0.6649781971227202,561,3
+A,18m,D_available,ridge,1,"{""lambda"": 0.001}",0.6645727405958451,561,3
+A,18m,D_available,ridge,2,"{""lambda"": 0.01}",0.6620348005361487,561,3
+A,18m,D_available,ridge,3,"{""lambda"": 0.1}",0.6568672921175722,561,3
+A,18m,D_available,ridge,4,"{""lambda"": 1}",0.6671696788493705,561,3
+A,18m,D_available,ridge,5,"{""lambda"": 10}",0.6874806720279778,561,3
+B,18m,D_available,ridge,0,"{""lambda"": 0.0001}",0.6888651725072539,458,3
+B,18m,D_available,ridge,1,"{""lambda"": 0.001}",0.6884956209289719,458,3
+B,18m,D_available,ridge,2,"{""lambda"": 0.01}",0.6859023249660706,458,3
+B,18m,D_available,ridge,3,"{""lambda"": 0.1}",0.6770014703634754,458,3
+B,18m,D_available,ridge,4,"{""lambda"": 1}",0.6744813993552722,458,3
+B,18m,D_available,ridge,5,"{""lambda"": 10}",0.6884649109495468,458,3
+A,18m,C_map,logistic,0,{},0.6645947722195084,561,3
+B,18m,C_map,logistic,0,{},0.6814971523932891,458,3
+A,18m,C_map,lasso,0,"{""lambda"": 0.0001}",0.6643956617612818,561,3
+A,18m,C_map,lasso,1,"{""lambda"": 0.001}",0.6628140980253838,561,3
+A,18m,C_map,lasso,2,"{""lambda"": 0.01}",0.6595086288454731,561,3
+A,18m,C_map,lasso,3,"{""lambda"": 0.1}",0.6895366968441201,561,3
+A,18m,C_map,lasso,4,"{""lambda"": 1}",0.6931471805599454,561,3
+A,18m,C_map,lasso,5,"{""lambda"": 10}",0.6931471805599454,561,3
+B,18m,C_map,lasso,0,"{""lambda"": 0.0001}",0.6812832133757946,458,3
+B,18m,C_map,lasso,1,"{""lambda"": 0.001}",0.6795151648116955,458,3
+B,18m,C_map,lasso,2,"{""lambda"": 0.01}",0.672823558690515,458,3
+B,18m,C_map,lasso,3,"{""lambda"": 0.1}",0.6891424940603164,458,3
+B,18m,C_map,lasso,4,"{""lambda"": 1}",0.6931471805599453,458,3
+B,18m,C_map,lasso,5,"{""lambda"": 10}",0.6931471805599452,458,3
+A,18m,C_map,pca,0,"{""components"": 3, ""lambda"": 0.001}",0.659055648569734,561,3
+A,18m,C_map,pca,1,"{""components"": 3, ""lambda"": 0.01}",0.6590822213190404,561,3
+A,18m,C_map,pca,2,"{""components"": 5, ""lambda"": 0.001}",0.6575580846016688,561,3
+A,18m,C_map,pca,3,"{""components"": 5, ""lambda"": 0.01}",0.6575419906211856,561,3
+A,18m,C_map,pca,4,"{""components"": 8, ""lambda"": 0.001}",0.6557539011487085,561,3
+A,18m,C_map,pca,5,"{""components"": 8, ""lambda"": 0.01}",0.6557991851942939,561,3
+B,18m,C_map,pca,0,"{""components"": 3, ""lambda"": 0.001}",0.6721220618117021,458,3
+B,18m,C_map,pca,1,"{""components"": 3, ""lambda"": 0.01}",0.6719527985251902,458,3
+B,18m,C_map,pca,2,"{""components"": 5, ""lambda"": 0.001}",0.6740463901922071,458,3
+B,18m,C_map,pca,3,"{""components"": 5, ""lambda"": 0.01}",0.6737693905596622,458,3
+B,18m,C_map,pca,4,"{""components"": 8, ""lambda"": 0.001}",0.6749065293630027,458,3
+B,18m,C_map,pca,5,"{""components"": 8, ""lambda"": 0.01}",0.6745229055462478,458,3
+A,18m,C_map,spline,0,"{""knots"": 3, ""lambda"": 0.01}",0.659571683900235,561,3
+A,18m,C_map,spline,1,"{""knots"": 3, ""lambda"": 0.1}",0.6607103881270379,561,3
+A,18m,C_map,spline,2,"{""knots"": 4, ""lambda"": 0.01}",0.6595062235156756,561,3
+A,18m,C_map,spline,3,"{""knots"": 4, ""lambda"": 0.1}",0.6599605827306411,561,3
+B,18m,C_map,spline,0,"{""knots"": 3, ""lambda"": 0.01}",0.6728402866697227,458,3
+B,18m,C_map,spline,1,"{""knots"": 3, ""lambda"": 0.1}",0.6720042569816518,458,3
+B,18m,C_map,spline,2,"{""knots"": 4, ""lambda"": 0.01}",0.6727696107287319,458,3
+B,18m,C_map,spline,3,"{""knots"": 4, ""lambda"": 0.1}",0.671893890711516,458,3
+A,18m,C_map,rf,0,"{""depth"": 4, ""leaf"": 10, ""max_features"": ""sqrt"", ""trees"": 350}",0.6635651747134041,561,3
+A,18m,C_map,rf,1,"{""depth"": 4, ""leaf"": 20, ""max_features"": ""sqrt"", ""trees"": 350}",0.6627787812552807,561,3
+A,18m,C_map,rf,2,"{""depth"": 8, ""leaf"": 10, ""max_features"": ""sqrt"", ""trees"": 350}",0.6656803425359751,561,3
+A,18m,C_map,rf,3,"{""depth"": 8, ""leaf"": 20, ""max_features"": ""sqrt"", ""trees"": 350}",0.663577036725781,561,3
+B,18m,C_map,rf,0,"{""depth"": 4, ""leaf"": 10, ""max_features"": ""sqrt"", ""trees"": 350}",0.6685258675440149,458,3
+B,18m,C_map,rf,1,"{""depth"": 4, ""leaf"": 20, ""max_features"": ""sqrt"", ""trees"": 350}",0.6686321317286953,458,3
+B,18m,C_map,rf,2,"{""depth"": 8, ""leaf"": 10, ""max_features"": ""sqrt"", ""trees"": 350}",0.6690512812971057,458,3
+B,18m,C_map,rf,3,"{""depth"": 8, ""leaf"": 20, ""max_features"": ""sqrt"", ""trees"": 350}",0.6687575599057509,458,3
+A,18m,C_map,gb,0,"{""iterations"": 200, ""l2"": 1, ""learning_rate"": 0.05, ""leaves"": 7}",0.6610904520048537,561,3
+A,18m,C_map,gb,1,"{""iterations"": 200, ""l2"": 1, ""learning_rate"": 0.05, ""leaves"": 15}",0.6859250343613191,561,3
+A,18m,C_map,gb,2,"{""iterations"": 200, ""l2"": 1, ""learning_rate"": 0.1, ""leaves"": 7}",0.6715722379265404,561,3
+A,18m,C_map,gb,3,"{""iterations"": 200, ""l2"": 1, ""learning_rate"": 0.1, ""leaves"": 15}",0.702376631592242,561,3
+B,18m,C_map,gb,0,"{""iterations"": 200, ""l2"": 1, ""learning_rate"": 0.05, ""leaves"": 7}",0.6780124872992485,458,3
+B,18m,C_map,gb,1,"{""iterations"": 200, ""l2"": 1, ""learning_rate"": 0.05, ""leaves"": 15}",0.6898770762200118,458,3
+B,18m,C_map,gb,2,"{""iterations"": 200, ""l2"": 1, ""learning_rate"": 0.1, ""leaves"": 7}",0.689745890641767,458,3
+B,18m,C_map,gb,3,"{""iterations"": 200, ""l2"": 1, ""learning_rate"": 0.1, ""leaves"": 15}",0.6997018094184188,458,3
+final,18m,C_map,rf,0,"{""depth"": 4, ""leaf"": 10, ""max_features"": ""sqrt"", ""trees"": 350}",0.6574081926103085,550,3
+final,18m,C_map,rf,1,"{""depth"": 4, ""leaf"": 20, ""max_features"": ""sqrt"", ""trees"": 350}",0.6574257241947126,550,3
+final,18m,C_map,rf,2,"{""depth"": 8, ""leaf"": 10, ""max_features"": ""sqrt"", ""trees"": 350}",0.6503587775117381,550,3
+final,18m,C_map,rf,3,"{""depth"": 8, ""leaf"": 20, ""max_features"": ""sqrt"", ""trees"": 350}",0.6523869614966611,550,3

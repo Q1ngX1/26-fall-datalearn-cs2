@@ -1,0 +1,4 @@
+map_pool_id,mean,median,n,ci_low,ci_high,n_clusters,n_series
+pool_ancient_anubis_dust2_inferno_mirage_nuke_overpass,0.4172494172494173,0.0,429,0.3830305863023788,0.4457270889205498,12,429
+pool_ancient_anubis_dust2_inferno_mirage_nuke_train,0.38498789346246975,0.0,413,0.3348142022096608,0.4213992247389028,12,413
+pool_ancient_dust2_inferno_mirage_nuke_overpass_train,0.41620111731843573,0.0,358,0.3597569373796817,0.47761360607675907,13,358

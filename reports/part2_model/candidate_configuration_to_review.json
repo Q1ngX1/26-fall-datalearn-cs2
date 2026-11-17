@@ -1,0 +1,17 @@
+{
+  "configuration_frozen": false,
+  "horizon": "18m",
+  "feature_block": "C_map",
+  "method": "rf",
+  "parameters": {
+    "depth": 8,
+    "leaf": 10,
+    "max_features": "sqrt",
+    "trees": 350
+  },
+  "training_maps": 2946,
+  "training_keys_sha256": "a56efcf44335b64cbfb1bbffede1611824bafa097e37ebfe08f49bf689b9422a",
+  "player_days": 90,
+  "half_life_days": null,
+  "reserved_test_not_evaluated": true
+}

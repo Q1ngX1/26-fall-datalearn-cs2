@@ -1,3 +1,16 @@
 data/prepared/** linguist-generated=true
 reports/rain_data_v2/*.csv linguist-generated=true
 reports/rain_data_v2/*.json linguist-generated=true
+
+# Preserve exact dataset/config bytes under Windows core.autocrlf settings.
+# Raw CSVs and frozen manifests have recorded SHA-256 checksums.
+* -text
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+*.ipynb text eol=lf
+
+reports/data_readiness/** linguist-generated=true
+reports/part1_eda/** linguist-generated=true
+reports/part2_model/** linguist-generated=true

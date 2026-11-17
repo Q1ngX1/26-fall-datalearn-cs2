@@ -1,0 +1,53 @@
+{
+  "source_release_commit": "4194a27b74a53309275aee6dd0ca6b5251b037c5",
+  "input_sha256": {
+    "src/align_match/output/tier1_games_aligned.csv": "69a39b25b864fa2f8b3972d84dd30ebd4653929bb0f0d65c6f64626bcc6e93a3",
+    "src/preprocess/output/tier1_games_cleaned.csv": "d6f0d0f9997da5154c7f551da8da7c1390e4c86cebe3ec312e1668c095873e34",
+    "src/preprocess/output/tier1_series_cleaned.csv": "ef2e583742a97342c9cab0c2f582b7df7c2c5fb8620e768b47855f56eea2af9f",
+    "data/prepared/eda_maps.csv": "ce8b74138b500eecf1074c83b5f5e4dc0c8db54524275fbf3bf2f269774de490",
+    "data/prepared/eda_series.csv": "e692ee406c4b2b57cdb76ade1e41cb21dea00a968876687d069b445c8f42a6fa",
+    "data/prepared/eda_player_map.csv.gz": "12bbb08245d6043535acf34933653ba6d195f8cd9613d2b184a1922c0cacc8e1",
+    "data/prepared/feature_snapshots.csv": "cb581d776503f5a079b40f17821b3aa3cb994bcea62ae91628cb841593e2615f",
+    "Ellie/event_stage_metadata.csv": "41d0963ef1dfe6cf1cc46cdb036ea4c9d63cb1f0c8a5aeaa72f13b646142fcdb",
+    "Ellie/match_stage_mapping.csv": "8e4d2dd09ade2ed73d3cf0b4df748f05db46c95074fce7a1e79b14f64df82549"
+  },
+  "profile": "standard",
+  "seed": 20261116,
+  "workers": 4,
+  "selected_horizon": "18m",
+  "selected_block": "C_map",
+  "best_development_method": "rf",
+  "horizons_with_identical_training_keys": [
+    "18m",
+    "2024plus",
+    "2025plus",
+    "24m"
+  ],
+  "full_requested_horizon_available_in_both_folds": false,
+  "final_candidate_training_maps": 2946,
+  "final_candidate_parameters": {
+    "depth": 8,
+    "leaf": 10,
+    "max_features": "sqrt",
+    "trees": 350
+  },
+  "best_development_log_loss": 0.6627597574300159,
+  "development_validation_maps": 1008,
+  "development_validation_series": 468,
+  "player_window": {
+    "days": 90,
+    "half_life_days": null,
+    "status": "reference_or_explicit_variant_not_automatically_optimized"
+  },
+  "reserved_test_outcomes_examined": false,
+  "probability_symmetry_verified": true,
+  "outer_validation_used_for_development_selection": true,
+  "hyperparameter_tuning": "three chronological inner prefixes per outer training set",
+  "training_target_scope": "all eligible wanted maps in the declared training prefix",
+  "gpu_required": false,
+  "epsilon_for_log_loss": 1e-07,
+  "elapsed_seconds": 22.78,
+  "python": "3.12.14",
+  "sklearn": "1.9.1",
+  "pandas": "2.2.3"
+}

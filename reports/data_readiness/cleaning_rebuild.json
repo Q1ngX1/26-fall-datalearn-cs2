@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "tables": {
+    "tier1_games_cleaned.csv": {
+      "sha256": "d6f0d0f9997da5154c7f551da8da7c1390e4c86cebe3ec312e1668c095873e34",
+      "byte_identical": true
+    },
+    "tier1_series_cleaned.csv": {
+      "sha256": "ef2e583742a97342c9cab0c2f582b7df7c2c5fb8620e768b47855f56eea2af9f",
+      "byte_identical": true
+    },
+    "tier1_team_id_crosswalk.tsv": {
+      "sha256": "52160ffdb4cee1c18ab8d1dc59b7d1b8d6b2180b043e2860e4f364d97bb8f735",
+      "byte_identical": true
+    },
+    "tier1_series_review_queue.tsv": {
+      "sha256": "db9e2bdc36d9bc395994e2cd28a4168f15436bc4066e334390e2cb2edc2a374c",
+      "byte_identical": true
+    }
+  }
+}

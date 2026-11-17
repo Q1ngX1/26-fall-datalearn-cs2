@@ -1,0 +1,2 @@
+period,mean,median,n,ci_low,ci_high,n_clusters,n_series
+Overall,0.4058333333333333,0.0,1200,0.380717255256533,0.4295373929830451,37,1200

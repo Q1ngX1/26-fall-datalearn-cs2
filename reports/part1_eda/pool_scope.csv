@@ -1,0 +1,4 @@
+map_pool_id,maps,series,events,first_observed,last_observed
+pool_ancient_anubis_dust2_inferno_mirage_nuke_overpass,1008,468,12,2026-01-22 18:00:00+00:00,2026-06-21 18:00:00+00:00
+pool_ancient_anubis_dust2_inferno_mirage_nuke_train,1028,475,12,2025-01-23 18:00:00+00:00,2025-07-20 16:00:00+00:00
+pool_ancient_dust2_inferno_mirage_nuke_overpass_train,910,425,13,2025-07-23 11:30:00+00:00,2025-12-14 20:00:00+00:00
