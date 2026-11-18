@@ -14,3 +14,4 @@ reports/rain_data_v2/*.json linguist-generated=true
 reports/data_readiness/** linguist-generated=true
 reports/part1_eda/** linguist-generated=true
 reports/part2_model/** linguist-generated=true
+reports/part2_protocol_check/** linguist-generated=true

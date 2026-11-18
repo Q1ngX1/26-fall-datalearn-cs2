@@ -3,6 +3,8 @@ from pathlib import Path
 from textwrap import dedent
 import nbformat as nbf
 
+from build_part2_notebook import write_notebook
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -311,161 +313,9 @@ def eda_notebook():
     return cells
 
 
-def model_notebook():
-    return [markdown(r'''
-        # Estimating single-map win probabilities from pre-series information
-        ### Chronological model development in Tier 1 CS2
-
-        Rain · Ellie · William · Bryan
-
-        This notebook runs the common Part II comparison. It uses the complete eligible training prefixes, saves the results, and fits a final candidate on pre-July development data. It runs on CPU; the same environment works on the teammate's RTX 5070 Ti computer without requiring CUDA. Part I is in `01_eda_report.ipynb`.
-    '''), code(SETUP, True), markdown(r'''
-        ## Abstract
-
-        We estimate a canonical team's probability of winning one played map using historical player performance, roster continuity, overall form, current-map experience and available workload proxies. Model development follows whole-series chronological splits. We compare logistic regression, ridge, lasso, PCA plus logistic regression, spline logistic regression, random forest and histogram gradient boosting. Hyperparameters are chosen within earlier inner prefixes, and published probabilities enforce team-swap symmetry. Outer-quarter results are used for development choices and therefore are not a final unbiased performance estimate. The notebook also reports training-size sensitivity, calibration diagnostics and the limits of requested horizons when the selected target cohort starts in 2025. July–November reserved-test outcomes remain unexamined.
-
-        ## 1. Prediction target and information set
-
-        Given a known played map and an assumed known five-player lineup for each team,
-
-        $$Y_i=\mathbf1(S_{i1}>S_{i2}),\qquad p_i=P(Y_i=1\mid\mathcal I_i).$$
-
-        $\mathcal I_i$ contains only pre-series information. We freeze all maps within the same series before that series starts. A historical result is eligible only when its recorded start plus a 24-hour availability proxy is strictly earlier than the current series start. This proxy is not a verified publication timestamp. Real-time lineup and map announcement availability are also not independently verified, so the study remains a retrospective conditional prediction exercise.
-
-        Current-map kills, scores, overtime, final series length and retrospective roles are not predictors. They are legitimate outcomes in Part I, but would leak information here. Nationality is not substituted for verified communication language.
-
-        ## 2. Features and data controls
-
-        Core block A contains each team's KD, APR, KAST and ADR: eight player-performance columns, plus shared quality controls. For player $p$, using eligible historical maps and weight $\omega_j$,
-
-        $$\widetilde{KD}_p=\frac{\sum_j\omega_jK_{jp}+r_0k_0}{\sum_j\omega_jD_{jp}+r_0d_0},\qquad
-        \widetilde{APR}_p=\frac{\sum_j\omega_jA_{jp}+r_0a_0}{\sum_j\omega_jR_{jp}+r_0}.$$
-
-        ADR and KAST use round-weighted numerators and the same pseudo-round denominator. Priors are as-of; $r_0=100$ pseudo-rounds in the reference release. Each team's value is the equal-weight mean of its current five players' estimates. It is not an average of raw map-level KD ratios or a pooled five-player KD.
-
-        Block B adds 90-day roster continuity and 180-day smoothed team form. Block C adds current-map 90-day smoothed win rate and map count. Block D adds observed start-gap and seven-day map-load differences, with planned age/language columns remaining unavailable and inactive when entirely missing. All blocks retain the same quality controls and target maps.
-    '''), code('''
-        from src.research_data import load_research_data
-        from src.features import FEATURE_BLOCKS
-        data = load_research_data(ROOT)
-        show(pd.DataFrame([{"block": name, "candidate_columns": len(columns), "columns": ", ".join(columns)} for name, columns in FEATURE_BLOCKS.items()]))
-        display(Markdown(f"The development feature table has **{len(data.features):,} maps** before July 2026. The loader verifies its map keys and canonical labels against the latest aligned competition scores before fitting."))
-    ''', True), markdown(r'''
-        ## 3. Chronological validation and compute controls
-
-        Outer fold A validates on 2026 Q1; fold B validates on Q2. Each outer training prefix has three earlier monthly inner validation periods for hyperparameter selection. Maps from the same series stay together. Training labels must be available before the declared fit cutoff. Medians, shared team scales, PCA loadings and spline knots are fitted only on the corresponding training prefix.
-
-        The horizon screen compares 6, 12, 18 and 24 months, plus fixed 2024+ and 2025+ starts, with a reference ridge configuration. The block screen and method comparison follow the roadmap. Because outer quarters are used to select the horizon and block, their resulting scores are development comparisons. Inner tuning prevents direct estimator fitting on those validation maps; it does not undo selection optimism from reusing them for development.
-
-        `standard` runs all seven model families with a bounded grid. `extended` expands the declared method grids to the roadmap's 91 configurations across the model families; it uses more CPU fits, not more independent observations. `smoke` is for checking installation. No preset randomly subsamples training maps.
-    '''), code('''
-        SEARCH_PROFILE = os.environ.get("CS2_SEARCH_PROFILE", "standard")
-        WORKERS = min(4, os.cpu_count() or 1)
-        RANDOM_SEED = 20261116
-        RUN_PLAYER_WINDOW_STUDY = os.environ.get("CS2_WINDOW_STUDY", "0") == "1"
-        # Optional full roadmap screen. The default reference is 90 days, uniform weights.
-        FEATURE_VARIANT = None
-        if RUN_PLAYER_WINDOW_STUDY:
-            from src.model_training import run_player_window_study
-            window_scores, window_comparison = run_player_window_study(ROOT, RANDOM_SEED, WORKERS)
-            show(window_comparison)
-            winning_window = window_comparison.iloc[0]["window"]
-            FEATURE_VARIANT = ROOT / window_scores.loc[window_scores.window.eq(winning_window), "feature_path"].iloc[0]
-        else:
-            display(Markdown("The saved reference comparison uses **90-day uniform player history**. This is a reference choice, not an empirically established optimal player window. Set `RUN_PLAYER_WINDOW_STUDY=True` to rebuild and compare all seven planned player-window/decay configurations without overwriting the frozen release."))
-    '''), markdown(r'''
-        ## 4. Estimators, regularization and probabilities
-
-        The linear baseline models a raw probability $q(x)=\sigma(\beta_0+\beta^\top x)$. Ridge and lasso minimize mean log loss plus respectively $\lambda\|\beta\|_2^2/2$ or $\lambda\|\beta\|_1$. For the pinned scikit-learn loss convention, the implementation converts each fold's chosen penalty by $C=1/(n_{train}\lambda)$. Unpenalized logistic uses $C=\infty$.
-
-        PCA and spline transformations are fitted inside each training prefix. Spline terms are applied to the continuous core player metrics; other active predictors pass through linearly. Random forest and histogram GB use the same training-only imputation with unstandardized values. GB's automatic random early-stopping split is disabled.
-
-        If $Sx$ swaps teams, the published probability is
-
-        $$p(x)=\frac{q(x)+1-q(Sx)}2,\qquad p(Sx)=1-p(x).$$
-
-        Swapping happens in the raw features before the same fitted transform. This notebook checks the equality numerically for every evaluated model. Coefficients of $q$ are not directly coefficients of the symmetrized probability $p$.
-
-        The main comparison metric is log loss, with Brier score, AUC and threshold-0.5 accuracy as supplementary descriptions:
-
-        $$LL=-\frac1n\sum_i[y_i\log p_i+(1-y_i)\log(1-p_i)],\qquad
-        BS=\frac1n\sum_i(y_i-p_i)^2.$$
-
-        Numerical clipping at $10^{-7}$ is recorded for log loss. It is not a data-driven threshold or probability calibration step.
-    '''), code('''
-        from src.model_training import run_training, candidate_grid, METHODS
-        show(pd.DataFrame([{"method": name, "candidates": len(candidate_grid(name, SEARCH_PROFILE))} for name in METHODS]))
-        model_run = run_training(ROOT, profile=SEARCH_PROFILE, seed=RANDOM_SEED, workers=WORKERS, feature_path=FEATURE_VARIANT)
-        model_tables, model_results, model_figures = model_run["tables"], model_run["summary"], model_run["figures"]
-    '''), markdown(r'''
-        ## 5. Training horizon and feature-block results
-
-        Requested horizons must be interpreted through actual source coverage. Selecting an 18- or 24-month label does not create training cases from years absent from the selected target cohort. The horizon table records the first training case, whether the full requested span exists and a digest of training map keys. Identical digests mean identical actual training samples.
-    '''), code('''
-        show(model_tables["horizon_scores"], ["fold", "horizon", "training_maps", "first_training_case", "full_requested_horizon_available", "log_loss"])
-        show(model_tables["pooled_block_scores"], ["block", "pooled_log_loss"])
-        m = model_results
-        display(Markdown(f"""
-        The selected reference label is **{m['selected_horizon']}**, with block **{m['selected_block']}**. Horizons with identical training keys in both folds are **{', '.join(m['horizons_with_identical_training_keys'])}**. Full requested coverage in both folds: **{m['full_requested_horizon_available_in_both_folds']}**. Where keys coincide, the result cannot distinguish a real 18-month archive from a 24-month archive. Older source history contributes to as-of player features, but the selected target cohort still begins in 2025.
-        """))
-    ''', True), markdown(r'''
-        ## 6. Development comparison and uncertainty
-
-        Each method is evaluated on the same validation map keys. The summary pools the two quarters by map count. Series-bootstrap intervals and paired loss differences are conditional on the fitted predictions and the development selection; they do not cover the full uncertainty from selecting windows, blocks and methods.
-    '''), code('''
-        figure(model_figures["comparison"])
-        show(model_tables["pooled_model_scores"], ["method", "log_loss", "ci_low", "ci_high", "brier", "auc", "accuracy", "maps"])
-        show(model_tables["fold_model_scores"], ["method", "fold", "training_maps", "log_loss", "brier", "symmetry_error"])
-        show(model_tables["loss_difference_vs_ridge"], ["method", "mean", "ci_low", "ci_high"])
-        m = model_results
-        display(Markdown(f"""
-        **Observed development result.** The lowest pooled score among the seven model families is **{m['best_development_method']}**, with log loss **{m['best_development_log_loss']:.4f}** across **{m['development_validation_maps']:,} maps / {m['development_validation_series']:,} series**. This is a provisional development ranking. The paired differences show whether a small apparent lead is distinguishable from ridge under the stated resampling scheme. A more complicated method does not receive stronger support merely because its point estimate is the smallest.
-        """))
-        if m["best_development_method"] != "ridge":
-            contrast = model_tables["loss_difference_vs_ridge"].loc[lambda x: x.method.eq(m["best_development_method"])].iloc[0]
-            interpretation = "The interval includes zero, so this comparison does not establish a clear improvement over ridge." if contrast.ci_low <= 0 <= contrast.ci_high else "The conditional interval excludes zero; selection optimism and the independent-test requirement still apply."
-            display(Markdown(f"Its mean log-loss difference from ridge is **{contrast['mean']:+.4f}**, with conditional 95% interval **[{contrast.ci_low:+.4f}, {contrast.ci_high:+.4f}]**. {interpretation}"))
-    ''', True), markdown(r'''
-        ## 7. Reliability and data-scale sensitivity
-
-        The reliability plot bins development probabilities and compares their mean with observed map win fractions. A diagonal reference helps identify systematic overconfidence or underconfidence. It is a diagnostic, not proof of calibration on future matches. No additional calibration or threshold is fitted to these validation outcomes.
-
-        The learning curve fixes the validation cohort and includes increasing fractions of the most recent earlier training **series**. We retain whole series and refit preprocessing each time. This provides a practical view of whether extra earlier cases help under the reference feature configuration. It is different from changing the per-player history window.
-    '''), code('''
-        figure(model_figures["reliability"])
-        figure(model_figures["scale"])
-        show(model_tables["learning_curves"], ["fold", "fraction", "training_maps", "training_series", "log_loss"])
-    ''', True), markdown(r'''
-        ## 8. A fitted full-development candidate and the next handoff
-
-        After the development comparison, the chosen method's parameters are tuned using the final prefix's April/May/June inner periods. A candidate is then fitted on all eligible training cases before 1 July. This supplies a usable fitted model without opening the reserved test. Its preprocessing state, parameters and training-key digest are exported alongside the development results.
-    '''), code('''
-        m = model_results
-        show(pd.DataFrame([{"method": m["best_development_method"], "training_maps": m["final_candidate_training_maps"],
-              "parameters": str(m["final_candidate_parameters"]), "reserved_test_examined": m["reserved_test_outcomes_examined"]}]))
-        display(Markdown(f"The local fitted candidate is saved at `{(model_run['out'] / 'models/final_candidate.joblib').relative_to(ROOT)}`. Model binaries are generated locally and are excluded from Git; configurations, predictions, score tables and figures are committed for review. Re-running this notebook rebuilds the binary in the installed environment."))
-    ''', True), markdown(r'''
-        Before final testing, the team should review the declared feature window, cohort limitations and candidate configuration. The saved `candidate_configuration_to_review.json` deliberately records `configuration_frozen=false`. Final testing is a later locked step; the notebook does not automatically inspect reserved labels or continue searching until a test result improves.
-
-        ## 9. Discussion and limitations
-
-        This sample supports complete development runs of all seven planned model families on ordinary local hardware. More GPU capacity does not create new match information. The extended grid can examine the declared candidates more thoroughly, while adding increasingly flexible estimators also increases selection opportunities and overfitting risk.
-
-        The current result remains conditional on the retrospective wanted cohort, assumed availability of lineups/maps and a start-time-based publication proxy. KD depends on opposition and schedule; the existing opponent-context tables are not a fitted recursive opponent-adjusted KD. That extension requires its own training-only estimation and validation. Missing verified age and communication fields are not filled from country proxies.
-
-        The independent test remains necessary. The development quarters have been used for horizon, block and method choices, so their best score cannot be advertised as an unbiased final estimate. The optional player-window study is required before claiming that 90 days, rather than 30/60/180 days or a decay alternative, is optimal.
-
-        ## References and reproducibility
-
-        [scikit-learn: logistic regression and penalty conventions](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html); [linear-model objective definitions](https://scikit-learn.org/stable/modules/linear_model.html); [data workflow and feature release](../docs/data_workflow.md); [opponent-adjusted KD proposal](../docs/Opponent_adjusted_KD.md).
-
-        Exact candidate grids, inner-fold selections, preprocessing states, training-key digests, validation predictions and software versions are exported under `reports/part2_model/`. The notebook uses the same source checks as Part I. Windows users can run it in the documented Python 3.12 environment with an ordinary CPU kernel; increasing `WORKERS` affects forest parallelism, not the target population.
-    ''')]
-
-
 def build():
     out = ROOT / "notebooks"
-    for filename, cells in [("01_eda_report.ipynb", eda_notebook()), ("02_model_training.ipynb", model_notebook())]:
+    for filename, cells in [("01_eda_report.ipynb", eda_notebook())]:
         book = nbf.v4.new_notebook(cells=cells)
         book.metadata = {"kernelspec": {"display_name": "CS2 Analysis (Python 3.12)", "language": "python", "name": "cs2-analysis"},
               "language_info": {"name": "python", "version": "3.12"},
@@ -474,6 +324,7 @@ def build():
         nbf.validate(book)
         nbf.write(book, out / filename)
         print(out / filename)
+    write_notebook(ROOT)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,24 @@
+{
+  "protocol": "part2-roadmap-v2",
+  "status": "passed",
+  "python": "3.12",
+  "repository_tests_passed": 70,
+  "notebook_default_run_completed": true,
+  "synthetic_checks": {
+    "core_estimators": 7,
+    "chronological_tuning_and_prediction_export": true,
+    "frozen_candidate_and_one_time_evaluation": true,
+    "xgboost_cpu_version": "3.4.1"
+  },
+  "real_data_checks": {
+    "prepared_release_validated": true,
+    "training_only_pca": true,
+    "alternate_48_hour_features_rebuilt": true,
+    "same_24_and_48_hour_validation_cohort": true,
+    "sealed_event_sample_history_memberships_checked": 39207,
+    "sealed_event_sample_forbidden_maps_in_history": 0
+  },
+  "full_revised_development_search_run": false,
+  "cuda_training_verified": false,
+  "final_outcomes_evaluated": false
+}

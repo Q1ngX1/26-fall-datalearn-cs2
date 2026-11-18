@@ -1,0 +1,3 @@
+# Optional XGBoost challenger. CPU practice and the standard study use requirements-analysis.txt alone.
+-r requirements-analysis.txt
+xgboost==3.4.1

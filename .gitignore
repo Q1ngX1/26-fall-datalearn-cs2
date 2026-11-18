@@ -28,3 +28,8 @@ Thumbs.db
 /reports/part1_eda/*.html
 /reports/part2_model/*.html
 /reports/part1_eda/role_matchup_group_differences.csv
+
+# Local Part II studies, estimator checkpoints and experiment scratch space
+/reports/part2_runs/
+/reports/part2_protocol_check/debug/
+/reports/part2_protocol_check/*.html

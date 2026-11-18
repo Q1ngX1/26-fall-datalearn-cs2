@@ -1,0 +1,338 @@
+{
+  "protocol": "part2-roadmap-v2",
+  "profile": "standard",
+  "studies": [
+    "reference",
+    "windows",
+    "models",
+    "robustness",
+    "opponent"
+  ],
+  "seed": 20261112,
+  "development_maps": 2946,
+  "development_end": "2026-07-01",
+  "research_input_sha256": {
+    "src/align_match/output/tier1_games_aligned.csv": "69a39b25b864fa2f8b3972d84dd30ebd4653929bb0f0d65c6f64626bcc6e93a3",
+    "src/preprocess/output/tier1_games_cleaned.csv": "d6f0d0f9997da5154c7f551da8da7c1390e4c86cebe3ec312e1668c095873e34",
+    "src/preprocess/output/tier1_series_cleaned.csv": "ef2e583742a97342c9cab0c2f582b7df7c2c5fb8620e768b47855f56eea2af9f",
+    "data/prepared/eda_maps.csv": "ce8b74138b500eecf1074c83b5f5e4dc0c8db54524275fbf3bf2f269774de490",
+    "data/prepared/eda_series.csv": "e692ee406c4b2b57cdb76ade1e41cb21dea00a968876687d069b445c8f42a6fa",
+    "data/prepared/eda_player_map.csv.gz": "12bbb08245d6043535acf34933653ba6d195f8cd9613d2b184a1922c0cacc8e1",
+    "data/prepared/feature_snapshots.csv": "cb581d776503f5a079b40f17821b3aa3cb994bcea62ae91628cb841593e2615f",
+    "Ellie/event_stage_metadata.csv": "41d0963ef1dfe6cf1cc46cdb036ea4c9d63cb1f0c8a5aeaa72f13b646142fcdb",
+    "Ellie/match_stage_mapping.csv": "8e4d2dd09ade2ed73d3cf0b4df748f05db46c95074fce7a1e79b14f64df82549"
+  },
+  "release_feature_sha256": {
+    "feature_snapshots.csv": "cb581d776503f5a079b40f17821b3aa3cb994bcea62ae91628cb841593e2615f",
+    "split_manifest.csv.gz": "ceb3a208ff27435c3177ed06a964cc3a96141538a82b0c9a35765f4f7507cdaf",
+    "inner_split_manifest.csv.gz": "86239990d339a7786edaddc018e616e6ee94a08a6e721bcb20b5d16456e0b239"
+  },
+  "requested_player_windows": [
+    {
+      "days": 30,
+      "half_life": null
+    },
+    {
+      "days": 60,
+      "half_life": null
+    },
+    {
+      "days": 90,
+      "half_life": null
+    },
+    {
+      "days": 180,
+      "half_life": null
+    },
+    {
+      "days": 90,
+      "half_life": 30
+    },
+    {
+      "days": 90,
+      "half_life": 60
+    },
+    {
+      "days": 60,
+      "half_life": 30
+    }
+  ],
+  "requested_training_horizons": [
+    "6m",
+    "12m",
+    "18m",
+    "24m",
+    "2024plus",
+    "2025plus"
+  ],
+  "horizon_support": [
+    {
+      "fold": "A",
+      "horizon": "6m",
+      "training_maps": 971,
+      "training_series": 452,
+      "validation_maps": 458,
+      "full_requested_calendar_span": true,
+      "requested_first_start": "2025-07-01 00:00:00+00:00",
+      "actual_first_start": "2025-07-15 12:00:00+00:00",
+      "train_keys_sha256": "ae21735aa1a762fa5683386e12da1f53bf65daa9f6f69d4922becf571ee57bc9"
+    },
+    {
+      "fold": "A",
+      "horizon": "12m",
+      "training_maps": 1938,
+      "training_series": 900,
+      "validation_maps": 458,
+      "full_requested_calendar_span": true,
+      "requested_first_start": "2025-01-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "3dc56beb859762b8d952a3b801e79c9ab2f1a48edc5a402d08891e52baea3433"
+    },
+    {
+      "fold": "A",
+      "horizon": "18m",
+      "training_maps": 1938,
+      "training_series": 900,
+      "validation_maps": 458,
+      "full_requested_calendar_span": false,
+      "requested_first_start": "2024-07-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "3dc56beb859762b8d952a3b801e79c9ab2f1a48edc5a402d08891e52baea3433"
+    },
+    {
+      "fold": "A",
+      "horizon": "24m",
+      "training_maps": 1938,
+      "training_series": 900,
+      "validation_maps": 458,
+      "full_requested_calendar_span": false,
+      "requested_first_start": "2024-01-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "3dc56beb859762b8d952a3b801e79c9ab2f1a48edc5a402d08891e52baea3433"
+    },
+    {
+      "fold": "A",
+      "horizon": "2024plus",
+      "training_maps": 1938,
+      "training_series": 900,
+      "validation_maps": 458,
+      "full_requested_calendar_span": false,
+      "requested_first_start": "2024-01-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "3dc56beb859762b8d952a3b801e79c9ab2f1a48edc5a402d08891e52baea3433"
+    },
+    {
+      "fold": "A",
+      "horizon": "2025plus",
+      "training_maps": 1938,
+      "training_series": 900,
+      "validation_maps": 458,
+      "full_requested_calendar_span": true,
+      "requested_first_start": "2025-01-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "3dc56beb859762b8d952a3b801e79c9ab2f1a48edc5a402d08891e52baea3433"
+    },
+    {
+      "fold": "B",
+      "horizon": "6m",
+      "training_maps": 1019,
+      "training_series": 469,
+      "validation_maps": 550,
+      "full_requested_calendar_span": true,
+      "requested_first_start": "2025-10-01 00:00:00+00:00",
+      "actual_first_start": "2025-10-01 14:30:00+00:00",
+      "train_keys_sha256": "ac2159b6d23f1147c8f9ba1fdfc554c26acffbc7763fc43d9042dfbf720714ad"
+    },
+    {
+      "fold": "B",
+      "horizon": "12m",
+      "training_maps": 1954,
+      "training_series": 902,
+      "validation_maps": 550,
+      "full_requested_calendar_span": true,
+      "requested_first_start": "2025-04-01 00:00:00+00:00",
+      "actual_first_start": "2025-04-06 10:00:00+00:00",
+      "train_keys_sha256": "41091b689a0420fe7712af47550b7c66487bc438850a162af20eb6466569796b"
+    },
+    {
+      "fold": "B",
+      "horizon": "18m",
+      "training_maps": 2396,
+      "training_series": 1098,
+      "validation_maps": 550,
+      "full_requested_calendar_span": false,
+      "requested_first_start": "2024-10-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "4a09c5484e02b9410cebb0757540c8656a35aa38afa3b76f324d7c15e494db52"
+    },
+    {
+      "fold": "B",
+      "horizon": "24m",
+      "training_maps": 2396,
+      "training_series": 1098,
+      "validation_maps": 550,
+      "full_requested_calendar_span": false,
+      "requested_first_start": "2024-04-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "4a09c5484e02b9410cebb0757540c8656a35aa38afa3b76f324d7c15e494db52"
+    },
+    {
+      "fold": "B",
+      "horizon": "2024plus",
+      "training_maps": 2396,
+      "training_series": 1098,
+      "validation_maps": 550,
+      "full_requested_calendar_span": false,
+      "requested_first_start": "2024-01-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "4a09c5484e02b9410cebb0757540c8656a35aa38afa3b76f324d7c15e494db52"
+    },
+    {
+      "fold": "B",
+      "horizon": "2025plus",
+      "training_maps": 2396,
+      "training_series": 1098,
+      "validation_maps": 550,
+      "full_requested_calendar_span": true,
+      "requested_first_start": "2025-01-01 00:00:00+00:00",
+      "actual_first_start": "2025-01-23 18:00:00+00:00",
+      "train_keys_sha256": "4a09c5484e02b9410cebb0757540c8656a35aa38afa3b76f324d7c15e494db52"
+    }
+  ],
+  "observed_lineup_overlap": [
+    {
+      "lag_days": 30,
+      "lag_band_days": 30,
+      "team_series_lineups": 2736,
+      "comparable": 2249,
+      "coverage": 0.8220029239766082,
+      "exact_five_share": 0.7678968430413518,
+      "at_least_four_share": 0.9528679413072476
+    },
+    {
+      "lag_days": 60,
+      "lag_band_days": 30,
+      "team_series_lineups": 2736,
+      "comparable": 2116,
+      "coverage": 0.7733918128654971,
+      "exact_five_share": 0.6120037807183365,
+      "at_least_four_share": 0.9017013232514177
+    },
+    {
+      "lag_days": 90,
+      "lag_band_days": 30,
+      "team_series_lineups": 2736,
+      "comparable": 2170,
+      "coverage": 0.7931286549707602,
+      "exact_five_share": 0.4935483870967742,
+      "at_least_four_share": 0.832258064516129
+    },
+    {
+      "lag_days": 180,
+      "lag_band_days": 30,
+      "team_series_lineups": 2736,
+      "comparable": 2266,
+      "coverage": 0.8282163742690059,
+      "exact_five_share": 0.2722859664607237,
+      "at_least_four_share": 0.6597528684907326
+    }
+  ],
+  "core_grid_counts": {
+    "logistic": 1,
+    "ridge": 6,
+    "lasso": 6,
+    "pca": 24,
+    "spline": 12,
+    "rf": 18,
+    "gb": 24
+  },
+  "core_grid_total": 91,
+  "selection_rule": {
+    "log_loss_tolerance": 0.005,
+    "brier_tolerance": 0.005,
+    "adopted": "Development revision; not retroactively preregistered"
+  },
+  "dimensions": {
+    "training_maps": 1938,
+    "active_predictors": 18,
+    "full_matrix_rank": 18,
+    "full_condition_number": 10.007846771658418,
+    "shared_player_matrix_shape": [
+      3876,
+      4
+    ],
+    "shared_player_explained_variance_ratio": [
+      0.7738267374052686,
+      0.1605844304818121,
+      0.05233278932420813,
+      0.013256042788711134
+    ],
+    "shared_player_loadings": [
+      [
+        0.5399868920555181,
+        0.38616126238357273,
+        0.5339157162225605,
+        0.5236674935616096
+      ],
+      [
+        -0.31550621093731196,
+        0.9145518269274425,
+        -0.12854497169833765,
+        -0.2180068278167701
+      ],
+      [
+        -0.08858220164426892,
+        0.05085278529191619,
+        -0.669142734731542,
+        0.7360809658834424
+      ],
+      [
+        0.7752568482896856,
+        0.10903407506856172,
+        -0.5006577661213468,
+        -0.3693645771812307
+      ]
+    ],
+    "metric_order": [
+      "kd",
+      "apr",
+      "kast",
+      "adr"
+    ],
+    "raw_float64_matrix_bytes": 279072,
+    "uses_validation_outcomes": false
+  },
+  "runtime": {
+    "python": {
+      "version": "3.12.14",
+      "implementation": "CPython"
+    },
+    "os": {
+      "system": "Darwin",
+      "release": "25.5.0",
+      "machine": "arm64"
+    },
+    "cpu": {
+      "processor": "arm",
+      "logical_cores": 16
+    },
+    "ram_bytes": 51539607552,
+    "nvidia_smi": {
+      "path": null,
+      "available": false,
+      "gpus": [],
+      "error": "nvidia-smi was not found on PATH."
+    },
+    "xgboost_version": null
+  },
+  "workers": 2,
+  "requested_device": "auto",
+  "final_outcomes_evaluated": false,
+  "scope_caveats": [
+    "Wanted membership is selected using whole-period appearance counts; temporal validation does not undo this selection.",
+    "Target cases start in January 2025. Aliased long horizons cannot identify a true 24-month training optimum.",
+    "Age, communication language, map-specific roles, verified stage and venue labels require separate evidence.",
+    "PCA compresses only the shared four player metrics. This is PCA plus logistic, not ordinary linear PCR.",
+    "The raw dataset has undergone label QA; July onward has not been used for this protocol's model evaluation."
+  ]
+}

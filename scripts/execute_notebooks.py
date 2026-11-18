@@ -15,9 +15,10 @@ from jupyter_client.kernelspec import KernelSpecManager
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def execute(part="all", profile="standard", windows=False):
-    os.environ["CS2_SEARCH_PROFILE"] = profile
-    os.environ["CS2_WINDOW_STUDY"] = "1" if windows else "0"
+def execute(part="all", profile="standard", train_model=False):
+    profile = "debug" if profile == "smoke" else profile
+    os.environ["CS2_PART2_PROFILE"] = profile
+    os.environ["CS2_RUN_PART2"] = "1" if train_model else "0"
     os.environ["OMP_NUM_THREADS"] = "1"
     os.environ["OPENBLAS_NUM_THREADS"] = "1"
     names = {"eda": "01_eda_report.ipynb", "model": "02_model_training.ipynb"}
@@ -31,7 +32,7 @@ def execute(part="all", profile="standard", windows=False):
             path = ROOT / "notebooks" / names[item]
             notebook = nbformat.read(path, as_version=4)
             manager = KernelManager(kernel_name="cs2-research", kernel_spec_manager=KernelSpecManager(kernel_dirs=[temp]))
-            client = NotebookClient(notebook, km=manager, timeout=3600,
+            client = NotebookClient(notebook, km=manager, timeout=None if item == "model" and train_model else 3600,
                   resources={"metadata": {"path": str(ROOT)}})
             try:
                 client.execute()
@@ -42,19 +43,31 @@ def execute(part="all", profile="standard", windows=False):
                     client.kc.stop_channels()
             notebook.metadata.kernelspec = {"display_name": "CS2 Analysis (Python 3.12)", "language": "python", "name": "cs2-analysis"}
             nbformat.validate(notebook)
-            nbformat.write(notebook, path)
+            output = path
+            if item == "model" and train_model:
+                output = ROOT / "reports/part2_runs" / profile / path.name
+                output.parent.mkdir(parents=True, exist_ok=True)
+            nbformat.write(notebook, output)
             exporter = HTMLExporter(template_name="lab", exclude_input=True,
                         exclude_input_prompt=True, exclude_output_prompt=True)
             body, _ = exporter.from_notebook_node(notebook)
-            dest = ROOT / "reports" / ("part1_eda" if item == "eda" else "part2_model") / (path.stem + ".html")
+            if item == "eda":
+                report_dir = ROOT / "reports/part1_eda"
+            elif train_model:
+                report_dir = output.parent
+            else:
+                report_dir = ROOT / "reports/part2_protocol_check"
+            report_dir.mkdir(parents=True, exist_ok=True)
+            dest = report_dir / (path.stem + ".html")
             dest.write_text(body, encoding="utf-8")
-            print(f"Executed {path.relative_to(ROOT)}; exported {dest.relative_to(ROOT)}", flush=True)
+            print(f"Executed {output.relative_to(ROOT)}; exported {dest.relative_to(ROOT)}", flush=True)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--part", choices=["all", "eda", "model"], default="all")
-    parser.add_argument("--profile", choices=["smoke", "standard", "extended"], default="standard")
-    parser.add_argument("--window-study", action="store_true")
+    parser.add_argument("--profile", choices=["debug", "smoke", "standard", "extended"], default="standard")
+    parser.add_argument("--train-model", "--window-study", action="store_true",
+                        help="explicitly run the selected Part II study profile, including its window study")
     args = parser.parse_args()
-    execute(args.part, args.profile, args.window_study)
+    execute(args.part, args.profile, args.train_model)

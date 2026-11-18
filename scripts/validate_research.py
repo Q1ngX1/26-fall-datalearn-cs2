@@ -119,6 +119,7 @@ def validate():
        "independent_probability_losses": True, "model_fit_states_checked": len(states),
        "independent_model_preprocessing_parameter_checks": parameter_checks,
        "whole_series_and_label_availability_checked": True, "reserved_test_scores_examined": False,
+       "model_score_provenance": "archived Part II pilot in reports/part2_model",
        "notebooks": notebook_checks}
     save_json(ROOT / "reports/data_readiness/research_validation.json", result)
     print(json.dumps(result, indent=2))
