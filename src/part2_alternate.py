@@ -11,6 +11,7 @@ from sklearn.exceptions import ConvergenceWarning
 from sklearn.linear_model import LogisticRegression
 
 from .features import METRICS
+from .part2_evaluation import EPSILON
 from .research_data import classify_scores
 
 
@@ -104,6 +105,7 @@ def score_outcomes(frame):
     return pd.DataFrame(
         {
             "overtime": overtime,
+            "overtime_blocks": classified.ot_blocks.fillna(0).to_numpy(int),
             "regulation_margin": np.where(overtime, 0, final_margin),
             "final_round_margin": final_margin,
         },
@@ -117,6 +119,8 @@ class ScoreForecast:
     regulation_win: np.ndarray
     regulation: np.ndarray
     final: np.ndarray
+    overtime_block_finish: float
+    overtime_magnitude: np.ndarray
 
     @property
     def win(self):
@@ -160,6 +164,12 @@ class OvertimeMarginBaseline:
         if reg_count.sum() != len(regulation) or ot_count.sum() != overtime.sum():
             raise ValueError("Unsupported regulation or overtime margin")
         self.pooled_ot_ = (overtime.sum() + 1) / (len(train) + 2)
+        blocks = train.overtime_blocks.to_numpy()
+        if not np.array_equal(blocks > 0, overtime) or (blocks < 0).any():
+            raise ValueError("Overtime block counts must match the overtime labels")
+        # Each overtime map contributes one deciding block and zero or more
+        # tied blocks. The Beta(1,1) smoothing leaves support for longer maps.
+        self.ot_block_finish_ = (overtime.sum() + 1) / (blocks.sum() + 2)
         reg_pool = (reg_count + 1) / (reg_count.sum() + len(reg_count))
         self.ot_magnitude_ = (ot_count + 1) / (ot_count.sum() + len(ot_count))
         self.cuts_ = np.array([], dtype=float)
@@ -210,7 +220,7 @@ class OvertimeMarginBaseline:
         ot_mass = 0.5 * overtime[:, None] * self.ot_magnitude_
         final[:, zero + OVERTIME_MAGNITUDES] += ot_mass
         final[:, zero - OVERTIME_MAGNITUDES] += ot_mass
-        return ScoreForecast(overtime, win_reg, reg, final)
+        return ScoreForecast(overtime, win_reg, reg, final, self.ot_block_finish_, self.ot_magnitude_)
 
     def state(self):
         return {
@@ -221,16 +231,28 @@ class OvertimeMarginBaseline:
             "bin_overtime_rates": self.bin_rates_,
             "bin_regulation_magnitude_probabilities": [m.tolist() for m in self.bin_magnitudes_],
             "pooled_overtime_magnitude_probabilities": self.ot_magnitude_.tolist(),
+            "pooled_overtime_block_finish_probability": self.ot_block_finish_,
             "overtime_team1_win_probability": 0.5,
             "regulation_winner": self.regulation_logit_.state() if self.conditional else None,
         }
 
 
+def _discrete_losses(candidate_masses, observed_mass, eligible_for_mode=True):
+    maximum = candidate_masses.max(axis=1)
+    tied = np.isclose(candidate_masses, maximum[:, None], rtol=0, atol=1e-12)
+    hit = np.isclose(observed_mass, maximum, rtol=0, atol=1e-12) & eligible_for_mode
+    return {"accuracy": hit / tied.sum(axis=1), "log_loss": -np.log(np.clip(observed_mass, EPSILON, 1))}
+
+
 def margin_losses(probabilities, observed):
-    """Median point error and discrete CRPS on a common unit-round scale."""
+    """Point and probabilistic losses for integer round differences."""
     observed = np.asarray(observed)
-    if probabilities.shape != (len(observed), len(MARGIN_SUPPORT)):
+    if not np.isin(observed, MARGIN_SUPPORT).all() or probabilities.shape != (
+        len(observed),
+        len(MARGIN_SUPPORT),
+    ):
         raise ValueError("Margins and predictions must be aligned on the complete round support")
+    observed_mass = probabilities[np.arange(len(observed)), observed.astype(int) - MARGIN_SUPPORT[0]]
     cdf = np.cumsum(probabilities, axis=1)
     # If .5 falls exactly on a plateau, use the midpoint of the median interval.
     lower = np.argmax(cdf >= 0.5 - 1e-12, axis=1)
@@ -241,7 +263,31 @@ def margin_losses(probabilities, observed):
         "median_prediction": median,
         "absolute_error": np.abs(observed - median),
         "crps": np.sum((cdf[:, :-1] - actual_cdf[:, :-1]) ** 2, axis=1),
+        **_discrete_losses(probabilities, observed_mass),
     }
+
+
+def exact_score_losses(forecast, observed):
+    """Score exact scoreboards using the signed margin and the OT block count.
+
+    Given OT, the number of blocks is geometric with a training-only pooled
+    parameter and is independent of the decisive block's margin and winner.
+    Each subsequent block count has smaller mass, so block 1 suffices when
+    finding the most likely individual overtime scoreboards.
+    """
+    blocks = observed.overtime_blocks.to_numpy(int)
+    margin = observed.final_round_margin.to_numpy(int)
+    row = np.arange(len(observed))
+    actual = forecast.regulation[row, margin - MARGIN_SUPPORT[0]].copy()
+    overtime = blocks > 0
+    finish = forecast.overtime_block_finish
+    first = 0.5 * forecast.overtime[:, None] * finish * forecast.overtime_magnitude
+    actual[overtime] = first[overtime, np.abs(margin[overtime]) - OVERTIME_MAGNITUDES[0]] * (
+        1 - finish
+    ) ** (blocks[overtime] - 1)
+    regulation_scoreboards = forecast.regulation[:, np.abs(MARGIN_SUPPORT) >= 2]
+    modal_candidates = np.concatenate([regulation_scoreboards, first, first], axis=1)
+    return _discrete_losses(modal_candidates, actual, eligible_for_mode=blocks <= 1)
 
 
 def bo3_probabilities(

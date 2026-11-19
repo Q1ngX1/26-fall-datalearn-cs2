@@ -10,7 +10,9 @@ from src.part2_alternate import (
     DifferenceLogit,
     MARGIN_SUPPORT,
     OvertimeMarginBaseline,
+    ScoreForecast,
     bo3_probabilities,
+    exact_score_losses,
     margin_losses,
     score_outcomes,
 )
@@ -46,6 +48,7 @@ class AlternateBaselineTests(unittest.TestCase):
         )
         labels = score_outcomes(scores)
         self.assertEqual(labels.overtime.tolist(), [False, True, True, False])
+        self.assertEqual(labels.overtime_blocks.tolist(), [0, 1, 2, 0])
         self.assertEqual(labels.regulation_margin.tolist(), [2, 0, 0, 3])
         self.assertEqual(labels.final_round_margin.tolist(), [2, 2, -4, 3])
         with self.assertRaisesRegex(ValueError, "Nonstandard"):
@@ -59,6 +62,7 @@ class AlternateBaselineTests(unittest.TestCase):
         overtime = rng.random(len(rows)) < 0.15
         sign = np.where(rows.y.eq(1), 1, -1)
         rows["overtime"] = overtime
+        rows["overtime_blocks"] = overtime.astype(int)
         rows["regulation_margin"] = np.where(overtime, 0, sign * rng.integers(2, 14, len(rows)))
         rows["final_round_margin"] = np.where(overtime, sign * 2, rows.regulation_margin)
         train, valid = (
@@ -95,6 +99,41 @@ class AlternateBaselineTests(unittest.TestCase):
         self.assertEqual(result["median_prediction"][0], 2)
         self.assertEqual(result["absolute_error"][0], 4)
         self.assertEqual(result["crps"][0], 4)
+        self.assertEqual(result["accuracy"][0], 0)
+
+    def test_margin_mode_ties_are_counted_without_favoring_a_side(self):
+        pmf = np.zeros((2, len(MARGIN_SUPPORT)))
+        pmf[:, MARGIN_SUPPORT == 2] = 0.5
+        pmf[:, MARGIN_SUPPORT == -2] = 0.5
+        result = margin_losses(pmf, [2, -2])
+        np.testing.assert_array_equal(result["accuracy"], [0.5, 0.5])
+        np.testing.assert_allclose(result["log_loss"], np.log(2))
+
+    def test_exact_scores_distinguish_regulation_and_multiple_overtime_blocks(self):
+        reg = np.zeros((3, len(MARGIN_SUPPORT)))
+        reg[:, MARGIN_SUPPORT == 2] = 0.45
+        reg[:, MARGIN_SUPPORT == -2] = 0.30
+        reg[:, MARGIN_SUPPORT == 0] = 0.25
+        final = reg.copy()
+        final[:, MARGIN_SUPPORT == 0] = 0
+        final[:, np.abs(MARGIN_SUPPORT) == 2] += 0.125
+        forecast = ScoreForecast(
+            np.full(3, 0.25), np.full(3, 0.60), reg, final, 0.8, np.array([1, 0, 0])
+        )
+        observed = score_outcomes(
+            pd.DataFrame(
+                {
+                    "score1_game": [13, 16, 19],
+                    "score2_game": [11, 14, 17],
+                }
+            )
+        )
+        result = exact_score_losses(forecast, observed)
+        np.testing.assert_allclose(result["log_loss"], -np.log([0.45, 0.10, 0.02]))
+        np.testing.assert_array_equal(result["accuracy"], [1, 0, 0])
+        np.testing.assert_allclose(
+            margin_losses(forecast.final, observed.final_round_margin)["log_loss"], -np.log(0.575)
+        )
 
     def test_bo3_conditioning_matches_simple_formula_and_series_end(self):
         probs = [0.60, 0.55, 0.60]

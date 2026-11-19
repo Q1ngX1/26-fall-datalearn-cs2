@@ -14,8 +14,10 @@ import pandas as pd
 from src.features import FEATURE_BLOCKS
 from src.part2_alternate import (
     DifferenceLogit,
+    MARGIN_SUPPORT,
     OvertimeMarginBaseline,
     bo3_probabilities,
+    exact_score_losses,
     margin_losses,
     score_outcomes,
 )
@@ -130,10 +132,21 @@ def run(root=ROOT, output=None):
                 overtime=validation.overtime.astype(int),
                 p_overtime=forecast.overtime,
             )
+            scores["regulation_zero_is_mode"] = np.isclose(
+                forecast.regulation[:, MARGIN_SUPPORT == 0].ravel(),
+                forecast.regulation.max(axis=1),
+                rtol=0,
+                atol=1e-12,
+            )
             for label, pmf in [("regulation", forecast.regulation), ("final_round", forecast.final)]:
                 result = margin_losses(pmf, validation[f"{label}_margin"].to_numpy(int))
                 scores[f"{label}_absolute_error"] = result["absolute_error"]
                 scores[f"{label}_crps"] = result["crps"]
+                scores[f"{label}_accuracy"] = result["accuracy"]
+                scores[f"{label}_log_loss"] = result["log_loss"]
+            scoreboard = exact_score_losses(forecast, validation)
+            scores["exact_score_accuracy"] = scoreboard["accuracy"]
+            scores["exact_score_log_loss"] = scoreboard["log_loss"]
             score_losses.append(scores)
         for method, p in map_probabilities.items():
             predictions.append(metadata.assign(fold=fold, method=method, p=p))
@@ -162,6 +175,13 @@ def run(root=ROOT, output=None):
                 "regulation_crps": part.regulation_crps.mean(),
                 "final_round_mae": part.final_round_absolute_error.mean(),
                 "final_round_crps": part.final_round_crps.mean(),
+                "regulation_accuracy": part.regulation_accuracy.mean(),
+                "regulation_zero_mode_share": part.regulation_zero_is_mode.mean(),
+                "regulation_log_loss": part.regulation_log_loss.mean(),
+                "final_round_accuracy": part.final_round_accuracy.mean(),
+                "final_round_log_loss": part.final_round_log_loss.mean(),
+                "exact_score_accuracy": part.exact_score_accuracy.mean(),
+                "exact_score_log_loss": part.exact_score_log_loss.mean(),
             }
         )
     score_intervals = paired_score_intervals(losses)
@@ -173,6 +193,8 @@ def run(root=ROOT, output=None):
         "validation_series": int(map_predictions.series_id.nunique()),
         "development_end_exclusive": DEVELOPMENT_END,
         "reserved_model_performance_evaluated": False,
+        "score_accuracy": "exact mode match, averaging uniformly over tied modal predictions",
+        "exact_overtime_score": "geometric number of OT blocks with a training-only pooled finish probability",
         "feature_release_sha256": variant["manifest"]["output_sha256"],
         "bo3": {
             "historical_update_fit": False,
@@ -202,6 +224,9 @@ def paired_score_intervals(losses):
         "regulation_crps",
         "final_round_absolute_error",
         "final_round_crps",
+        "regulation_log_loss",
+        "final_round_log_loss",
+        "exact_score_log_loss",
     ]
     reference = (
         losses.loc[losses.method.eq("form_OT")].set_index("map_key", verify_integrity=True).sort_index()
@@ -254,7 +279,20 @@ def main():
         return
     if args.observed:
         parser.error("--observed requires --bo3")
-    print(run(output=args.output).to_string(index=False))
+    output = args.output or ROOT / "reports/part2_alternate"
+    print(run(output=output).to_string(index=False))
+    scores = pd.read_csv(output / "score_metrics.csv")
+    columns = [
+        "method",
+        "regulation_accuracy",
+        "regulation_log_loss",
+        "final_round_accuracy",
+        "final_round_log_loss",
+        "exact_score_accuracy",
+        "exact_score_log_loss",
+    ]
+    print("\nExact round-score metrics, pooled development folds")
+    print(scores.loc[scores.fold.eq("pooled"), columns].to_string(index=False))
 
 
 if __name__ == "__main__":

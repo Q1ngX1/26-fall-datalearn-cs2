@@ -6,6 +6,8 @@
   "validation_series": 468,
   "development_end_exclusive": "2026-07-01",
   "reserved_model_performance_evaluated": false,
+  "score_accuracy": "exact mode match, averaging uniformly over tied modal predictions",
+  "exact_overtime_score": "geometric number of OT blocks with a training-only pooled finish probability",
   "feature_release_sha256": {
     "feature_snapshots.csv": "cb581d776503f5a079b40f17821b3aa3cb994bcea62ae91628cb841593e2615f",
     "split_manifest.csv.gz": "ceb3a208ff27435c3177ed06a964cc3a96141538a82b0c9a35765f4f7507cdaf",

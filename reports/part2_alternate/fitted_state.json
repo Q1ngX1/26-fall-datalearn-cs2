@@ -330,6 +330,7 @@
         0.388,
         0.244
       ],
+      "pooled_overtime_block_finish_probability": 0.6775956284153005,
       "overtime_team1_win_probability": 0.5,
       "regulation_winner": null
     },
@@ -408,6 +409,7 @@
         0.388,
         0.244
       ],
+      "pooled_overtime_block_finish_probability": 0.6775956284153005,
       "overtime_team1_win_probability": 0.5,
       "regulation_winner": {
         "intercept": 0.0,
@@ -495,6 +497,7 @@
         0.388,
         0.244
       ],
+      "pooled_overtime_block_finish_probability": 0.6775956284153005,
       "overtime_team1_win_probability": 0.5,
       "regulation_winner": {
         "intercept": 0.0,
@@ -847,6 +850,7 @@
         0.38977635782747605,
         0.2268370607028754
       ],
+      "pooled_overtime_block_finish_probability": 0.6895787139689579,
       "overtime_team1_win_probability": 0.5,
       "regulation_winner": null
     },
@@ -925,6 +929,7 @@
         0.38977635782747605,
         0.2268370607028754
       ],
+      "pooled_overtime_block_finish_probability": 0.6895787139689579,
       "overtime_team1_win_probability": 0.5,
       "regulation_winner": {
         "intercept": 0.0,
@@ -1012,6 +1017,7 @@
         0.38977635782747605,
         0.2268370607028754
       ],
+      "pooled_overtime_block_finish_probability": 0.6895787139689579,
       "overtime_team1_win_probability": 0.5,
       "regulation_winner": {
         "intercept": 0.0,
