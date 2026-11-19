@@ -14,6 +14,7 @@ from src.part2_alternate import (
     bo3_probabilities,
     exact_score_losses,
     margin_losses,
+    margin_prediction_intervals,
     score_outcomes,
 )
 from src.part2_pipeline import synthetic_fixture
@@ -108,6 +109,29 @@ class AlternateBaselineTests(unittest.TestCase):
         result = margin_losses(pmf, [2, -2])
         np.testing.assert_array_equal(result["accuracy"], [0.5, 0.5])
         np.testing.assert_allclose(result["log_loss"], np.log(2))
+
+    def test_prediction_interval_uses_distribution_tails_and_penalizes_misses(self):
+        pmf = np.zeros((2, len(MARGIN_SUPPORT)))
+        for outcome, mass in [(-10, 0.02), (-7, 0.03), (0, 0.90), (4, 0.03), (7, 0.02)]:
+            pmf[:, MARGIN_SUPPORT == outcome] = mass
+        interval = margin_prediction_intervals(pmf)
+        np.testing.assert_array_equal(interval.lower, [-7, -7])
+        np.testing.assert_array_equal(interval.upper, [4, 4])
+        np.testing.assert_allclose(interval.model_mass, 0.96)
+        scores = interval.score([4, -10])
+        np.testing.assert_array_equal(scores["covered"], [True, False])
+        np.testing.assert_allclose(scores["interval_score"], [11, 131])
+
+    def test_interval_retains_discrete_boundary_mass_symmetrically(self):
+        pmf = np.zeros((1, len(MARGIN_SUPPORT)))
+        for outcome, mass in [(-3, 0.025), (2, 0.95), (9, 0.025)]:
+            pmf[:, MARGIN_SUPPORT == outcome] = mass
+        original = margin_prediction_intervals(pmf)
+        swapped = margin_prediction_intervals(pmf[:, ::-1])
+        np.testing.assert_array_equal(original.lower, [-3])
+        np.testing.assert_array_equal(original.upper, [9])
+        np.testing.assert_array_equal(swapped.lower, -original.upper)
+        np.testing.assert_array_equal(swapped.upper, -original.lower)
 
     def test_exact_scores_distinguish_regulation_and_multiple_overtime_blocks(self):
         reg = np.zeros((3, len(MARGIN_SUPPORT)))

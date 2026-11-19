@@ -267,6 +267,60 @@ def margin_losses(probabilities, observed):
     }
 
 
+@dataclass
+class MarginPredictionInterval:
+    level: float
+    lower: np.ndarray
+    upper: np.ndarray
+    model_mass: np.ndarray
+
+    def score(self, observed):
+        observed = np.asarray(observed)
+        if observed.shape != self.lower.shape or not np.isin(observed, MARGIN_SUPPORT).all():
+            raise ValueError("Supply one valid observed round margin per interval")
+        below = np.maximum(0, self.lower - observed)
+        above = np.maximum(0, observed - self.upper)
+        width = self.upper - self.lower
+        return {
+            "covered": (below == 0) & (above == 0),
+            "below": below > 0,
+            "above": above > 0,
+            "width": width,
+            "interval_score": width + (2 / (1 - self.level)) * (below + above),
+        }
+
+
+def margin_prediction_intervals(probabilities, level=0.95):
+    """Central integer intervals from a stored predictive distribution."""
+    values = np.asarray(probabilities, dtype=float)
+    if (
+        values.ndim != 2
+        or values.shape[1] != len(MARGIN_SUPPORT)
+        or not np.isfinite(values).all()
+        or (values < 0).any()
+        or not np.allclose(values.sum(axis=1), 1, rtol=0, atol=1e-10)
+    ):
+        raise ValueError("Expected normalized probabilities on the signed round support")
+    if not 0 < level < 1:
+        raise ValueError("The interval level must be strictly between zero and one")
+    tail = (1 - level) / 2
+    # Quantiles from opposite tails retain boundary atoms at equality, so
+    # reversing the teams reverses the interval without a tie-breaking bias.
+    threshold = tail * (1 - 1e-12)
+    low = np.argmax(np.cumsum(values, axis=1) >= threshold, axis=1)
+    high = (
+        len(MARGIN_SUPPORT)
+        - 1
+        - np.argmax(
+            np.cumsum(values[:, ::-1], axis=1) >= threshold,
+            axis=1,
+        )
+    )
+    lower, upper = MARGIN_SUPPORT[low], MARGIN_SUPPORT[high]
+    inside = (MARGIN_SUPPORT >= lower[:, None]) & (MARGIN_SUPPORT <= upper[:, None])
+    return MarginPredictionInterval(level, lower, upper, np.sum(values * inside, axis=1))
+
+
 def exact_score_losses(forecast, observed):
     """Score exact scoreboards using the signed margin and the OT block count.
 

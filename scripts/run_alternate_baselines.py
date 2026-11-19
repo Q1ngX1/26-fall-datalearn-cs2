@@ -19,6 +19,7 @@ from src.part2_alternate import (
     bo3_probabilities,
     exact_score_losses,
     margin_losses,
+    margin_prediction_intervals,
     score_outcomes,
 )
 from src.part2_artifacts import VariantStore
@@ -86,7 +87,7 @@ def run(root=ROOT, output=None):
         dtype={"map_key": "string", "series_id": "string"},
     )
     archived = archived.loc[archived.method.eq("rf")].set_index(["fold", "map_key"])
-    predictions, score_losses, state = [], [], {}
+    predictions, score_losses, interval_rows, state = [], [], [], {}
     for fold in ("A", "B"):
         train, validation, cutoff = split_frames(features, variant["outer"], fold, "2025plus")
         metadata = validation[["map_key", "series_id", "series_start", "event_id", "map_name", "y"]]
@@ -139,11 +140,28 @@ def run(root=ROOT, output=None):
                 atol=1e-12,
             )
             for label, pmf in [("regulation", forecast.regulation), ("final_round", forecast.final)]:
-                result = margin_losses(pmf, validation[f"{label}_margin"].to_numpy(int))
+                observed_margin = validation[f"{label}_margin"].to_numpy(int)
+                result = margin_losses(pmf, observed_margin)
                 scores[f"{label}_absolute_error"] = result["absolute_error"]
                 scores[f"{label}_crps"] = result["crps"]
                 scores[f"{label}_accuracy"] = result["accuracy"]
                 scores[f"{label}_log_loss"] = result["log_loss"]
+                for level in (0.80, 0.95):
+                    interval = margin_prediction_intervals(pmf, level)
+                    interval_rows.append(
+                        metadata[["map_key", "series_id", "series_start", "map_name"]].assign(
+                            method=method,
+                            fold=fold,
+                            target=label,
+                            nominal_coverage=level,
+                            median=result["median_prediction"],
+                            lower=interval.lower,
+                            upper=interval.upper,
+                            predicted_mass=interval.model_mass,
+                            observed_margin=observed_margin,
+                            **interval.score(observed_margin),
+                        )
+                    )
             scoreboard = exact_score_losses(forecast, validation)
             scores["exact_score_accuracy"] = scoreboard["accuracy"]
             scores["exact_score_log_loss"] = scoreboard["log_loss"]
@@ -185,6 +203,14 @@ def run(root=ROOT, output=None):
             }
         )
     score_intervals = paired_score_intervals(losses)
+    interval_predictions = pd.concat(interval_rows, ignore_index=True)
+    interval_metrics = summarize_prediction_intervals(interval_predictions)
+    # Select example maps by timestamp/key, without looking at their outcomes.
+    examples = (
+        interval_predictions.sort_values(["series_start", "map_key"])
+        .groupby(["fold", "method", "target", "nominal_coverage"], as_index=False)
+        .first()
+    )
     summary = {
         "evaluation": "fixed development folds A/B, all maps equally weighted in the headline table",
         "training_horizon": "2025plus",
@@ -195,6 +221,12 @@ def run(root=ROOT, output=None):
         "reserved_model_performance_evaluated": False,
         "score_accuracy": "exact mode match, averaging uniformly over tied modal predictions",
         "exact_overtime_score": "geometric number of OT blocks with a training-only pooled finish probability",
+        "prediction_intervals": {
+            "levels": [0.80, 0.95],
+            "method": "central integer intervals from the training-fitted margin distributions",
+            "calibrated_on_validation": False,
+            "coverage_uncertainty": "95% percentile intervals using 2,000 whole-series bootstrap replicates",
+        },
         "feature_release_sha256": variant["manifest"]["output_sha256"],
         "bo3": {
             "historical_update_fit": False,
@@ -213,6 +245,8 @@ def run(root=ROOT, output=None):
     map_intervals.to_csv(output / "paired_log_loss_vs_form.csv", index=False)
     pd.DataFrame(scored).to_csv(output / "score_metrics.csv", index=False)
     score_intervals.to_csv(output / "paired_scores_vs_form_OT.csv", index=False)
+    interval_metrics.to_csv(output / "prediction_interval_metrics.csv", index=False)
+    examples.to_csv(output / "prediction_interval_examples.csv", index=False)
     save_json(output / "fitted_state.json", state)
     save_json(output / "summary.json", summary)
     return metrics.loc[metrics.fold.eq("pooled") & metrics.weight_scheme.eq("map_equal")]
@@ -256,6 +290,52 @@ def paired_score_intervals(losses):
     return pd.DataFrame(result)
 
 
+def summarize_prediction_intervals(predictions):
+    """Map-weighted coverage and interval loss, with series-cluster uncertainty."""
+    groups = ["target", "nominal_coverage", "method", "fold"]
+    expanded = pd.concat([predictions, predictions.assign(fold="pooled")])
+    reference_keys = ["target", "nominal_coverage", "fold", "map_key"]
+    pooled_scores = expanded.loc[expanded.method.eq("pooled_OT")].set_index(
+        reference_keys,
+        verify_integrity=True,
+    )["interval_score"]
+    metrics = []
+    for names, part in expanded.groupby(groups):
+        reference = pooled_scores.reindex(pd.MultiIndex.from_frame(part[reference_keys]))
+        if reference.isna().any():
+            raise ValueError("Interval-score comparisons require the same validation maps")
+        difference = part.interval_score.to_numpy() - reference.to_numpy()
+        clusters, lo, hi, status = _cluster_intervals(
+            np.column_stack([part.covered, difference]),
+            part.series_id,
+            2000,
+            20261112,
+        )
+        metrics.append(
+            {
+                **dict(zip(groups, names)),
+                "maps": len(part),
+                "series": clusters,
+                "covered_maps": int(part.covered.sum()),
+                "coverage": part.covered.mean(),
+                "coverage_ci_low": lo[0],
+                "coverage_ci_high": hi[0],
+                "below": part.below.mean(),
+                "above": part.above.mean(),
+                "mean_width": part.width.mean(),
+                "min_width": int(part.width.min()),
+                "max_width": int(part.width.max()),
+                "mean_predicted_mass": part.predicted_mass.mean(),
+                "interval_score": part.interval_score.mean(),
+                "interval_score_difference_vs_pooled": difference.mean(),
+                "interval_score_difference_ci_low": lo[1],
+                "interval_score_difference_ci_high": hi[1],
+                "status": status,
+            }
+        )
+    return pd.DataFrame(metrics)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, help="write development result tables to this directory")
@@ -293,6 +373,11 @@ def main():
     ]
     print("\nExact round-score metrics, pooled development folds")
     print(scores.loc[scores.fold.eq("pooled"), columns].to_string(index=False))
+    intervals = pd.read_csv(output / "prediction_interval_metrics.csv")
+    final = intervals.fold.eq("pooled") & intervals.target.eq("final_round")
+    columns = ["method", "nominal_coverage", "coverage", "mean_width", "interval_score"]
+    print("\nFinal round-margin prediction intervals")
+    print(intervals.loc[final, columns].to_string(index=False))
 
 
 if __name__ == "__main__":

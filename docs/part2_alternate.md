@@ -79,7 +79,33 @@ OT + form 对汇总基线的最终分差 MAE 改善 0.38 回合，按系列配�
 
 常规分差的 12.60% 要和加时比例一起读。OT + form 在 97.6% 的图上把 0 列为最可能的分差，单个加时类别比细分后的任何常规分差都容易成为众数。最终分差的 log loss 比汇总分布低 0.0198，按系列配对区间为 0.0044 到 0.0351。精确比分的对应差 0.0117，区间跨零。现阶段分差分布适合报告多少回合以内的概率，精确比分命中率仍低。
 
-## 4 · BO3 局间条件预测
+## 4 · 分差的 prediction interval
+
+单图 prediction interval 给出一张未来地图的结果范围。对条件均值 $E[D\mid x]$ 给出的 confidence interval 则描述估计误差。当前区间用已拟合的比赛结果分布，覆盖比赛本身的变动。若要加入参数估计的不确定性，可以按训练系列重抽样后重拟合，将各次拟合的完整概率分布求平均，再取区间端点。
+
+用赛前预测分布的两侧各 2.5% 找出 95% 中央区间 $[L_i,U_i]$。分差为整数，端点的概率质量完整保留，因此模型给区间内的总概率可能高于 95%。以 Fold A 按时间和地图键选出的首张 Nuke 为例，OT + form 预测中位数为 −3，95% 区间为 [−11, +10]，实测为 −2。正负号均相对于固定的 Team 1 方向。
+
+**评价。** 用同批未来地图计算实际覆盖率 $n^{-1}\sum_i 1(L_i\le D_i\le U_i)$ 和平均宽度。覆盖率衡量有多少观测落在范围内，宽度衡量给出的信息量。Interval score 同时惩罚宽区间和越界距离，越低越好。令 $\alpha=0.05$，$a_+=\max(a,0)$，则
+
+$$
+IS_\alpha(L,U;D)=(U-L)+\frac{2}{\alpha}\big[(L-D)_+ + (D-U)_+\big].
+$$
+
+95% 区间下，超出边界一回合加 40 分。Log loss 仍使用完整分布给**实际分差**的概率，即 $-n^{-1}\sum_i\log \widehat P(D_i\mid x_i)$。只知道两个端点时，使用 interval score，区间端点无法确定类别 log loss。离散 CRPS 也可用于整个分布，它考虑分差距离。 [区间与分布评分规则](https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf)
+
+| 最终分差 95% 区间，1,008 张开发验证图 | 实际覆盖率 | 平均宽度（回合） | Interval score ↓ |
+| --- | ---: | ---: | ---: |
+| 历史频率基线 | 94.74% | 20.00 | 22.90 |
+| OT + form | 96.33% | 20.76 | 22.54 |
+| OT + form + 四项选手指标 | 96.53% | 20.70 | 22.41 |
+
+OT + form 覆盖 971 张。按整个系列重抽样，覆盖率的 95% 区间为 95.1%–97.5%。这是对验证覆盖率的估计区间，和上面每张地图的 prediction interval 分开理解。分差的一个整数区间可以跨过 0，最终不出现平局，0 本身概率仍是零。
+
+95% 区间可作为不确定性提示，但平均跨度约 21 回合，常同时包含双方大比分赢图的可能性。OT + form 相对于历史频率基线的 95% interval score 少 0.35，系列配对区间约为 −0.83 到 +0.07。80% 区间平均宽 15.47 回合，覆盖 82.04%。结果同时保留名义覆盖、模型给区间的平均概率、实测覆盖、左右漏出率和上下界宽度。
+
+这次没有在验证图上重新调整区间。若以后做额外校准，应把拟合、校准、测试按整系列和时间分开。常见 conformal 方法的有限样本保证依赖交换性，换图、转会和同系列相关性会让这个条件难以直接成立。将新时段的覆盖和宽度作为检验。 [Conformalized Quantile Regression](https://arxiv.org/pdf/1905.03222)
+
+## 5 · BO3 局间条件预测
 
 当前分类器每行预测一张**已进行地图**，样本包含 BO3 里的地图。要预测系列赛，把按真实顺序提供的地图概率组合到先赢两图的结果树。零更新先冻结三个地图概率。若已赢第一图，系列胜率为 $p_2+(1-p_2)p_3$。若已输第一图，胜率为 $p_2p_3$。打到 1–1 时，只剩 $p_3$。这要求按当时已知的地图和名单提供剩余概率。
 
@@ -98,7 +124,7 @@ $$
 
 这 7 场已逐场对照赛程或录像，赛制均为 BO3，真实地图顺序均与升序 game ID 不同。例如 BLAST 记录的 Virtus.pro 对 Falcons 是 Mirage、Ancient、Inferno。其余档案仍需要独立的顺序证据。 [逐场核验表](../reports/part2_alternate/bo3_format_review.csv) · [BLAST 赛事回顾](https://blast.tv/cs/news/blast-open-lisbon-day-five-recap)
 
-## 5 · 运行与核对
+## 6 · 运行与核对
 
 ```bash
 python scripts/run_alternate_baselines.py
@@ -106,4 +132,4 @@ python scripts/run_alternate_baselines.py --bo3 0.60 0.55 0.60 --observed W
 python scripts/run_alternate_baselines.py --bo3 '?' '?' 0.60 --observed WL
 ```
 
-第一个命令是在 CPU 上跑小型开发比较，输出位于 [reports/part2_alternate](../reports/part2_alternate/)。查看 `map_metrics.csv` 与 `score_metrics.csv`，再用对应的配对区间检查改善幅度。训练尺度、原单位系数和 OT 分布保存在 `fitted_state.json`，地图顺序核对与示例结果在 `summary.json`。后两个命令只使用所给的 BO3 假设。
+第一个命令是在 CPU 上跑小型开发比较，输出位于 [reports/part2_alternate](../reports/part2_alternate/)。查看 `map_metrics.csv` 与 `score_metrics.csv`，再用对应的配对区间检查改善幅度。预测区间的指标与选定示例如 [prediction_interval_metrics.csv](../reports/part2_alternate/prediction_interval_metrics.csv) 和 [prediction_interval_examples.csv](../reports/part2_alternate/prediction_interval_examples.csv) 所示。训练尺度、原单位系数和 OT 分布保存在 `fitted_state.json`，地图顺序核对与示例结果在 `summary.json`。后两个命令只使用所给的 BO3 假设。
