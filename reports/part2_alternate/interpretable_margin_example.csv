@@ -1,0 +1,2 @@
+map_key,map_name,fold,team1_win,mean_margin,variance,median_margin,lower_80,upper_80,actual_margin,p_team2_clear,p_team2_close,p_overtime,p_team1_close,p_team1_clear
+kaggle-ektarr:6155134:125155,Dust2,A,0.5996956548834546,1.0944635678510903,32.22517106510056,2.0,-7,8,-4,0.19640855225546971,0.1376176346277045,0.1325563164667426,0.21976616517102682,0.3136513314790564

@@ -105,7 +105,60 @@ OT + form 覆盖 971 张。按整个系列重抽样，覆盖率的 95% 区间为
 
 这次没有在验证图上重新调整区间。若以后做额外校准，应把拟合、校准、测试按整系列和时间分开。常见 conformal 方法的有限样本保证依赖交换性，换图、转会和同系列相关性会让这个条件难以直接成立。将新时段的覆盖和宽度作为检验。 [Conformalized Quantile Regression](https://arxiv.org/pdf/1905.03222)
 
-## 5 · BO3 局间条件预测
+## 5 · 分差的实用命中率与波动检验
+
+令 $p_i(d)$ 为赛前对第 $i$ 张图的最终带符号分差 $D_i$ 给出的概率。正数表示 Team 1 多赢的回合。报告点预测时，同时给出模型期望和预测标准差。
+
+$$
+\mu_i = \sum_d d\,p_i(d),\qquad
+\sigma_i=\sqrt{\sum_d (d-\mu_i)^2p_i(d)},\qquad
+P_i(\text{Team 1 wins})=\sum_{d>0}p_i(d).
+$$
+
+期望分差加权考虑所有可能比分。区间中点只由两个边界决定，适合描述区间的位置。评估 MAE 时沿用分布中位数。一个 60% 胜率可以来自 60% 赢两回合、40% 输两回合，也可以来自 60% 赢十回合、40% 输十回合。各自的期望分差是 +0.4 和 +2，95% prediction interval 分别为 [−2, +2] 和 [−10, +10]。给估计的 60% 本身做 confidence interval 则回答参数估计有多稳定，可以用整场训练系列重抽样、重拟合求得。
+
+### 固定四回合跨度
+
+对每张图，选一个整数中心 $c_i$，使 $\sum_{d=c_i-2}^{c_i+2}p_i(d)$ 最大，再检查真实分差是否落在该窗口。窗口宽 $U-L=4$，例如 [+2, +6]。最高概率并列时平均命中计数，同一规则也适用于汇总基线。这里选择四回合作为可读的容差。命中率衡量模型能否找出一个紧凑而有用的范围。模型给窗口的平均概率与命中率可以直接比较。
+
+全分布以 CRPS 为主，它同时评价贴近的程度和概率分配。只拿到区间端点时，使用上一节的 interval score，并同时给出宽度和实际覆盖率。精确分差的 log loss 仍可复算。 [Proper Scoring Rules](https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf) · [Calibration and Sharpness](https://academic.oup.com/jrsssb/article/69/2/243/7109375)
+
+| 2026 Q1/Q2 开发验证，1,008 张 wanted 地图 | 四回合窗口命中率 ↑ | 模型给窗口的概率 | CRPS ↓ | 分差 Log loss ↓ |
+| --- | ---: | ---: | ---: | ---: |
+| 汇总训练分布 | 33.38% | 34.01% | 3.481 | 2.957 |
+| OT + form | 37.60% | 40.09% | 3.366 | 2.937 |
+| OT + form + 四项选手指标 | 38.59% | 40.42% | 3.382 | 2.942 |
+
+OT + form 比汇总基线多命中 4.22 个百分点，按 468 个系列配对重抽样的 95% 区间为 +1.76 到 +6.87 个百分点。CRPS 降低 0.115 回合，配对区间为 −0.174 到 −0.059。再加选手指标后，窗口命中率增加约一个百分点，CRPS 和 log loss 都小幅回升。
+
+### 模型有没有识别出更难预测的比赛
+
+先构造赛前可得的历史波动。每月初，用前 365 天已可得的 Tier 1 MR12 图拟合过原点的分差对 180 天 form 差回归，训练样本低于 100 张时跳过该月。对该月地图保留实际分差减预测值。这样可以扣除 form 差能解释的部分。对每场目标比赛，分别取过去 180 天两队各自的残差，沿用开赛加 24 小时的结果可得性代理。每队的样本方差用 20 张等效地图向历史池收缩，再将两队的方差平均后开平方。各训练折的三分位点划分低、中、高波动，缺少历史总体方差时记为未知。该代理衡量组织历史上的分差残差，仍会受到阵容和赛程变化影响。本轮仅用它检查模型。
+
+在每个分组 $G$ 中，用实际误差的 RMSE 对照模型预计的 RMS 标准差。
+
+$$
+\mathrm{RMSE}_G=\sqrt{\mathrm{mean}_{i\in G}(D_i-\mu_i)^2},
+\qquad
+\mathrm{Spread}_G=\sqrt{\mathrm{mean}_{i\in G}\sigma_i^2}.
+$$
+
+条件均值和方差校准时，两者应接近。RMSE 偏大也可能是模型均值偏了，所以再比较区间的实测覆盖与模型分配给区间的平均概率。整数端点使名义 80% 的区间通常包含略多于 80% 的概率。 [RMS spread–RMSE comparison](https://journals.ametsoc.org/view/journals/hydr/15/4/jhm-d-14-0008_1.xml)
+
+| OT + form 的历史波动组 | 地图数 | 预计 Spread（回合） | 实际 RMSE（回合） | 80% 区间的模型概率 / 实测覆盖 |
+| --- | ---: | ---: | ---: | ---: |
+| 低 | 312 | 5.77 | 5.61 | 83.4% / 84.3% |
+| 中 | 344 | 5.86 | 6.17 | 83.3% / 78.2% |
+| 高 | 352 | 5.84 | 5.86 | 83.3% / 83.8% |
+| 总体 | 1,008 | 5.82 | 5.89 | 83.3% / 82.0% |
+
+整体波动量级接近，但预测 spread 在三个历史组都约为 5.8 回合。实测最难的是中间组，实际覆盖少于模型分配约 5.1 个百分点。系列重抽样区间约为 −9.55 到 −0.88 个百分点，供探索使用。历史代理本身的分组均值只从 5.57 到 6.01 回合，样本也限于回顾式筛选的 wanted 比赛。这次结果还不足以用「历史上更波动」直接推出未来需要给更宽的区间。配对区间保留同系列依赖，跨系列同队相关仍可能影响区间。
+
+### 给读者的单场预测
+
+输出期望分差、胜率，以及五个互斥结局的概率。用五回合作为常规大比分胜负的门槛，剩下常规胜负是两至四回合。加时单列。验证集中按模型胜率最接近 60% 选中的一张 Dust2，Team 1 的期望分差是 **+1.1 回合**，胜率 **60.0%**。常规大胜、常规小胜、加时、常规小负和常规大负的概率分别为 **31.4%、22.0%、13.3%、13.8%、19.6%**。该次模型给 OT 后 Team 1 的参考胜率为 50%，所以前两项与一半 OT 概率之和便是最终胜率。80% 区间为 [−7, +8]，可留给需要看尾部范围的读者。
+
+## 6 · BO3 局间条件预测
 
 当前分类器每行预测一张**已进行地图**，样本包含 BO3 里的地图。要预测系列赛，把按真实顺序提供的地图概率组合到先赢两图的结果树。零更新先冻结三个地图概率。若已赢第一图，系列胜率为 $p_2+(1-p_2)p_3$。若已输第一图，胜率为 $p_2p_3$。打到 1–1 时，只剩 $p_3$。这要求按当时已知的地图和名单提供剩余概率。
 
@@ -124,12 +177,13 @@ $$
 
 这 7 场已逐场对照赛程或录像，赛制均为 BO3，真实地图顺序均与升序 game ID 不同。例如 BLAST 记录的 Virtus.pro 对 Falcons 是 Mirage、Ancient、Inferno。其余档案仍需要独立的顺序证据。 [逐场核验表](../reports/part2_alternate/bo3_format_review.csv) · [BLAST 赛事回顾](https://blast.tv/cs/news/blast-open-lisbon-day-five-recap)
 
-## 6 · 运行与核对
+## 7 · 运行与核对
 
 ```bash
 python scripts/run_alternate_baselines.py
+python scripts/run_margin_diagnostics.py
 python scripts/run_alternate_baselines.py --bo3 0.60 0.55 0.60 --observed W
 python scripts/run_alternate_baselines.py --bo3 '?' '?' 0.60 --observed WL
 ```
 
-第一个命令是在 CPU 上跑小型开发比较，输出位于 [reports/part2_alternate](../reports/part2_alternate/)。查看 `map_metrics.csv` 与 `score_metrics.csv`，再用对应的配对区间检查改善幅度。预测区间的指标与选定示例如 [prediction_interval_metrics.csv](../reports/part2_alternate/prediction_interval_metrics.csv) 和 [prediction_interval_examples.csv](../reports/part2_alternate/prediction_interval_examples.csv) 所示。训练尺度、原单位系数和 OT 分布保存在 `fitted_state.json`，地图顺序核对与示例结果在 `summary.json`。后两个命令只使用所给的 BO3 假设。
+前两个命令在 CPU 上跑开发比较。输出位于 [reports/part2_alternate](../reports/part2_alternate/)。`map_metrics.csv` 和 `score_metrics.csv` 给胜负和分差的基本指标。预测区间的指标见 [prediction_interval_metrics.csv](../reports/part2_alternate/prediction_interval_metrics.csv)，固定窗口和赛前历史波动分组见 [margin_variability_metrics.csv](../reports/part2_alternate/margin_variability_metrics.csv)，单图预测见 [interpretable_margin_example.csv](../reports/part2_alternate/interpretable_margin_example.csv)。训练尺度、原单位系数和 OT 分布保存在 `fitted_state.json`，地图顺序核对在 `summary.json`。最后两个命令使用所给的 BO3 假设。

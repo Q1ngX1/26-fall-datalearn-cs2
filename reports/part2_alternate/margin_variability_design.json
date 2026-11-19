@@ -1,0 +1,20 @@
+{
+  "history_residual_maps": 6544,
+  "volatility_history_days": 180,
+  "availability_delay_hours": 24,
+  "prior_pseudo_maps": 20,
+  "fixed_interval_radius_rounds": 2,
+  "training_volatility_tertiles": {
+    "A": [
+      5.69139421134514,
+      5.8838301359571075
+    ],
+    "B": [
+      5.699639653838936,
+      5.8776200638558525
+    ]
+  },
+  "volatility_is_diagnostic_not_a_model_input": true,
+  "example_selected_by": "Form OT forecast closest to 0.60 win probability",
+  "reserved_outcomes_evaluated": false
+}
