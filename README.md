@@ -9,6 +9,7 @@ A DataLearn research project studying professional Tier 1 CS2. We examine how se
 | [Part I: EDA research report](notebooks/01_eda_report.ipynb) | Paper-style report covering E1–E9, formulas, results, figures and evidence limits. |
 | [Part II: probability-model development](notebooks/02_model_training.ipynb) | Research notebook with training matrix diagnostics and a runnable, chronological model comparison. |
 | [Part II methods and handoff](docs/part2_methodology.md) | Estimator formulas, historical windows, sensitivity studies and instructions for the teammate running the search. |
+| [Lightweight baselines and BO3](docs/part2_alternate.md) | Executed logistic and overtime-aware score comparisons, feature units, and a conditional BO3 calculator. |
 | [Data readiness](reports/data_readiness/readiness.json) | Current checks and question-by-question readiness. |
 | [Data workflow](docs/data_workflow.md) | Canonical tables, evidence fields, source checks and reproduction instructions. |
 
@@ -121,6 +122,8 @@ python scripts/run_part2.py --profile extended --device auto --workers 8
 `--device auto` selects CUDA for the XGBoost challenger when the detected GPU and installed build support it. On Windows, see [XGBoost's installation guide](https://xgboost.readthedocs.io/en/stable/install.html) for the Visual C++ runtime if needed. The optional device path can be selected explicitly with `--device cpu` or `--device cuda`.
 
 Formal results are written to `reports/part2_runs/<profile>/`. Start with `summary.json`, `window_by_fold.csv`, `model_comparison.csv`, and `paired_intervals.csv`. Rerunning the same command reuses completed fit checkpoints. In the notebook, set `RUN_STUDIES = True` and select the desired profile to launch the study there.
+
+Run `python scripts/run_alternate_baselines.py` for the CPU-only comparison using the original player rates, form, and separate regulation and overtime outcomes. The [baseline report](docs/part2_alternate.md) also gives an example BO3 calculation using an observed series score and supplied map probabilities.
 
 The final evaluation uses the separate freeze and evaluation commands in the [Part II methods and handoff](docs/part2_methodology.md#7--冻结与最终评价).
 

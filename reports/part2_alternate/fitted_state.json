@@ -1,0 +1,1036 @@
+{
+  "A": {
+    "cutoff": "2026-01-01T00:00:00+00:00",
+    "train_maps": 1938,
+    "training_overtimes": 247,
+    "validation_maps": 458,
+    "form_only": {
+      "intercept": 0.0,
+      "penalty": null,
+      "training_rms": {
+        "form": 0.09989553046448366
+      },
+      "coefficient_per_raw_unit": {
+        "form": 4.63231544215436
+      }
+    },
+    "raw_player4": {
+      "intercept": 0.0,
+      "penalty": null,
+      "training_rms": {
+        "kd": 0.07451006577857953,
+        "apr": 0.01895018906345705,
+        "kast": 0.0222043276026685,
+        "adr": 2.3334922677428858
+      },
+      "coefficient_per_raw_unit": {
+        "kd": 8.63098329171317,
+        "apr": -0.7236562731284517,
+        "kast": -12.187768591770554,
+        "adr": 0.04976088914168345
+      }
+    },
+    "raw_player4_plus_form": {
+      "intercept": 0.0,
+      "penalty": null,
+      "training_rms": {
+        "kd": 0.07451006577857953,
+        "apr": 0.01895018906345705,
+        "kast": 0.0222043276026685,
+        "adr": 2.3334922677428858,
+        "form": 0.09989553046448366
+      },
+      "coefficient_per_raw_unit": {
+        "kd": 5.985169819564952,
+        "apr": -2.1413800574125688,
+        "kast": -10.034711754873452,
+        "adr": 0.05537857211369542,
+        "form": 2.4400847674257697
+      }
+    },
+    "ridge_D_reference": {
+      "method": "ridge",
+      "parameters": {
+        "lambda": 0.01
+      },
+      "training_maps": 1938,
+      "seed": 20261112,
+      "compute_device": "cpu",
+      "preprocessing": {
+        "input_columns": [
+          "team1_kd",
+          "team1_apr",
+          "team1_kast",
+          "team1_adr",
+          "team2_kd",
+          "team2_apr",
+          "team2_kast",
+          "team2_adr",
+          "roster_days_diff",
+          "form_diff",
+          "map_wr_diff",
+          "map_exp_diff",
+          "observed_start_gap_diff",
+          "delayed_map_load_diff",
+          "age_diff",
+          "native_language_diff",
+          "history_log_rounds_diff",
+          "low_history_fraction_diff",
+          "cold_start_fraction_diff",
+          "age_missing_fraction_diff",
+          "language_missing_diff",
+          "rest_missing_diff",
+          "archive_left_censored_any",
+          "language_unknown_any"
+        ],
+        "parameters": {
+          "team1_kd": {
+            "median": 1.011974338605,
+            "mean": 1.0176494365347406,
+            "std": 0.06169580715711095,
+            "pooled_columns": [
+              "team1_kd",
+              "team2_kd"
+            ]
+          },
+          "team2_kd": {
+            "median": 1.011974338605,
+            "mean": 1.0176494365347406,
+            "std": 0.06169580715711095,
+            "pooled_columns": [
+              "team1_kd",
+              "team2_kd"
+            ]
+          },
+          "team1_apr": {
+            "median": 0.23602333857649999,
+            "mean": 0.23512920631593653,
+            "std": 0.013416084500835758,
+            "pooled_columns": [
+              "team1_apr",
+              "team2_apr"
+            ]
+          },
+          "team2_apr": {
+            "median": 0.23602333857649999,
+            "mean": 0.23512920631593653,
+            "std": 0.013416084500835758,
+            "pooled_columns": [
+              "team1_apr",
+              "team2_apr"
+            ]
+          },
+          "team1_kast": {
+            "median": 0.720452341698,
+            "mean": 0.7219066272129113,
+            "std": 0.017546515902559894,
+            "pooled_columns": [
+              "team1_kast",
+              "team2_kast"
+            ]
+          },
+          "team2_kast": {
+            "median": 0.720452341698,
+            "mean": 0.7219066272129113,
+            "std": 0.017546515902559894,
+            "pooled_columns": [
+              "team1_kast",
+              "team2_kast"
+            ]
+          },
+          "team1_adr": {
+            "median": 73.3588825307,
+            "mean": 73.26139271182318,
+            "std": 1.822219694428129,
+            "pooled_columns": [
+              "team1_adr",
+              "team2_adr"
+            ]
+          },
+          "team2_adr": {
+            "median": 73.3588825307,
+            "mean": 73.26139271182318,
+            "std": 1.822219694428129,
+            "pooled_columns": [
+              "team1_adr",
+              "team2_adr"
+            ]
+          },
+          "roster_days_diff": {
+            "median": 0.0,
+            "mean": 0.19711042311661506,
+            "std": 9.32380199832713,
+            "pooled_columns": [
+              "roster_days_diff"
+            ]
+          },
+          "form_diff": {
+            "median": -0.0022688598979,
+            "mean": -0.010120554386695691,
+            "std": 0.09938154449235793,
+            "pooled_columns": [
+              "form_diff"
+            ]
+          },
+          "map_wr_diff": {
+            "median": 0.0,
+            "mean": -0.007964515387831026,
+            "std": 0.15323176425144258,
+            "pooled_columns": [
+              "map_wr_diff"
+            ]
+          },
+          "map_exp_diff": {
+            "median": 0.0,
+            "mean": 0.20278637770897834,
+            "std": 4.638383903817712,
+            "pooled_columns": [
+              "map_exp_diff"
+            ]
+          },
+          "observed_start_gap_diff": {
+            "median": 0.0,
+            "mean": 1.169931057217367,
+            "std": 28.99526003052067,
+            "pooled_columns": [
+              "observed_start_gap_diff"
+            ]
+          },
+          "delayed_map_load_diff": {
+            "median": 0.0,
+            "mean": 0.29256965944272445,
+            "std": 3.7513749115607875,
+            "pooled_columns": [
+              "delayed_map_load_diff"
+            ]
+          },
+          "history_log_rounds_diff": {
+            "median": 0.0141154206094,
+            "mean": 0.0249075234284443,
+            "std": 1.4714714347349582,
+            "pooled_columns": [
+              "history_log_rounds_diff"
+            ]
+          },
+          "low_history_fraction_diff": {
+            "median": 0.0,
+            "mean": 0.0001031991744066053,
+            "std": 0.27307821732269855,
+            "pooled_columns": [
+              "low_history_fraction_diff"
+            ]
+          },
+          "cold_start_fraction_diff": {
+            "median": 0.0,
+            "mean": 0.004953560371517026,
+            "std": 0.18413948730388432,
+            "pooled_columns": [
+              "cold_start_fraction_diff"
+            ]
+          },
+          "rest_missing_diff": {
+            "median": 0.0,
+            "mean": -0.0041279669762641896,
+            "std": 0.09628543807470215,
+            "pooled_columns": [
+              "rest_missing_diff"
+            ]
+          }
+        },
+        "inactive": {
+          "age_diff": "all_missing_in_train",
+          "native_language_diff": "all_missing_in_train",
+          "age_missing_fraction_diff": "constant_in_train",
+          "language_missing_diff": "constant_in_train",
+          "archive_left_censored_any": "constant_in_train",
+          "language_unknown_any": "constant_in_train"
+        },
+        "fitted_only_on": "training_rows",
+        "scale_ddof": 0
+      },
+      "output_columns": [
+        "team1_kd",
+        "team2_kd",
+        "team1_apr",
+        "team2_apr",
+        "team1_kast",
+        "team2_kast",
+        "team1_adr",
+        "team2_adr",
+        "roster_days_diff",
+        "form_diff",
+        "map_wr_diff",
+        "map_exp_diff",
+        "observed_start_gap_diff",
+        "delayed_map_load_diff",
+        "history_log_rounds_diff",
+        "low_history_fraction_diff",
+        "cold_start_fraction_diff",
+        "rest_missing_diff"
+      ],
+      "basis": null,
+      "regularization_C": 0.05159958720330238,
+      "coefficients": {
+        "team1_kd": 0.18565950643119045,
+        "team2_kd": -0.16968307932755916,
+        "team1_apr": 0.010650386470214148,
+        "team2_apr": 0.10386670590335753,
+        "team1_kast": -0.14933513043611282,
+        "team2_kast": 0.0015346663123724674,
+        "team1_adr": 0.16274613605090182,
+        "team2_adr": -0.1572454788992866,
+        "roster_days_diff": 0.08692505030857972,
+        "form_diff": 0.14245186565819276,
+        "map_wr_diff": 0.08485957793109661,
+        "map_exp_diff": 0.09818002911450158,
+        "observed_start_gap_diff": 0.12264683857083837,
+        "delayed_map_load_diff": -0.10022492761496658,
+        "history_log_rounds_diff": 0.19836504750323164,
+        "low_history_fraction_diff": -0.04861196852345192,
+        "cold_start_fraction_diff": -0.000986644999369437,
+        "rest_missing_diff": 0.01704052448029559
+      },
+      "fit_warnings": [],
+      "separation_risk_diagnostic": false,
+      "n_iter": [
+        33
+      ]
+    },
+    "pooled_OT": {
+      "conditional": false,
+      "shrinkage": null,
+      "abs_form_training_cutpoints": [],
+      "bin_counts": [
+        {
+          "maps": 1938,
+          "overtime_maps": 247
+        }
+      ],
+      "bin_overtime_rates": [
+        0.12783505154639174
+      ],
+      "bin_regulation_magnitude_probabilities": [
+        [
+          0.15091015854374634,
+          0.11861421021726365,
+          0.1250733998825602,
+          0.12566059894304168,
+          0.11215502055196712,
+          0.09453904873752202,
+          0.09336465061655902,
+          0.06576629477392835,
+          0.057545507927187316,
+          0.03992953611274222,
+          0.012331180270111567,
+          0.004110393423370522
+        ]
+      ],
+      "pooled_overtime_magnitude_probabilities": [
+        0.368,
+        0.388,
+        0.244
+      ],
+      "overtime_team1_win_probability": 0.5,
+      "regulation_winner": null
+    },
+    "form_OT": {
+      "conditional": true,
+      "shrinkage": 50.0,
+      "abs_form_training_cutpoints": [
+        0.0394736842105,
+        0.09304505501259999
+      ],
+      "bin_counts": [
+        {
+          "maps": 645,
+          "overtime_maps": 98
+        },
+        {
+          "maps": 647,
+          "overtime_maps": 86
+        },
+        {
+          "maps": 646,
+          "overtime_maps": 63
+        }
+      ],
+      "bin_overtime_rates": [
+        0.15020396054290588,
+        0.1325563164667426,
+        0.09970079393293045
+      ],
+      "bin_regulation_magnitude_probabilities": [
+        [
+          0.1650678524743506,
+          0.1271871197836904,
+          0.11935288106219095,
+          0.11102685083275056,
+          0.08812018597587665,
+          0.09669506270833518,
+          0.07984628564627798,
+          0.07920990743500236,
+          0.07182123181969743,
+          0.04354518727912414,
+          0.012758055299004319,
+          0.005369379683699374
+        ],
+        [
+          0.1449189982441691,
+          0.139002799526781,
+          0.1280747463079018,
+          0.13957942708208199,
+          0.12210761215646211,
+          0.07647619056771866,
+          0.10256666535323723,
+          0.05448169351668807,
+          0.043988994102061155,
+          0.03436411915816221,
+          0.012465726699681799,
+          0.001973027285054871
+        ],
+        [
+          0.14462165549318692,
+          0.09151771012774594,
+          0.12836282779483096,
+          0.12682943119613285,
+          0.12576263985402583,
+          0.1101531634073872,
+          0.09742216829514684,
+          0.06364662675939402,
+          0.05667816018382206,
+          0.041068683737183434,
+          0.010452699863357943,
+          0.003484233287785981
+        ]
+      ],
+      "pooled_overtime_magnitude_probabilities": [
+        0.368,
+        0.388,
+        0.244
+      ],
+      "overtime_team1_win_probability": 0.5,
+      "regulation_winner": {
+        "intercept": 0.0,
+        "penalty": null,
+        "training_rms": {
+          "form": 0.10013565344964971
+        },
+        "coefficient_per_raw_unit": {
+          "form": 5.155347338973842
+        }
+      }
+    },
+    "player4_form_OT": {
+      "conditional": true,
+      "shrinkage": 50.0,
+      "abs_form_training_cutpoints": [
+        0.0394736842105,
+        0.09304505501259999
+      ],
+      "bin_counts": [
+        {
+          "maps": 645,
+          "overtime_maps": 98
+        },
+        {
+          "maps": 647,
+          "overtime_maps": 86
+        },
+        {
+          "maps": 646,
+          "overtime_maps": 63
+        }
+      ],
+      "bin_overtime_rates": [
+        0.15020396054290588,
+        0.1325563164667426,
+        0.09970079393293045
+      ],
+      "bin_regulation_magnitude_probabilities": [
+        [
+          0.1650678524743506,
+          0.1271871197836904,
+          0.11935288106219095,
+          0.11102685083275056,
+          0.08812018597587665,
+          0.09669506270833518,
+          0.07984628564627798,
+          0.07920990743500236,
+          0.07182123181969743,
+          0.04354518727912414,
+          0.012758055299004319,
+          0.005369379683699374
+        ],
+        [
+          0.1449189982441691,
+          0.139002799526781,
+          0.1280747463079018,
+          0.13957942708208199,
+          0.12210761215646211,
+          0.07647619056771866,
+          0.10256666535323723,
+          0.05448169351668807,
+          0.043988994102061155,
+          0.03436411915816221,
+          0.012465726699681799,
+          0.001973027285054871
+        ],
+        [
+          0.14462165549318692,
+          0.09151771012774594,
+          0.12836282779483096,
+          0.12682943119613285,
+          0.12576263985402583,
+          0.1101531634073872,
+          0.09742216829514684,
+          0.06364662675939402,
+          0.05667816018382206,
+          0.041068683737183434,
+          0.010452699863357943,
+          0.003484233287785981
+        ]
+      ],
+      "pooled_overtime_magnitude_probabilities": [
+        0.368,
+        0.388,
+        0.244
+      ],
+      "overtime_team1_win_probability": 0.5,
+      "regulation_winner": {
+        "intercept": 0.0,
+        "penalty": null,
+        "training_rms": {
+          "kd": 0.07479821163829715,
+          "apr": 0.018893118829137863,
+          "kast": 0.0222608992593788,
+          "adr": 2.3344524992092897,
+          "form": 0.10013565344964971
+        },
+        "coefficient_per_raw_unit": {
+          "kd": 5.109755295339864,
+          "apr": -4.295391929990217,
+          "kast": -10.368958851696693,
+          "adr": 0.10242244161198201,
+          "form": 2.932813871991749
+        }
+      }
+    }
+  },
+  "B": {
+    "cutoff": "2026-04-01T00:00:00+00:00",
+    "train_maps": 2396,
+    "training_overtimes": 310,
+    "validation_maps": 550,
+    "form_only": {
+      "intercept": 0.0,
+      "penalty": null,
+      "training_rms": {
+        "form": 0.10136129835292591
+      },
+      "coefficient_per_raw_unit": {
+        "form": 4.549637576505892
+      }
+    },
+    "raw_player4": {
+      "intercept": 0.0,
+      "penalty": null,
+      "training_rms": {
+        "kd": 0.07548573961133426,
+        "apr": 0.018933757227631923,
+        "kast": 0.02264352866331348,
+        "adr": 2.2956546850806667
+      },
+      "coefficient_per_raw_unit": {
+        "kd": 7.844978913541325,
+        "apr": 1.5381910426024754,
+        "kast": -9.634264687180526,
+        "adr": 0.025641927660327045
+      }
+    },
+    "raw_player4_plus_form": {
+      "intercept": 0.0,
+      "penalty": null,
+      "training_rms": {
+        "kd": 0.07548573961133426,
+        "apr": 0.018933757227631923,
+        "kast": 0.02264352866331348,
+        "adr": 2.2956546850806667,
+        "form": 0.10136129835292591
+      },
+      "coefficient_per_raw_unit": {
+        "kd": 4.478682719708973,
+        "apr": -0.6938223704228357,
+        "kast": -7.051113281939363,
+        "adr": 0.04606023617694316,
+        "form": 2.8127684425807433
+      }
+    },
+    "ridge_D_reference": {
+      "method": "ridge",
+      "parameters": {
+        "lambda": 0.01
+      },
+      "training_maps": 2396,
+      "seed": 20261112,
+      "compute_device": "cpu",
+      "preprocessing": {
+        "input_columns": [
+          "team1_kd",
+          "team1_apr",
+          "team1_kast",
+          "team1_adr",
+          "team2_kd",
+          "team2_apr",
+          "team2_kast",
+          "team2_adr",
+          "roster_days_diff",
+          "form_diff",
+          "map_wr_diff",
+          "map_exp_diff",
+          "observed_start_gap_diff",
+          "delayed_map_load_diff",
+          "age_diff",
+          "native_language_diff",
+          "history_log_rounds_diff",
+          "low_history_fraction_diff",
+          "cold_start_fraction_diff",
+          "age_missing_fraction_diff",
+          "language_missing_diff",
+          "rest_missing_diff",
+          "archive_left_censored_any",
+          "language_unknown_any"
+        ],
+        "parameters": {
+          "team1_kd": {
+            "median": 1.01000677537,
+            "mean": 1.0159502953530575,
+            "std": 0.06125524928305594,
+            "pooled_columns": [
+              "team1_kd",
+              "team2_kd"
+            ]
+          },
+          "team2_kd": {
+            "median": 1.01000677537,
+            "mean": 1.0159502953530575,
+            "std": 0.06125524928305594,
+            "pooled_columns": [
+              "team1_kd",
+              "team2_kd"
+            ]
+          },
+          "team1_apr": {
+            "median": 0.236162629371,
+            "mean": 0.23538731637917634,
+            "std": 0.01341026721917434,
+            "pooled_columns": [
+              "team1_apr",
+              "team2_apr"
+            ]
+          },
+          "team2_apr": {
+            "median": 0.236162629371,
+            "mean": 0.23538731637917634,
+            "std": 0.01341026721917434,
+            "pooled_columns": [
+              "team1_apr",
+              "team2_apr"
+            ]
+          },
+          "team1_kast": {
+            "median": 0.719941655484,
+            "mean": 0.7213520937976663,
+            "std": 0.017601594315598386,
+            "pooled_columns": [
+              "team1_kast",
+              "team2_kast"
+            ]
+          },
+          "team2_kast": {
+            "median": 0.719941655484,
+            "mean": 0.7213520937976663,
+            "std": 0.017601594315598386,
+            "pooled_columns": [
+              "team1_kast",
+              "team2_kast"
+            ]
+          },
+          "team1_adr": {
+            "median": 73.04500901899999,
+            "mean": 73.04111214289071,
+            "std": 1.8306203063129594,
+            "pooled_columns": [
+              "team1_adr",
+              "team2_adr"
+            ]
+          },
+          "team2_adr": {
+            "median": 73.04500901899999,
+            "mean": 73.04111214289071,
+            "std": 1.8306203063129594,
+            "pooled_columns": [
+              "team1_adr",
+              "team2_adr"
+            ]
+          },
+          "roster_days_diff": {
+            "median": 0.0,
+            "mean": 0.05884808013355593,
+            "std": 9.0761640538195,
+            "pooled_columns": [
+              "roster_days_diff"
+            ]
+          },
+          "form_diff": {
+            "median": -0.000704225352113,
+            "mean": -0.0107334614975115,
+            "std": 0.1007913964982741,
+            "pooled_columns": [
+              "form_diff"
+            ]
+          },
+          "map_wr_diff": {
+            "median": 0.0,
+            "mean": -0.009113989887272085,
+            "std": 0.15566135331351713,
+            "pooled_columns": [
+              "map_wr_diff"
+            ]
+          },
+          "map_exp_diff": {
+            "median": 0.0,
+            "mean": 0.0496661101836394,
+            "std": 4.58508368255114,
+            "pooled_columns": [
+              "map_exp_diff"
+            ]
+          },
+          "observed_start_gap_diff": {
+            "median": 0.0,
+            "mean": 1.401914069745483,
+            "std": 30.432477910997548,
+            "pooled_columns": [
+              "observed_start_gap_diff"
+            ]
+          },
+          "delayed_map_load_diff": {
+            "median": 0.0,
+            "mean": 0.18614357262103506,
+            "std": 3.8003701145766757,
+            "pooled_columns": [
+              "delayed_map_load_diff"
+            ]
+          },
+          "history_log_rounds_diff": {
+            "median": -0.00155279534306,
+            "mean": 0.001154887969227137,
+            "std": 1.4317073085689882,
+            "pooled_columns": [
+              "history_log_rounds_diff"
+            ]
+          },
+          "low_history_fraction_diff": {
+            "median": 0.0,
+            "mean": 0.00025041736227045063,
+            "std": 0.2727157749112957,
+            "pooled_columns": [
+              "low_history_fraction_diff"
+            ]
+          },
+          "cold_start_fraction_diff": {
+            "median": 0.0,
+            "mean": 0.0039232053422370615,
+            "std": 0.1750782342056369,
+            "pooled_columns": [
+              "cold_start_fraction_diff"
+            ]
+          },
+          "rest_missing_diff": {
+            "median": 0.0,
+            "mean": -0.00333889816360601,
+            "std": 0.08661046488252208,
+            "pooled_columns": [
+              "rest_missing_diff"
+            ]
+          }
+        },
+        "inactive": {
+          "age_diff": "all_missing_in_train",
+          "native_language_diff": "all_missing_in_train",
+          "age_missing_fraction_diff": "constant_in_train",
+          "language_missing_diff": "constant_in_train",
+          "archive_left_censored_any": "constant_in_train",
+          "language_unknown_any": "constant_in_train"
+        },
+        "fitted_only_on": "training_rows",
+        "scale_ddof": 0
+      },
+      "output_columns": [
+        "team1_kd",
+        "team2_kd",
+        "team1_apr",
+        "team2_apr",
+        "team1_kast",
+        "team2_kast",
+        "team1_adr",
+        "team2_adr",
+        "roster_days_diff",
+        "form_diff",
+        "map_wr_diff",
+        "map_exp_diff",
+        "observed_start_gap_diff",
+        "delayed_map_load_diff",
+        "history_log_rounds_diff",
+        "low_history_fraction_diff",
+        "cold_start_fraction_diff",
+        "rest_missing_diff"
+      ],
+      "basis": null,
+      "regularization_C": 0.041736227045075125,
+      "coefficients": {
+        "team1_kd": 0.04965622238115731,
+        "team2_kd": -0.22879789752047483,
+        "team1_apr": 0.025490617083545147,
+        "team2_apr": 0.06154165263443904,
+        "team1_kast": -0.09458735020505957,
+        "team2_kast": 0.0051979907349791465,
+        "team1_adr": 0.1923018234537244,
+        "team2_adr": -0.06682366802567018,
+        "roster_days_diff": 0.09135162627688126,
+        "form_diff": 0.16729441706931775,
+        "map_wr_diff": 0.0673724621700205,
+        "map_exp_diff": 0.0748091992313081,
+        "observed_start_gap_diff": 0.027996689223822868,
+        "delayed_map_load_diff": -0.0875357661488159,
+        "history_log_rounds_diff": 0.12329489536727037,
+        "low_history_fraction_diff": -0.04283767269999796,
+        "cold_start_fraction_diff": -0.01009459702339076,
+        "rest_missing_diff": 0.005637609283517802
+      },
+      "fit_warnings": [],
+      "separation_risk_diagnostic": false,
+      "n_iter": [
+        30
+      ]
+    },
+    "pooled_OT": {
+      "conditional": false,
+      "shrinkage": null,
+      "abs_form_training_cutpoints": [],
+      "bin_counts": [
+        {
+          "maps": 2396,
+          "overtime_maps": 310
+        }
+      ],
+      "bin_overtime_rates": [
+        0.12969140950792327
+      ],
+      "bin_regulation_magnitude_probabilities": [
+        [
+          0.14918970448045757,
+          0.11868446139180172,
+          0.12583412774070543,
+          0.12583412774070543,
+          0.11391801715919923,
+          0.09342230695900858,
+          0.09199237368922783,
+          0.06625357483317446,
+          0.05910390848427073,
+          0.03908484270734033,
+          0.01334604385128694,
+          0.003336510962821735
+        ]
+      ],
+      "pooled_overtime_magnitude_probabilities": [
+        0.38338658146964855,
+        0.38977635782747605,
+        0.2268370607028754
+      ],
+      "overtime_team1_win_probability": 0.5,
+      "regulation_winner": null
+    },
+    "form_OT": {
+      "conditional": true,
+      "shrinkage": 50.0,
+      "abs_form_training_cutpoints": [
+        0.0411764705882,
+        0.0949711329458
+      ],
+      "bin_counts": [
+        {
+          "maps": 798,
+          "overtime_maps": 113
+        },
+        {
+          "maps": 799,
+          "overtime_maps": 113
+        },
+        {
+          "maps": 799,
+          "overtime_maps": 84
+        }
+      ],
+      "bin_overtime_rates": [
+        0.14090161612664642,
+        0.14073565427019571,
+        0.10657782152579054
+      ],
+      "bin_regulation_magnitude_probabilities": [
+        [
+          0.16116936765173182,
+          0.1332438409110069,
+          0.12556694746535413,
+          0.10924041685310922,
+          0.09074272225572783,
+          0.0934300889087761,
+          0.08516954923055972,
+          0.07389480100905949,
+          0.06796625227784155,
+          0.042114615150159206,
+          0.013152792098727002,
+          0.004308606187947057
+        ],
+        [
+          0.14328734405437893,
+          0.13034541177933437,
+          0.1158854706345588,
+          0.1457767749823849,
+          0.13138030007874993,
+          0.07699879802710656,
+          0.09864078625606167,
+          0.061566139594645006,
+          0.05021086334811622,
+          0.031187828988270404,
+          0.013134921457288513,
+          0.0015853607991047375
+        ],
+        [
+          0.14439148395297108,
+          0.09403166414325502,
+          0.13632902795690885,
+          0.12325713253207225,
+          0.11986392269014373,
+          0.10937400699078488,
+          0.09228708324766195,
+          0.06315382842046892,
+          0.05876496133884122,
+          0.043077440699826164,
+          0.012636996330149471,
+          0.002832451696916453
+        ]
+      ],
+      "pooled_overtime_magnitude_probabilities": [
+        0.38338658146964855,
+        0.38977635782747605,
+        0.2268370607028754
+      ],
+      "overtime_team1_win_probability": 0.5,
+      "regulation_winner": {
+        "intercept": 0.0,
+        "penalty": null,
+        "training_rms": {
+          "form": 0.10186946396543685
+        },
+        "coefficient_per_raw_unit": {
+          "form": 4.986896037765654
+        }
+      }
+    },
+    "player4_form_OT": {
+      "conditional": true,
+      "shrinkage": 50.0,
+      "abs_form_training_cutpoints": [
+        0.0411764705882,
+        0.0949711329458
+      ],
+      "bin_counts": [
+        {
+          "maps": 798,
+          "overtime_maps": 113
+        },
+        {
+          "maps": 799,
+          "overtime_maps": 113
+        },
+        {
+          "maps": 799,
+          "overtime_maps": 84
+        }
+      ],
+      "bin_overtime_rates": [
+        0.14090161612664642,
+        0.14073565427019571,
+        0.10657782152579054
+      ],
+      "bin_regulation_magnitude_probabilities": [
+        [
+          0.16116936765173182,
+          0.1332438409110069,
+          0.12556694746535413,
+          0.10924041685310922,
+          0.09074272225572783,
+          0.0934300889087761,
+          0.08516954923055972,
+          0.07389480100905949,
+          0.06796625227784155,
+          0.042114615150159206,
+          0.013152792098727002,
+          0.004308606187947057
+        ],
+        [
+          0.14328734405437893,
+          0.13034541177933437,
+          0.1158854706345588,
+          0.1457767749823849,
+          0.13138030007874993,
+          0.07699879802710656,
+          0.09864078625606167,
+          0.061566139594645006,
+          0.05021086334811622,
+          0.031187828988270404,
+          0.013134921457288513,
+          0.0015853607991047375
+        ],
+        [
+          0.14439148395297108,
+          0.09403166414325502,
+          0.13632902795690885,
+          0.12325713253207225,
+          0.11986392269014373,
+          0.10937400699078488,
+          0.09228708324766195,
+          0.06315382842046892,
+          0.05876496133884122,
+          0.043077440699826164,
+          0.012636996330149471,
+          0.002832451696916453
+        ]
+      ],
+      "pooled_overtime_magnitude_probabilities": [
+        0.38338658146964855,
+        0.38977635782747605,
+        0.2268370607028754
+      ],
+      "overtime_team1_win_probability": 0.5,
+      "regulation_winner": {
+        "intercept": 0.0,
+        "penalty": null,
+        "training_rms": {
+          "kd": 0.07564764094952248,
+          "apr": 0.01884379077136479,
+          "kast": 0.02269510557649713,
+          "adr": 2.2966823488413715,
+          "form": 0.10186946396543685
+        },
+        "coefficient_per_raw_unit": {
+          "kd": 3.4828224012487774,
+          "apr": -1.9416720391539435,
+          "kast": -7.413136663185049,
+          "adr": 0.09259295337540727,
+          "form": 3.3025501540285642
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "evaluation": "fixed development folds A/B, all maps equally weighted in the headline table",
+  "training_horizon": "2025plus",
+  "historical_features": "90 days, uniform, original frozen rates with historical shrinkage",
+  "validation_maps": 1008,
+  "validation_series": 468,
+  "development_end_exclusive": "2026-07-01",
+  "reserved_model_performance_evaluated": false,
+  "feature_release_sha256": {
+    "feature_snapshots.csv": "cb581d776503f5a079b40f17821b3aa3cb994bcea62ae91628cb841593e2615f",
+    "split_manifest.csv.gz": "ceb3a208ff27435c3177ed06a964cc3a96141538a82b0c9a35765f4f7507cdaf",
+    "inner_split_manifest.csv.gz": "86239990d339a7786edaddc018e616e6ee94a08a6e721bcb20b5d16456e0b239"
+  },
+  "bo3": {
+    "historical_update_fit": false,
+    "reason": "Verified map order, pre-known veto and decision times are absent from the release",
+    "map_order_audit": {
+      "eligible_bo3_with_observed_maps": 1180,
+      "complete_score_consistent_bo3": 1023,
+      "complete_three_map_series": 406,
+      "impossible_game_id_order_series": [
+        "1994814",
+        "2357022",
+        "2759438",
+        "4949146",
+        "5295972",
+        "7301753",
+        "7302563"
+      ],
+      "bo3_series_with_only_one_timestamp": 1180
+    },
+    "example_known_map_probabilities": [
+      0.6,
+      0.55,
+      0.6
+    ],
+    "example_team1_chances": {
+      "pre_series": 0.624,
+      "after_W": 0.8200000000000001,
+      "after_L": 0.33,
+      "after_WL": 0.6
+    }
+  }
+}
