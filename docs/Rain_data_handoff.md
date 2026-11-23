@@ -1,6 +1,6 @@
 # Rain 数据处理交接 V2
 
-2026-11-15。数据源基准为 d6bf3aa7def949f017722d326e4c82497d3e2215。以 Final csv 的五张 aligned 表为主输入，以 11.13 William 的原始 Tier 1 文件补历史。11.14 William 与 Final csv 五表值一致，不能拼接成双份数据。
+2026-11-15。数据源基准为 d6bf3aa7def949f017722d326e4c82497d3e2215。以 Final csv 的五张 aligned 表为主输入，以 11.13 William 的原始 Tier 1 文件补历史。Player Roles - William 与 Final csv 五表值一致，不能拼接成双份数据。
 
 ## 直接使用与重建
 

@@ -146,7 +146,9 @@ These public entry points retain the validated existing implementation. For the 
 | `src/research_data.py`, `src/eda_analysis.py`, `src/research_statistics.py` | Research joins, definitions and EDA calculations. |
 | `src/part2_pipeline.py`, `src/part2_protocol.py`, `src/adjusted_kd.py` | Part II experiments and opponent model. |
 | `reports/data_readiness/`, `reports/part1_eda/`, `reports/part2_protocol_check/` | Data validation, EDA findings and Part II implementation checks. |
-| `11.13 William/`, `11.14 William/`, `Final csv/` | Preserved upstream handoffs and original alignment material. |
+| `11.13 William/`, `Player Roles - William/`, `Final csv/` | Preserved upstream handoffs and original alignment material. |
+
+The notebooks in `Player Roles - William/` use `Final csv/` as their data source and write generated tables and figures to `Player Roles - William/`.
 
 Earlier notebooks, including `notebooks/analysis.ipynb` and `notebooks/eda.ipynb`, preserve the original all-tier exploration. Their totals and loaders are not the approved Tier 1 modeling population.
 

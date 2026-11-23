@@ -186,9 +186,9 @@ def run(args):
     write_json(audit,reports/"data_audit.json")
     before=archive["wanted"].loc[~archive["wanted"].is_total]
     duplicate_versions=[]
-    dated=ROOT/"11.14 William"
+    alignment_folder=ROOT/"Player Roles - William"
     for path in sorted(args.input.glob("*.csv")):
-        older=dated/path.name
+        older=alignment_folder/path.name
         if older.exists():
             duplicate_versions.append({"file":path.name,"same_values_as_11_14":pd.read_csv(path).equals(pd.read_csv(older))})
     write_csv(pd.DataFrame(duplicate_versions),reports/"upstream_duplicate_versions.csv",compressed=False)
