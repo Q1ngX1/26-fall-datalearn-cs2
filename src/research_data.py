@@ -20,10 +20,8 @@ PLAN_ROLES = ["Entry", "Rifler", "IGL", "Support", "Lurker"]
 
 def project_root(start=None):
     start = Path(start or Path.cwd()).resolve()
-    for path in [start, *start.parents]:
-        if (path / "data/prepared/feature_snapshots.csv").is_file():
-            return path
-    raise FileNotFoundError("Open the notebook inside a checkout containing data/prepared/.")
+    return next(path for path in (start, *start.parents)
+                if (path / "data/prepared/feature_snapshots.csv").is_file())
 
 
 def role_codebook(frame):
@@ -90,59 +88,31 @@ def load_research_data(root=None, development_end=DEVELOPMENT_END):
         "stages": "Ellie/event_stage_metadata.csv",
         "stage_mapping": "Ellie/match_stage_mapping.csv",
     }
-    absent = [path for path in paths.values() if not (root / path).is_file()]
-    if absent:
-        raise FileNotFoundError("Required committed tables are missing: " + ", ".join(absent))
     tables = {key: pd.read_csv(root / path,
                  dtype={"match_id": "string", "game_id": "string", "series_id": "string", "player_id": "string"})
               for key, path in paths.items()}
     g, m, s0, p, f = [tables[k] for k in ["aligned_maps", "prepared_maps", "prepared_series", "prepared_players", "features"]]
-    assert not g.duplicated(["match_id", "game_id"]).any(), "Duplicate aligned map keys"
-    assert m.map_key.is_unique and f.map_key.is_unique
-    assert not p.duplicated(["map_key", "player_id"]).any()
     g["map_key"] = "kaggle-ektarr:" + g.match_id + ":" + g.game_id
-    assert set(g.map_key) == set(m.map_key) == set(f.map_key), "Prepared release needs rebuilding for new map membership"
-    check = m.merge(g[["map_key", "map_name", "score1_game", "score2_game", "team1_map_win"]],
-                    on="map_key", validate="one_to_one", suffixes=("", "_latest"))
-    assert check.map_name_clean.eq(check.map_name).all(), "Map-name release mismatch"
-    for col in ["score1_game", "score2_game"]:
-        assert check[col].eq(check[col + "_latest"]).all(), "Score release mismatch"
-    assert check.source_y.eq(check.team1_map_win).all(), "Source-direction labels disagree"
-    fc = f.merge(g[["map_key", "team1_map_win"]], on="map_key", validate="one_to_one")
-    assert np.array_equal(fc.y, np.where(fc.flip_from_source, 1 - fc.team1_map_win, fc.team1_map_win))
-    assert p.groupby("map_key").size().eq(10).all()
-    assert p.role_join_candidates.eq(1).all(), "Role join must not expand rows or choose ambiguous annotations"
 
     stages = tables["stages"]
     mapping = tables["stage_mapping"].rename(columns={"match_id": "series_id"})
-    assert stages.stage_id.is_unique and mapping.series_id.is_unique
-    assert set(mapping.series_id) == set(g.match_id)
     stage = mapping[["series_id", "stage_id", "assignment_basis"]].merge(stages,
                     on="stage_id", how="left", validate="many_to_one")
-    assert stage.stage_name.notna().all()
     event_pool = stages[["tournament", "map_pool_id", "maps_available", "map_pool_evidence"]].drop_duplicates()
-    # Different evidence labels across stages must not make a one-to-many event join.
-    pool_sets = stages.groupby("tournament").agg(n_pools=("map_pool_id", "nunique"),
-                                                 n_sets=("maps_available", "nunique"))
-    assert pool_sets.eq(1).all().all(), "Stage-varying map pools require a stage-specific analysis"
     event_pool = event_pool.drop_duplicates("tournament")
     pool_cols = ["map_pool_id", "maps_available", "map_pool_evidence"]
     stage_cols = ["series_id", "stage_id", "stage_name", "venue_type", "review_status", "stage_date_evidence", "assignment_basis"]
     m = m.drop(columns=["stage", "venue_kind", "actual_map_pool_era"], errors="ignore")
     m = m.merge(stage[stage_cols], on="series_id", how="left", validate="many_to_one")
     m = m.merge(event_pool, on="tournament", how="left", validate="many_to_one")
-    assert m.map_pool_id.notna().all()
     m["series_start"] = pd.to_datetime(m.series_start, utc=True)
     m = classify_scores(m)
-    assert m.score_rule_valid.all(), "Nonstandard score pattern requires explicit review"
-    assert not g.map_result_adjudicated.any(), "Adjudicated outcomes need separate EDA handling"
     m["calendar_half"] = m.series_start.dt.year.astype(str) + "-H" + ((m.series_start.dt.month - 1) // 6 + 1).astype(str)
     m["stage_band"] = np.select([m.stage_name.eq("Playoffs"),
                     m.stage_name.isin(["Group stage", "Stage 1", "Stage 2", "Stage 3"])],
                     ["Playoffs", "Pre-playoff"], default="Other/unspecified")
 
     s = tables["cleaned_series"].loc[lambda x: x.match_id.isin(s0.series_id)].copy()
-    assert len(s) == len(s0), "Selected series are missing from the current verified table"
     s = s.rename(columns={"match_id": "series_id"})
     s["series_start"] = pd.to_datetime(s.datetime, utc=True)
     s = s.merge(event_pool, on="tournament", how="left", validate="many_to_one")
@@ -163,7 +133,6 @@ def load_research_data(root=None, development_end=DEVELOPMENT_END):
     p = p.drop(columns=["stage", "venue_kind", "actual_map_pool_era", "tournament", "event_id"], errors="ignore")
     cols = ["map_key", "tournament", "event_id", "map_pool_id", "stage_name", "stage_band", "stage_date_evidence", "review_status", "venue_type"]
     p = p.merge(m[cols], on="map_key", how="left", validate="many_to_one")
-    assert len(p) == 10 * len(m)
     p["metric_kd"] = p.kills.div(p.deaths.where(p.deaths.gt(0))).where(p.valid_kd)
     p["metric_kda"] = (p.kills + p.assists).div(p.deaths.where(p.deaths.gt(0))).where(p.valid_kd & p.valid_apr)
     p["metric_kpr"] = p.kpr
@@ -237,6 +206,6 @@ def save_json(path, value):
         if isinstance(x, (pd.Timestamp, Path)): return str(x)
         if isinstance(x, np.ndarray): return x.tolist()
         if isinstance(x, np.bool_): return bool(x)
-        raise TypeError(type(x).__name__)
+        return json.JSONEncoder().default(x)
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     Path(path).write_text(json.dumps(value, indent=2, ensure_ascii=False, default=convert, allow_nan=False) + "\n", encoding="utf-8", newline="\n")

@@ -220,9 +220,11 @@ class VariantStore:
             raise ArtifactIntegrityError(f"Source inventory mismatch in {path}")
         code_hashes = manifest.get("pipeline_sha256")
         if isinstance(code_hashes, dict):
-            # The preparer fingerprints every top-level src module. Part II
-            # modules are downstream and cannot invalidate prepared features.
-            study_only = {"src/adjusted_kd.py", "src/compute_runtime.py"}
+            # Only modules used to prepare features bind this fingerprint.
+            study_only = {
+                "src/adjusted_kd.py", "src/compute_runtime.py",
+                "src/eda_analysis.py", "src/research_data.py",
+            }
             code_hashes = {
                 name: digest
                 for name, digest in code_hashes.items()

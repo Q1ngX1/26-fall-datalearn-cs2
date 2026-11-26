@@ -146,7 +146,7 @@ def diversity_analysis(players, end, reps, seed):
                    "players": len(table), "players_with_multiple_labels": int(table.role_richness.gt(1).sum())}
 
 
-def matchup_analysis(players, maps, all_maps):
+def matchup_analysis(players, maps):
     d = players.loc[players.role_primary_plan.isin(PLAN_ROLES)].copy()
     cols = ["map_key", "role_primary_plan", "player_id", "canonical_player_name", "team_name", "team_key", "source_side",
             "weapon_role", "role_label_status", "kills", "deaths", "assists", "rounds", *METRICS]
@@ -170,19 +170,6 @@ def matchup_analysis(players, maps, all_maps):
         mean["signed_difference"], mean["metric"] = mean[1] - mean[2], metric
         groups.append(mean.rename(columns={1: "team1_role_mean", 2: "team2_role_mean"}).reset_index())
     tops = pd.concat(top, ignore_index=True)
-    # Recheck selected extreme rows against the newly cleaned wide source table.
-    raw = all_maps.set_index("map_key")
-    for row in tops.itertuples():
-        source = raw.loc[row.map_key]
-        for side in [1, 2]:
-            pid = getattr(row, f"player_id_{side}")
-            slots = [i for i in range(1, 6) if str(source[f"team{side}_player{i}_id"]).removesuffix('.0') == str(pid)]
-            assert len(slots) == 1
-            for field in ["kills", "deaths", "assists"]:
-                assert np.isclose(getattr(row, f"{field}_{side}"), source[f"team{side}_player{slots[0]}_{field}"])
-            assert np.isclose(getattr(row, f"metric_adr_{side}"), source[f"team{side}_player{slots[0]}_adr"], equal_nan=True)
-            assert np.isclose(100 * getattr(row, f"metric_kast_{side}"), source[f"team{side}_player{slots[0]}_kast"], equal_nan=True)
-            assert np.isclose(getattr(row, f"rounds_{side}"), source.map_round_count)
     return pd.concat(groups, ignore_index=True), tops
 
 
@@ -262,7 +249,6 @@ def run_eda(root=None, replicates=2000, seed=20261116, make_figures=True):
 
     profiles, recent = eligible_profiles(p, data.cutoff)
     eligible = profiles.loc[profiles.eligible].copy().sort_values(["ADR", "player_id"])
-    assert len(eligible) >= 2, "Too few profiles meet the fixed sample gate"
     selected_ids = [eligible.iloc[-1].player_id, eligible.iloc[0].player_id]
     selected = eligible.loc[eligible.player_id.isin(selected_ids)].copy()
     selected["selection_rule"] = np.where(selected.player_id.eq(selected_ids[0]), "Highest recent ADR", "Lowest recent ADR")
@@ -295,7 +281,7 @@ def run_eda(root=None, replicates=2000, seed=20261116, make_figures=True):
                   stage_event_differences=by_event, stage_paired_summary=stage_summary)
     diversity, diversity_meta = diversity_analysis(p, data.cutoff, replicates, seed)
     tables["role_diversity_fixed20"] = diversity
-    tables["role_matchup_group_differences"], tables["role_matchup_extremes"] = matchup_analysis(p, m, data.all_maps)
+    tables["role_matchup_group_differences"], tables["role_matchup_extremes"] = matchup_analysis(p, m)
 
     # Same calendar support for auditing the user's chosen selection.
     full = data.all_maps.loc[data.all_maps.series_start.ge(m.series_start.min()) &

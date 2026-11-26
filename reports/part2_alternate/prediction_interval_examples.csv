@@ -1,0 +1,25 @@
+fold,method,target,nominal_coverage,map_key,series_id,series_start,map_name,median,lower,upper,predicted_mass,observed_margin,covered,below,above,width,interval_score
+A,form_OT,final_round,0.8,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,-3.0,-8,7,0.8096550096853641,-2,True,False,False,15,15.0
+A,form_OT,final_round,0.95,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,-3.0,-11,10,0.9737541295457162,-2,True,False,False,21,21.0
+A,form_OT,regulation,0.8,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,-2.0,-8,7,0.8096550096853641,0,True,False,False,15,15.0
+A,form_OT,regulation,0.95,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,-2.0,-11,10,0.9737541295457162,0,True,False,False,21,21.0
+A,player4_form_OT,final_round,0.8,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,-2.0,-8,8,0.8421501766310427,-2,True,False,False,16,16.0
+A,player4_form_OT,final_round,0.95,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,-2.0,-11,10,0.9713562716359834,-2,True,False,False,21,21.0
+A,player4_form_OT,regulation,0.8,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,-2.0,-8,8,0.8421501766310429,0,True,False,False,16,16.0
+A,player4_form_OT,regulation,0.95,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,-2.0,-11,10,0.9713562716359835,0,True,False,False,21,21.0
+A,pooled_OT,final_round,0.8,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,0.0,-8,8,0.8432868618750416,-2,True,False,False,16,16.0
+A,pooled_OT,final_round,0.95,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,0.0,-10,10,0.9508350939215818,-2,True,False,False,20,20.0
+A,pooled_OT,regulation,0.8,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,0.0,-8,8,0.8432868618750416,0,True,False,False,16,16.0
+A,pooled_OT,regulation,0.95,kaggle-ektarr:6089303:125068,6089303,2026-01-22 18:00:00+00:00,Nuke,0.0,-10,10,0.9508350939215817,0,True,False,False,20,20.0
+B,form_OT,final_round,0.8,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,-2.0,-8,7,0.8311096745248404,-7,True,False,False,15,15.0
+B,form_OT,final_round,0.95,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,-2.0,-10,10,0.960552796827663,-7,True,False,False,20,20.0
+B,form_OT,regulation,0.8,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,-2.0,-8,7,0.8311096745248403,-7,True,False,False,15,15.0
+B,form_OT,regulation,0.95,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,-2.0,-10,10,0.960552796827663,-7,True,False,False,20,20.0
+B,player4_form_OT,final_round,0.8,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,-3.0,-8,7,0.8324570698215978,-7,True,False,False,15,15.0
+B,player4_form_OT,final_round,0.95,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,-3.0,-10,10,0.960552796827663,-7,True,False,False,20,20.0
+B,player4_form_OT,regulation,0.8,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,-2.0,-8,7,0.8324570698215978,-7,True,False,False,15,15.0
+B,player4_form_OT,regulation,0.95,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,-2.0,-10,10,0.960552796827663,-7,True,False,False,20,20.0
+B,pooled_OT,final_round,0.8,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,0.0,-8,8,0.8423654602540567,-7,True,False,False,16,16.0
+B,pooled_OT,final_round,0.95,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,0.0,-10,10,0.9514651548676964,-7,True,False,False,20,20.0
+B,pooled_OT,regulation,0.8,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,0.0,-8,8,0.8423654602540567,-7,True,False,False,16,16.0
+B,pooled_OT,regulation,0.95,kaggle-ektarr:7298929:153303,7298929,2026-04-04 10:00:00+00:00,Ancient,0.0,-10,10,0.9514651548676964,-7,True,False,False,20,20.0
